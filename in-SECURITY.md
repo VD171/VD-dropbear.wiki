@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](in-SECURITY) · [العربية](in-SECURITY) · [Čeština](in-SECURITY) · [Deutsch](in-SECURITY) · [Español](in-SECURITY) · [فارسی](in-SECURITY) · [Français](in-SECURITY) · [हिन्दी](in-SECURITY) · Bahasa Indonesia · [Italiano](in-SECURITY) · [日本語](in-SECURITY) · [한국어](in-SECURITY) · [Nederlands](in-SECURITY) · [Polski](in-SECURITY) · [Português](in-SECURITY) · [Русский](in-SECURITY) · [Svenska](in-SECURITY) · [ไทย](in-SECURITY) · [Türkçe](in-SECURITY) · [Українська](in-SECURITY) · [Tiếng Việt](in-SECURITY) · [中文](in-SECURITY)
-
----
 
 # Kebijakan Keamanan
 

@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](in-FILE-STRUCTURE) · [العربية](in-FILE-STRUCTURE) · [Čeština](in-FILE-STRUCTURE) · [Deutsch](in-FILE-STRUCTURE) · [Español](in-FILE-STRUCTURE) · [فارسی](in-FILE-STRUCTURE) · [Français](in-FILE-STRUCTURE) · [हिन्दी](in-FILE-STRUCTURE) · Bahasa Indonesia · [Italiano](in-FILE-STRUCTURE) · [日本語](in-FILE-STRUCTURE) · [한국어](in-FILE-STRUCTURE) · [Nederlands](in-FILE-STRUCTURE) · [Polski](in-FILE-STRUCTURE) · [Português](in-FILE-STRUCTURE) · [Русский](in-FILE-STRUCTURE) · [Svenska](in-FILE-STRUCTURE) · [ไทย](in-FILE-STRUCTURE) · [Türkçe](in-FILE-STRUCTURE) · [Українська](in-FILE-STRUCTURE) · [Tiếng Việt](in-FILE-STRUCTURE) · [中文](in-FILE-STRUCTURE)
-
----
 
 # Struktur berkas
 

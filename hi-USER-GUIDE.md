@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](hi-USER-GUIDE) · [العربية](hi-USER-GUIDE) · [Čeština](hi-USER-GUIDE) · [Deutsch](hi-USER-GUIDE) · [Español](hi-USER-GUIDE) · [فارسی](hi-USER-GUIDE) · [Français](hi-USER-GUIDE) · हिन्दी · [Bahasa Indonesia](hi-USER-GUIDE) · [Italiano](hi-USER-GUIDE) · [日本語](hi-USER-GUIDE) · [한국어](hi-USER-GUIDE) · [Nederlands](hi-USER-GUIDE) · [Polski](hi-USER-GUIDE) · [Português](hi-USER-GUIDE) · [Русский](hi-USER-GUIDE) · [Svenska](hi-USER-GUIDE) · [ไทย](hi-USER-GUIDE) · [Türkçe](hi-USER-GUIDE) · [Українська](hi-USER-GUIDE) · [Tiếng Việt](hi-USER-GUIDE) · [中文](hi-USER-GUIDE)
-
----
 
 # उपयोगकर्ता मार्गदर्शिका
 

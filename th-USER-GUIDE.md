@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](th-USER-GUIDE) · [العربية](th-USER-GUIDE) · [Čeština](th-USER-GUIDE) · [Deutsch](th-USER-GUIDE) · [Español](th-USER-GUIDE) · [فارسی](th-USER-GUIDE) · [Français](th-USER-GUIDE) · [हिन्दी](th-USER-GUIDE) · [Bahasa Indonesia](th-USER-GUIDE) · [Italiano](th-USER-GUIDE) · [日本語](th-USER-GUIDE) · [한국어](th-USER-GUIDE) · [Nederlands](th-USER-GUIDE) · [Polski](th-USER-GUIDE) · [Português](th-USER-GUIDE) · [Русский](th-USER-GUIDE) · [Svenska](th-USER-GUIDE) · ไทย · [Türkçe](th-USER-GUIDE) · [Українська](th-USER-GUIDE) · [Tiếng Việt](th-USER-GUIDE) · [中文](th-USER-GUIDE)
-
----
 
 # คู่มือผู้ใช้
 

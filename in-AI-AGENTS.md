@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](in-AI-AGENTS) · [العربية](in-AI-AGENTS) · [Čeština](in-AI-AGENTS) · [Deutsch](in-AI-AGENTS) · [Español](in-AI-AGENTS) · [فارسی](in-AI-AGENTS) · [Français](in-AI-AGENTS) · [हिन्दी](in-AI-AGENTS) · Bahasa Indonesia · [Italiano](in-AI-AGENTS) · [日本語](in-AI-AGENTS) · [한국어](in-AI-AGENTS) · [Nederlands](in-AI-AGENTS) · [Polski](in-AI-AGENTS) · [Português](in-AI-AGENTS) · [Русский](in-AI-AGENTS) · [Svenska](in-AI-AGENTS) · [ไทย](in-AI-AGENTS) · [Türkçe](in-AI-AGENTS) · [Українська](in-AI-AGENTS) · [Tiếng Việt](in-AI-AGENTS) · [中文](in-AI-AGENTS)
-
----
 
 # Agen AI di perangkat Anda
 

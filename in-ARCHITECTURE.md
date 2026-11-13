@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](in-ARCHITECTURE) · [العربية](in-ARCHITECTURE) · [Čeština](in-ARCHITECTURE) · [Deutsch](in-ARCHITECTURE) · [Español](in-ARCHITECTURE) · [فارسی](in-ARCHITECTURE) · [Français](in-ARCHITECTURE) · [हिन्दी](in-ARCHITECTURE) · Bahasa Indonesia · [Italiano](in-ARCHITECTURE) · [日本語](in-ARCHITECTURE) · [한국어](in-ARCHITECTURE) · [Nederlands](in-ARCHITECTURE) · [Polski](in-ARCHITECTURE) · [Português](in-ARCHITECTURE) · [Русский](in-ARCHITECTURE) · [Svenska](in-ARCHITECTURE) · [ไทย](in-ARCHITECTURE) · [Türkçe](in-ARCHITECTURE) · [Українська](in-ARCHITECTURE) · [Tiếng Việt](in-ARCHITECTURE) · [中文](in-ARCHITECTURE)
-
----
 
 # Arsitektur
 

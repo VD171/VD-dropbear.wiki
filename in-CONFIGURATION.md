@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](in-CONFIGURATION) · [العربية](in-CONFIGURATION) · [Čeština](in-CONFIGURATION) · [Deutsch](in-CONFIGURATION) · [Español](in-CONFIGURATION) · [فارسی](in-CONFIGURATION) · [Français](in-CONFIGURATION) · [हिन्दी](in-CONFIGURATION) · Bahasa Indonesia · [Italiano](in-CONFIGURATION) · [日本語](in-CONFIGURATION) · [한국어](in-CONFIGURATION) · [Nederlands](in-CONFIGURATION) · [Polski](in-CONFIGURATION) · [Português](in-CONFIGURATION) · [Русский](in-CONFIGURATION) · [Svenska](in-CONFIGURATION) · [ไทย](in-CONFIGURATION) · [Türkçe](in-CONFIGURATION) · [Українська](in-CONFIGURATION) · [Tiếng Việt](in-CONFIGURATION) · [中文](in-CONFIGURATION)
-
----
 
 # Konfigurasi
 

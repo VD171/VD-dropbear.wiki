@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](vi-USER-GUIDE) · [العربية](vi-USER-GUIDE) · [Čeština](vi-USER-GUIDE) · [Deutsch](vi-USER-GUIDE) · [Español](vi-USER-GUIDE) · [فارسی](vi-USER-GUIDE) · [Français](vi-USER-GUIDE) · [हिन्दी](vi-USER-GUIDE) · [Bahasa Indonesia](vi-USER-GUIDE) · [Italiano](vi-USER-GUIDE) · [日本語](vi-USER-GUIDE) · [한국어](vi-USER-GUIDE) · [Nederlands](vi-USER-GUIDE) · [Polski](vi-USER-GUIDE) · [Português](vi-USER-GUIDE) · [Русский](vi-USER-GUIDE) · [Svenska](vi-USER-GUIDE) · [ไทย](vi-USER-GUIDE) · [Türkçe](vi-USER-GUIDE) · [Українська](vi-USER-GUIDE) · Tiếng Việt · [中文](vi-USER-GUIDE)
-
----
 
 # Hướng dẫn người dùng
 

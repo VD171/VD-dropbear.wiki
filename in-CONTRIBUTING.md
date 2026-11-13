@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](in-CONTRIBUTING) · [العربية](in-CONTRIBUTING) · [Čeština](in-CONTRIBUTING) · [Deutsch](in-CONTRIBUTING) · [Español](in-CONTRIBUTING) · [فارسی](in-CONTRIBUTING) · [Français](in-CONTRIBUTING) · [हिन्दी](in-CONTRIBUTING) · Bahasa Indonesia · [Italiano](in-CONTRIBUTING) · [日本語](in-CONTRIBUTING) · [한국어](in-CONTRIBUTING) · [Nederlands](in-CONTRIBUTING) · [Polski](in-CONTRIBUTING) · [Português](in-CONTRIBUTING) · [Русский](in-CONTRIBUTING) · [Svenska](in-CONTRIBUTING) · [ไทย](in-CONTRIBUTING) · [Türkçe](in-CONTRIBUTING) · [Українська](in-CONTRIBUTING) · [Tiếng Việt](in-CONTRIBUTING) · [中文](in-CONTRIBUTING)
-
----
 
 # Berkontribusi ke VD Dropbear
 

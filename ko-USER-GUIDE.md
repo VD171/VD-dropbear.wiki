@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](ko-USER-GUIDE) · [العربية](ko-USER-GUIDE) · [Čeština](ko-USER-GUIDE) · [Deutsch](ko-USER-GUIDE) · [Español](ko-USER-GUIDE) · [فارسی](ko-USER-GUIDE) · [Français](ko-USER-GUIDE) · [हिन्दी](ko-USER-GUIDE) · [Bahasa Indonesia](ko-USER-GUIDE) · [Italiano](ko-USER-GUIDE) · [日本語](ko-USER-GUIDE) · 한국어 · [Nederlands](ko-USER-GUIDE) · [Polski](ko-USER-GUIDE) · [Português](ko-USER-GUIDE) · [Русский](ko-USER-GUIDE) · [Svenska](ko-USER-GUIDE) · [ไทย](ko-USER-GUIDE) · [Türkçe](ko-USER-GUIDE) · [Українська](ko-USER-GUIDE) · [Tiếng Việt](ko-USER-GUIDE) · [中文](ko-USER-GUIDE)
-
----
 
 # 사용자 가이드
 

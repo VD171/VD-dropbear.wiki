@@ -27,9 +27,6 @@
   ======================================================================
 -->
 
-> **Languages:** [English](cs-USER-GUIDE) · [العربية](cs-USER-GUIDE) · Čeština · [Deutsch](cs-USER-GUIDE) · [Español](cs-USER-GUIDE) · [فارسی](cs-USER-GUIDE) · [Français](cs-USER-GUIDE) · [हिन्दी](cs-USER-GUIDE) · [Bahasa Indonesia](cs-USER-GUIDE) · [Italiano](cs-USER-GUIDE) · [日本語](cs-USER-GUIDE) · [한국어](cs-USER-GUIDE) · [Nederlands](cs-USER-GUIDE) · [Polski](cs-USER-GUIDE) · [Português](cs-USER-GUIDE) · [Русский](cs-USER-GUIDE) · [Svenska](cs-USER-GUIDE) · [ไทย](cs-USER-GUIDE) · [Türkçe](cs-USER-GUIDE) · [Українська](cs-USER-GUIDE) · [Tiếng Việt](cs-USER-GUIDE) · [中文](cs-USER-GUIDE)
-
----
 
 # Uživatelská příručka
 
