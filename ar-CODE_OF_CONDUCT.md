@@ -1,0 +1,78 @@
+**Languages:** [English](CODE_OF_CONDUCT) | العربية | [Čeština](cs-CODE_OF_CONDUCT) | [Deutsch](de-CODE_OF_CONDUCT) | [Español](es-CODE_OF_CONDUCT) | [فارسی](fa-CODE_OF_CONDUCT) | [Français](fr-CODE_OF_CONDUCT) | [हिन्दी](hi-CODE_OF_CONDUCT) | [Bahasa Indonesia](in-CODE_OF_CONDUCT) | [Italiano](it-CODE_OF_CONDUCT) | [日本語](ja-CODE_OF_CONDUCT) | [한국어](ko-CODE_OF_CONDUCT) | [Nederlands](nl-CODE_OF_CONDUCT) | [Polski](pl-CODE_OF_CONDUCT) | [Português](pt-CODE_OF_CONDUCT) | [Русский](ru-CODE_OF_CONDUCT) | [Svenska](sv-CODE_OF_CONDUCT) | [ไทย](th-CODE_OF_CONDUCT) | [Türkçe](tr-CODE_OF_CONDUCT) | [Українська](uk-CODE_OF_CONDUCT) | [Tiếng Việt](vi-CODE_OF_CONDUCT) | [中文](zh-CODE_OF_CONDUCT)
+
+---
+
+<!--
+  ======================================================================
+   VD Dropbear  ::  standalone, configurable rooted SSH daemon
+   A private SSH server for KernelSU/APatch/Magisk. No invasive ADB exposure.
+   Code of Conduct.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: Apache-2.0
+
+   Licensed under the Apache License, Version 2.0; you may obtain a copy at
+   http://www.apache.org/licenses/LICENSE-2.0
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-dropbear
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Dropbear.4808524/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](ar-CODE_OF_CONDUCT) · العربية · [Čeština](ar-CODE_OF_CONDUCT) · [Deutsch](ar-CODE_OF_CONDUCT) · [Español](ar-CODE_OF_CONDUCT) · [فارسی](ar-CODE_OF_CONDUCT) · [Français](ar-CODE_OF_CONDUCT) · [हिन्दी](ar-CODE_OF_CONDUCT) · [Bahasa Indonesia](ar-CODE_OF_CONDUCT) · [Italiano](ar-CODE_OF_CONDUCT) · [日本語](ar-CODE_OF_CONDUCT) · [한국어](ar-CODE_OF_CONDUCT) · [Nederlands](ar-CODE_OF_CONDUCT) · [Polski](ar-CODE_OF_CONDUCT) · [Português](ar-CODE_OF_CONDUCT) · [Русский](ar-CODE_OF_CONDUCT) · [Svenska](ar-CODE_OF_CONDUCT) · [ไทย](ar-CODE_OF_CONDUCT) · [Türkçe](ar-CODE_OF_CONDUCT) · [Українська](ar-CODE_OF_CONDUCT) · [Tiếng Việt](ar-CODE_OF_CONDUCT) · [中文](ar-CODE_OF_CONDUCT)
+
+---
+
+# مدونة قواعد السلوك
+
+## تعهّدنا
+
+نريد أن تكون المشاركة في هذا المشروع تجربة خالية من المضايقات للجميع، بغض النظر عن العمر أو الجسد أو
+الإعاقة أو الأصل العِرقي أو الخصائص الجنسية أو الهوية والتعبير الجندريين أو مستوى الخبرة أو التعليم أو
+الوضع الاجتماعي والاقتصادي أو الجنسية أو المظهر الشخصي أو العنصر أو الدين أو الهوية والميول الجنسية.
+
+## معاييرنا
+
+أمور تفيد المشروع:
+
+- التحلّي بالاحترام والترحيب؛
+- تقبّل الملاحظات البنّاءة بصدر رحب؛
+- التركيز على ما هو أفضل للمجتمع وللمستخدمين؛
+- إظهار التعاطف مع الآخرين.
+
+أمور غير مقبولة:
+
+- المضايقة أو الإهانات أو التعليقات المُحقِّرة، علناً أو سراً؛
+- اللغة أو الصور ذات الطابع الجنسي، أو الاهتمام الجنسي غير المرغوب فيه؛
+- نشر معلومات الآخرين الخاصة دون إذن؛
+- التعطيل المتواصل للنقاشات أو المشكلات (issues) أو طلبات الدمج (pull requests).
+
+## النطاق
+
+تنطبق مدونة قواعد السلوك هذه في جميع مساحات المشروع (المستودع والمشكلات وطلبات الدمج وأي قناة رسمية
+مذكورة في README) وعندما يمثّل أحدهم المشروع علناً.
+
+## التطبيق
+
+أبلِغ عن السلوك غير المقبول إلى **vd.priv8@pm.me**. تُعالَج البلاغات بسرّية. يجوز للقائمين على الصيانة
+إزالة أو تعديل أو رفض المساهمات والتعليقات التي تنتهك مدونة قواعد السلوك هذه، ويجوز لهم حظر المساهمين
+على سلوك يرونه غير لائق أو مهدِّداً أو ضاراً.
+
+## الإسناد
+
+مقتبسة من [Contributor Covenant](https://www.contributor-covenant.org)، الإصدار 2.1.
+
+
+<!-- doc-footer -->
+
+---
+
+> تم إنشاء هذا التوثيق باستخدام Claude (Anthropic) ويتولى صيانته VD171. التصحيحات والتحسينات مرحّب بها؛ راجع [CONTRIBUTING.md](ar-CONTRIBUTING).

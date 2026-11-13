@@ -1,0 +1,87 @@
+**Languages:** [English](AI-AGENTS) | [العربية](ar-AI-AGENTS) | [Čeština](cs-AI-AGENTS) | [Deutsch](de-AI-AGENTS) | [Español](es-AI-AGENTS) | فارسی | [Français](fr-AI-AGENTS) | [हिन्दी](hi-AI-AGENTS) | [Bahasa Indonesia](in-AI-AGENTS) | [Italiano](it-AI-AGENTS) | [日本語](ja-AI-AGENTS) | [한국어](ko-AI-AGENTS) | [Nederlands](nl-AI-AGENTS) | [Polski](pl-AI-AGENTS) | [Português](pt-AI-AGENTS) | [Русский](ru-AI-AGENTS) | [Svenska](sv-AI-AGENTS) | [ไทย](th-AI-AGENTS) | [Türkçe](tr-AI-AGENTS) | [Українська](uk-AI-AGENTS) | [Tiếng Việt](vi-AI-AGENTS) | [中文](zh-AI-AGENTS)
+
+---
+
+<!--
+  ======================================================================
+   VD Dropbear  ::  standalone, configurable rooted SSH daemon
+   A private SSH server for KernelSU/APatch/Magisk. No invasive ADB exposure.
+   AI agents on your device.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: Apache-2.0
+
+   Licensed under the Apache License, Version 2.0; you may obtain a copy at
+   http://www.apache.org/licenses/LICENSE-2.0
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-dropbear
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Dropbear.4808524/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](fa-AI-AGENTS) · [العربية](fa-AI-AGENTS) · [Čeština](fa-AI-AGENTS) · [Deutsch](fa-AI-AGENTS) · [Español](fa-AI-AGENTS) · فارسی · [Français](fa-AI-AGENTS) · [हिन्दी](fa-AI-AGENTS) · [Bahasa Indonesia](fa-AI-AGENTS) · [Italiano](fa-AI-AGENTS) · [日本語](fa-AI-AGENTS) · [한국어](fa-AI-AGENTS) · [Nederlands](fa-AI-AGENTS) · [Polski](fa-AI-AGENTS) · [Português](fa-AI-AGENTS) · [Русский](fa-AI-AGENTS) · [Svenska](fa-AI-AGENTS) · [ไทย](fa-AI-AGENTS) · [Türkçe](fa-AI-AGENTS) · [Українська](fa-AI-AGENTS) · [Tiếng Việt](fa-AI-AGENTS) · [中文](fa-AI-AGENTS)
+
+---
+
+# عامل‌های هوش مصنوعی روی دستگاه شما
+
+یک نقطهٔ پایانی SSH همیشه‌فعال، گوشی شما را به چیزی تبدیل می‌کند که یک **عامل هوش مصنوعی خودمختار می‌تواند
+مستقیماً آن را به کار بگیرد**. هر عاملی که بتواند یک شل یا یک اتصال SSH را هدایت کند (Claude Code، aider،
+یک اسکریپت با LLM در حلقه، یا خودکارسازی خودتان) یک نشست root واقعی روی دستگاه، از طریق شبکه، بدون کابل USB
+و بدون هیچ‌کدام از پرچم‌های اشکال‌زدایی خودافشاگر ADB به دست می‌آورد.
+
+این صفحه ایده‌ای را که در README معرفی شد بسط می‌دهد.
+
+## چرا SSH و نه ADB برای عامل‌ها
+
+ADB خودش را لو می‌دهد: `adb_enabled` و `development_settings_enabled` برای همه خواندنی‌اند، اتصال ثبت
+می‌شود، و هیچ راه پشتیبانی‌شده‌ای برای پنهان‌کردن اینکه اشکال‌زدایی روشن است (یا بوده) وجود ندارد. عاملی که
+از طریق ADB کار می‌کند، آن ردّ را روی دستگاه برای هر برنامه یا SDK ضدتقلبی که بخواهد بخواند، به‌جا می‌گذارد.
+VD Dropbear جایگزین خصوصی است: یک ورود SSH معمولی، با اعتبارنامه‌هایی که شما کنترل می‌کنید و بنری که هیچ
+چیزی فاش نمی‌کند.
+
+## یک عامل چه کاری می‌تواند بکند
+
+در طول یک اتصال، یک عامل یک شل معمولی شبیه لینوکس می‌بیند و می‌تواند:
+
+- فایل‌ها را بخواند و ویرایش کند، تنظیمات را تغییر دهد و ماژول‌ها، بسته‌ها و سرویس‌ها را مدیریت کند؛
+- گزارش‌ها را دسته‌بندی کند، آرتیفکت‌ها را بیرون بکشد و به‌محض نیاز تشخیص یا بررسی قانونی اجرا کند؛
+- فایل‌ها را در هر دو جهت با `scp` / `sftp` / `rsync` جابه‌جا و همگام کند: پشتیبان‌گیری، مهاجرت، تدارک‌دهی؛
+- یک ناوگان کامل از دستگاه‌های روت‌شده را از یک جا هدایت کند، که هرکدام با کلید خودش دست‌یافتنی است.
+
+چون این پروژه برای **سازگاری با هوش مصنوعی** ساخته شده است (یک فایل پیکربندی مستندشده، یک
+[قرارداد محیط](../../patches/README.md) صریح در زمان اجرا، مسیرهای قابل‌پیش‌بینی و وضعیت به‌صورت متن ساده)،
+یک عامل می‌تواند بدون حدس‌وگمان کشف کند که چگونه از آن استفاده کند.
+
+## انجام ایمن آن
+
+این root است، پس با آن مثل root رفتار کنید:
+
+- به عامل **اعتبارنامهٔ مخصوص خودش** را بدهید، نه مورد شخصی خودتان، و اگر می‌خواهید دسترسی‌اش را محدود کنید آن را به یک حساب کم‌دسترسی‌تر (`shell`) هدایت کنید؛
+- باندها را به شبکه‌هایی که به آن‌ها اعتماد دارید محدود کنید: loopback یا یک VPN به‌جای اینترنت باز
+  (نگاه کنید به [پیکربندی](fa-CONFIGURATION))؛
+- احراز هویت با رمز عبور را خاموش نگه دارید؛ یک کلید قابل‌ابطال است و هرگز تایپ نمی‌شود؛
+- می‌توانید هر زمان که خواستید از WebUI یک کلید را باطل یا دیمون را متوقف کنید؛
+- به یاد داشته باشید که یک اتصال پیش‌فرض یک نشست root کامل است: فقط همان دسترسی‌ای را که عامل نیاز دارد به او بدهید.
+
+## یک راه‌اندازی حداقلی
+
+1. یک جفت کلید فقط برای عامل بسازید.
+2. کلید عمومی آن را در WebUI (**Authorized keys**) اضافه کنید.
+3. فقط به loopback یا VPN خودتان، روی یک پورت غیرپیش‌فرض، باند کنید.
+4. پیکربندی SSH عامل را به دستگاه اشاره دهید و بگذارید کارش را بکند.
+
+
+<!-- doc-footer -->
+
+---
+
+> این مستندات با Claude (Anthropic) تولید شده و توسط VD171 نگهداری می‌شود. اصلاحات و بهبودها خوش‌آمد است؛ به [CONTRIBUTING.md](fa-CONTRIBUTING) مراجعه کنید.

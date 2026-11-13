@@ -1,0 +1,76 @@
+**Languages:** [English](CODE_OF_CONDUCT) | [العربية](ar-CODE_OF_CONDUCT) | [Čeština](cs-CODE_OF_CONDUCT) | [Deutsch](de-CODE_OF_CONDUCT) | [Español](es-CODE_OF_CONDUCT) | [فارسی](fa-CODE_OF_CONDUCT) | [Français](fr-CODE_OF_CONDUCT) | [हिन्दी](hi-CODE_OF_CONDUCT) | [Bahasa Indonesia](in-CODE_OF_CONDUCT) | [Italiano](it-CODE_OF_CONDUCT) | [日本語](ja-CODE_OF_CONDUCT) | [한국어](ko-CODE_OF_CONDUCT) | [Nederlands](nl-CODE_OF_CONDUCT) | [Polski](pl-CODE_OF_CONDUCT) | [Português](pt-CODE_OF_CONDUCT) | [Русский](ru-CODE_OF_CONDUCT) | [Svenska](sv-CODE_OF_CONDUCT) | [ไทย](th-CODE_OF_CONDUCT) | [Türkçe](tr-CODE_OF_CONDUCT) | [Українська](uk-CODE_OF_CONDUCT) | [Tiếng Việt](vi-CODE_OF_CONDUCT) | 中文
+
+---
+
+<!--
+  ======================================================================
+   VD Dropbear  ::  standalone, configurable rooted SSH daemon
+   A private SSH server for KernelSU/APatch/Magisk. No invasive ADB exposure.
+   Code of Conduct.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: Apache-2.0
+
+   Licensed under the Apache License, Version 2.0; you may obtain a copy at
+   http://www.apache.org/licenses/LICENSE-2.0
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-dropbear
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Dropbear.4808524/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](zh-CODE_OF_CONDUCT) · [العربية](zh-CODE_OF_CONDUCT) · [Čeština](zh-CODE_OF_CONDUCT) · [Deutsch](zh-CODE_OF_CONDUCT) · [Español](zh-CODE_OF_CONDUCT) · [فارسی](zh-CODE_OF_CONDUCT) · [Français](zh-CODE_OF_CONDUCT) · [हिन्दी](zh-CODE_OF_CONDUCT) · [Bahasa Indonesia](zh-CODE_OF_CONDUCT) · [Italiano](zh-CODE_OF_CONDUCT) · [日本語](zh-CODE_OF_CONDUCT) · [한국어](zh-CODE_OF_CONDUCT) · [Nederlands](zh-CODE_OF_CONDUCT) · [Polski](zh-CODE_OF_CONDUCT) · [Português](zh-CODE_OF_CONDUCT) · [Русский](zh-CODE_OF_CONDUCT) · [Svenska](zh-CODE_OF_CONDUCT) · [ไทย](zh-CODE_OF_CONDUCT) · [Türkçe](zh-CODE_OF_CONDUCT) · [Українська](zh-CODE_OF_CONDUCT) · [Tiếng Việt](zh-CODE_OF_CONDUCT) · 中文
+
+---
+
+# 行为准则
+
+## 我们的承诺
+
+我们希望参与本项目对每个人来说都是一段没有骚扰的体验，无论年龄、体型、残障、族裔、性征、性别认同与表达、经验
+水平、教育程度、社会经济地位、国籍、个人外貌、种族、宗教，还是性身份与性取向。
+
+## 我们的标准
+
+有助于项目的行为：
+
+- 尊重他人、态度友善；
+- 优雅地接受建设性反馈；
+- 以社区和用户的最大利益为重；
+- 对他人展现同理心。
+
+不可接受的行为：
+
+- 骚扰、侮辱或贬损性评论，无论公开还是私下；
+- 性化的言语或图像，或不受欢迎的性关注；
+- 未经许可公开他人的私人信息；
+- 持续扰乱讨论、issue 或 pull request。
+
+## 适用范围
+
+本行为准则适用于所有项目空间（仓库、issue、pull request，以及 README 中列出的任何官方渠道）以及当有人在公开
+场合代表本项目时。
+
+## 执行
+
+请将不可接受的行为报告至 **vd.priv8@pm.me**。报告会以谨慎的方式处理。维护者可以移除、编辑或拒绝违反本行为准则
+的贡献和评论，并可对其认为不当、具威胁性或有害的行为封禁贡献者。
+
+## 署名
+
+改编自 [Contributor Covenant](https://www.contributor-covenant.org)，版本 2.1。
+
+
+<!-- doc-footer -->
+
+---
+
+> 本文档由 Claude (Anthropic) 生成，并由 VD171 维护。欢迎修正和改进；请参阅 [CONTRIBUTING.md](zh-CONTRIBUTING)。

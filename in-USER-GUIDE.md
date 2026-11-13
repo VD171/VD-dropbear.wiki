@@ -1,0 +1,116 @@
+**Languages:** [English](USER-GUIDE) | [العربية](ar-USER-GUIDE) | [Čeština](cs-USER-GUIDE) | [Deutsch](de-USER-GUIDE) | [Español](es-USER-GUIDE) | [فارسی](fa-USER-GUIDE) | [Français](fr-USER-GUIDE) | [हिन्दी](hi-USER-GUIDE) | Bahasa Indonesia | [Italiano](it-USER-GUIDE) | [日本語](ja-USER-GUIDE) | [한국어](ko-USER-GUIDE) | [Nederlands](nl-USER-GUIDE) | [Polski](pl-USER-GUIDE) | [Português](pt-USER-GUIDE) | [Русский](ru-USER-GUIDE) | [Svenska](sv-USER-GUIDE) | [ไทย](th-USER-GUIDE) | [Türkçe](tr-USER-GUIDE) | [Українська](uk-USER-GUIDE) | [Tiếng Việt](vi-USER-GUIDE) | [中文](zh-USER-GUIDE)
+
+---
+
+<!--
+  ======================================================================
+   VD Dropbear  ::  standalone, configurable rooted SSH daemon
+   A private SSH server for KernelSU/APatch/Magisk. No invasive ADB exposure.
+   User guide.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: Apache-2.0
+
+   Licensed under the Apache License, Version 2.0; you may obtain a copy at
+   http://www.apache.org/licenses/LICENSE-2.0
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-dropbear
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Dropbear.4808524/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](in-USER-GUIDE) · [العربية](in-USER-GUIDE) · [Čeština](in-USER-GUIDE) · [Deutsch](in-USER-GUIDE) · [Español](in-USER-GUIDE) · [فارسی](in-USER-GUIDE) · [Français](in-USER-GUIDE) · [हिन्दी](in-USER-GUIDE) · Bahasa Indonesia · [Italiano](in-USER-GUIDE) · [日本語](in-USER-GUIDE) · [한국어](in-USER-GUIDE) · [Nederlands](in-USER-GUIDE) · [Polski](in-USER-GUIDE) · [Português](in-USER-GUIDE) · [Русский](in-USER-GUIDE) · [Svenska](in-USER-GUIDE) · [ไทย](in-USER-GUIDE) · [Türkçe](in-USER-GUIDE) · [Українська](in-USER-GUIDE) · [Tiếng Việt](in-USER-GUIDE) · [中文](in-USER-GUIDE)
+
+---
+
+# Panduan pengguna
+
+VD Dropbear memberi perangkat ter-root Anda sebuah server SSH privat. Panduan ini membawa Anda dari
+pemasangan hingga koneksi yang berfungsi, termasuk transfer berkas dan mode before-first-unlock (BFU).
+
+> **Sebuah login secara default adalah shell root penuh.** Utamakan kunci daripada kata sandi,
+> lakukan bind hanya ke jaringan yang Anda percayai, dan jangan pernah memaparkan port ke Internet terbuka tanpa alasan.
+
+## 1. Pasang
+
+Flash zip modul di manajer **KernelSU**, **APatch** atau **Magisk** (atau dari shell dengan
+`ksud module install` / `apd module install`), lalu buka **WebUI** modul tersebut.
+
+## 2. Tambahkan kunci (disarankan)
+
+Di WebUI, pada **Authorized keys**, tempel kunci publik Anda (`ssh-ed25519 AAAA... you@host`) dan tekan
+**Add key**. Kunci adalah default dan cara masuk yang paling aman.
+
+Untuk membuat kunci di komputer Anda, jika belum punya:
+
+```sh
+ssh-keygen -t ed25519 -C "you@host"
+cat ~/.ssh/id_ed25519.pub     # paste this into the WebUI
+```
+
+## 3. Atau atur kata sandi
+
+Login kata sandi mati secara default (login secara default adalah root, jadi kunci lebih diutamakan). Untuk
+mengaktifkannya, nyalakan **Password login** di pengaturan, lalu pada **Password accounts** atur kata
+sandi untuk pengguna login. Hash dihitung di browser Anda dengan PBKDF2; kata sandinya sendiri tidak
+pernah keluar dari halaman.
+
+## 4. Pilih port dan tempat mendengarkan
+
+Pada **Settings**, atur **Port** dan pilih bind-nya. Secara default VD Dropbear hanya mendengarkan di
+**loopback**; untuk menjangkaunya dari LAN atau VPN Anda, aktifkan antarmuka yang Anda inginkan. Hindari
+**Listen on all interfaces** kecuali Anda memahami paparannya.
+
+Tekan **Save & restart** untuk menerapkan, lalu **Start** jika belum berjalan.
+
+## 5. Sambungkan
+
+```sh
+ssh -p 2222 root@<device-ip>
+sftp -P 2222 root@<device-ip>
+scp -P 2222 file root@<device-ip>:/sdcard/
+rsync -e 'ssh -p 2222' -av ./dir/ root@<device-ip>:/sdcard/dir/
+```
+
+`sftp-server`, `scp` dan `rsync` disertakan, sehingga SFTP, `sshfs`, klien GUI, dan pencadangan semua
+berfungsi lewat koneksi yang sama.
+
+## 6. Sebelum first unlock (BFU)
+
+Secara default daemon hanya mulai **setelah** Anda membuka kunci perangkat sekali (AFU), karena
+secret-nya berada di penyimpanan credential-encrypted. Jika Anda butuh SSH **sebelum** first unlock
+(misalnya untuk membuka kunci perangkat dari jarak jauh setelah reboot), nyalakan **Start before first
+unlock (BFU)**. Secret kemudian berpindah ke penyimpanan device-encrypted, yang dapat dibaca sebelum
+unlock: sebuah trade-off yang disengaja dan terdokumentasi. Lihat [Security model](#) di README.
+
+## 7. Mengendalikan daemon
+
+- **WebUI:** Start / Stop / Restart, dan status langsung (berjalan, PID, port, mode, fingerprint host key).
+- **Tombol Action manajer:** (men)jalankan ulang daemon.
+- Ia juga mulai otomatis saat boot (kecuali Anda menonaktifkannya).
+
+## Pemecahan masalah
+
+- **Tidak mau mulai.** Periksa `/data/adb/vddropbear/state/daemon.log`. Pastikan **Enabled** menyala
+  dan sebuah host key dapat dibuat.
+- **Kunci ditolak.** Pastikan baris kunci publik persis seperti yang ditawarkan klien Anda, dan bahwa
+  nama pengguna yang Anda gunakan untuk login adalah yang dapat dikenali sistem (biasanya `root`).
+- **Tidak bisa tersambung dari mesin lain.** Anda mungkin masih melakukan bind hanya ke loopback:
+  aktifkan antarmuka yang Anda perlukan dan mulai ulang.
+- **SFTP/scp gagal tetapi shell berfungsi.** Pastikan `sftp-server` yang disertakan dikirim untuk ABI
+  Anda; status WebUI menampilkan ABI yang terdeteksi.
+
+
+<!-- doc-footer -->
+
+---
+
+> Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](in-CONTRIBUTING).

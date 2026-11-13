@@ -1,0 +1,123 @@
+**Languages:** [English](CONFIGURATION) | [العربية](ar-CONFIGURATION) | [Čeština](cs-CONFIGURATION) | [Deutsch](de-CONFIGURATION) | [Español](es-CONFIGURATION) | [فارسی](fa-CONFIGURATION) | [Français](fr-CONFIGURATION) | [हिन्दी](hi-CONFIGURATION) | [Bahasa Indonesia](in-CONFIGURATION) | Italiano | [日本語](ja-CONFIGURATION) | [한국어](ko-CONFIGURATION) | [Nederlands](nl-CONFIGURATION) | [Polski](pl-CONFIGURATION) | [Português](pt-CONFIGURATION) | [Русский](ru-CONFIGURATION) | [Svenska](sv-CONFIGURATION) | [ไทย](th-CONFIGURATION) | [Türkçe](tr-CONFIGURATION) | [Українська](uk-CONFIGURATION) | [Tiếng Việt](vi-CONFIGURATION) | [中文](zh-CONFIGURATION)
+
+---
+
+<!--
+  ======================================================================
+   VD Dropbear  ::  standalone, configurable rooted SSH daemon
+   A private SSH server for KernelSU/APatch/Magisk. No invasive ADB exposure.
+   Configuration reference.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: Apache-2.0
+
+   Licensed under the Apache License, Version 2.0; you may obtain a copy at
+   http://www.apache.org/licenses/LICENSE-2.0
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-dropbear
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Dropbear.4808524/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](it-CONFIGURATION) · [العربية](it-CONFIGURATION) · [Čeština](it-CONFIGURATION) · [Deutsch](it-CONFIGURATION) · [Español](it-CONFIGURATION) · [فارسی](it-CONFIGURATION) · [Français](it-CONFIGURATION) · [हिन्दी](it-CONFIGURATION) · [Bahasa Indonesia](it-CONFIGURATION) · Italiano · [日本語](it-CONFIGURATION) · [한국어](it-CONFIGURATION) · [Nederlands](it-CONFIGURATION) · [Polski](it-CONFIGURATION) · [Português](it-CONFIGURATION) · [Русский](it-CONFIGURATION) · [Svenska](it-CONFIGURATION) · [ไทย](it-CONFIGURATION) · [Türkçe](it-CONFIGURATION) · [Українська](it-CONFIGURATION) · [Tiếng Việt](it-CONFIGURATION) · [中文](it-CONFIGURATION)
+
+---
+
+# Configurazione
+
+Le impostazioni risiedono in `/data/adb/vddropbear/config` (inizializzate da
+`module/common/config.default` al primo avvio). La **WebUI** modifica questo file al posto tuo; puoi
+anche modificarlo a mano. Viene caricato come shell, quindi usa `KEY=value` senza spazi attorno a `=`.
+Le impostazioni non sono secret e risiedono sullo storage device-encrypted; i secret (host key,
+authorized keys, hash delle password) risiedono nel secret store, mai qui.
+
+Applica le modifiche riavviando il daemon (il **Save & restart** della WebUI fa questo).
+
+## Generale
+
+| Key | Default | Significato |
+|-----|---------|---------|
+| `ENABLED` | `1` | Avvia il daemon all'avvio. `0` lo disabilita del tutto. |
+| `START_IN_BFU` | `0` | `0`: avvia solo dopo il primo sblocco (AFU); i secret restano sullo storage credential-encrypted (CE). `1`: avvia anche prima del primo sblocco (BFU); i secret passano allo storage device-encrypted (DE), leggibili prima dello sblocco. |
+| `PORT` | `2222` | Porta di ascolto predefinita (le porte per-bind possono sovrascriverla in `LISTEN_ADDRESSES`). |
+
+## Ascolto / bind (componibili)
+
+È ammessa qualsiasi combinazione; i bind selezionati vengono uniti. Se cancelli tutto, VD Dropbear fa
+il bind su loopback anziché su ogni interfaccia.
+
+| Key | Default | Significato |
+|-----|---------|---------|
+| `LISTEN_LOOPBACK` | `1` | Ascolta solo su `127.0.0.1` / `::1`. |
+| `LISTEN_ALL` | `0` | Ascolta su ogni interfaccia (`0.0.0.0` / `::`); espone il dispositivo. |
+| `LISTEN_IPV4` | `1` | Includi i bind IPv4. |
+| `LISTEN_IPV6` | `1` | Includi i bind IPv6. |
+| `LISTEN_ADDRESSES` | `""` | Bind specifici aggiuntivi, separati da virgola: `addr` (usa `PORT`) o `addr:port`, IPv4 o IPv6. |
+
+## Identità
+
+| Key | Default | Significato |
+|-----|---------|---------|
+| `HIDE_IDENT` | `1` | Invia un banner d'identità SSH neutro così che gli scanner non possano riconoscere server/versione esatti. |
+| `IDENT_STRING` | `""` | Una stringa d'identità personalizzata. Vuota usa il default neutro incorporato. |
+
+## Autenticazione
+
+Un accesso viene eseguito con l'account con cui ti autentichi: **root** per impostazione predefinita, oppure un account con privilegi inferiori (`shell`, `system`). Le chiavi sono il default; le password sono opzionali.
+
+| Key | Default | Significato |
+|-----|---------|---------|
+| `PUBKEY_AUTH` | `1` | Consenti l'accesso con chiave pubblica (legge le authorized keys nel secret store). |
+| `PASSWORD_AUTH` | `0` | Consenti l'accesso con password. Quando è disattivato, il daemon viene avviato con l'autenticazione password disabilitata. |
+| `MAX_AUTH_TRIES` | `3` | Numero massimo di tentativi di autenticazione per connessione. |
+
+## Sessione / environment
+
+| Key | Default | Significato |
+|-----|---------|---------|
+| `LOGIN_SHELL` | `""` | Shell per la sessione. Vuota usa il default dell'account. |
+| `HOME_DIR` | `""` | `HOME` per la sessione. Vuota usa la directory del modulo. |
+| `EXTRA_ENV` | `""` | Environment aggiuntivo, `K=V;K2=V2`. |
+| `IDLE_TIMEOUT` | `0` | Disconnetti dopo N secondi di inattività. `0` disabilita. |
+| `KEEPALIVE` | `0` | Invia un keepalive ogni N secondi. `0` disabilita. |
+| `RECEIVE_WINDOW` | `""` | Dimensione della receive window di Dropbear. Vuota usa il default. |
+
+## Forwarding (disattivato per impostazione predefinita)
+
+| Key | Default | Significato |
+|-----|---------|---------|
+| `ALLOW_LOCAL_FORWARD` | `0` | Consenti il port forwarding locale (`-L`). |
+| `ALLOW_REMOTE_FORWARD` | `0` | Consenti il port forwarding remoto (`-R`). |
+| `GATEWAY_PORTS` | `0` | Consenti alle porte remote inoltrate di fare il bind su tutte le interfacce. |
+
+## Host key
+
+| Key | Default | Significato |
+|-----|---------|---------|
+| `HOSTKEY_TYPE` | `ed25519` | Tipo di host key: `ed25519`, `rsa` o `ecdsa`. Generata al primo avvio nel secret store. |
+
+## Il secret store
+
+Non configurato qui, risolto da `START_IN_BFU`:
+
+- **AFU (default):** `/data/misc_ce/0/vddropbear/secret`: credential-encrypted, disponibile solo dopo
+  che sblocchi il dispositivo.
+- **BFU:** `/data/adb/vddropbear/secret`: device-encrypted, leggibile prima del primo sblocco.
+
+Contiene la host key, `authorized_keys` e il file di hash `passwd`. Vedi
+[BUILDING.md](it-BUILDING) per il formato dell'hash delle password.
+
+
+<!-- doc-footer -->
+
+---
+
+> Questa documentazione è stata generata con Claude (Anthropic) ed è gestita da VD171. Correzioni e miglioramenti sono benvenuti; vedi [CONTRIBUTING.md](it-CONTRIBUTING).

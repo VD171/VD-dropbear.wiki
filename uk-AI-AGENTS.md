@@ -1,0 +1,90 @@
+**Languages:** [English](AI-AGENTS) | [العربية](ar-AI-AGENTS) | [Čeština](cs-AI-AGENTS) | [Deutsch](de-AI-AGENTS) | [Español](es-AI-AGENTS) | [فارسی](fa-AI-AGENTS) | [Français](fr-AI-AGENTS) | [हिन्दी](hi-AI-AGENTS) | [Bahasa Indonesia](in-AI-AGENTS) | [Italiano](it-AI-AGENTS) | [日本語](ja-AI-AGENTS) | [한국어](ko-AI-AGENTS) | [Nederlands](nl-AI-AGENTS) | [Polski](pl-AI-AGENTS) | [Português](pt-AI-AGENTS) | [Русский](ru-AI-AGENTS) | [Svenska](sv-AI-AGENTS) | [ไทย](th-AI-AGENTS) | [Türkçe](tr-AI-AGENTS) | Українська | [Tiếng Việt](vi-AI-AGENTS) | [中文](zh-AI-AGENTS)
+
+---
+
+<!--
+  ======================================================================
+   VD Dropbear  ::  standalone, configurable rooted SSH daemon
+   A private SSH server for KernelSU/APatch/Magisk. No invasive ADB exposure.
+   AI agents on your device.
+
+   Copyright (C) 2026  VD171
+   SPDX-License-Identifier: Apache-2.0
+
+   Licensed under the Apache License, Version 2.0; you may obtain a copy at
+   http://www.apache.org/licenses/LICENSE-2.0
+
+   Site           : https://vd171.ru
+   Site           : https://vd.priv8.ru
+   Source         : https://github.com/VD171/VD-dropbear
+   GitHub         : @VD171 https://github.com/VD171
+   XDA-Developers : @VD171 https://xdaforums.com/m/vd171.4699873/
+   XDA thread     : https://xdaforums.com/t/VD-Dropbear.4808524/
+   Telegram       : @VD_Priv8 https://t.me/VD_Priv8
+   Channel        : @Priv8_VD https://t.me/Priv8_VD
+   Discord        : @VD.Priv8 https://discord.com/users/1296831918989639721
+   E-mail         : vd.priv8@pm.me
+  ======================================================================
+-->
+
+> **Languages:** [English](uk-AI-AGENTS) · [العربية](uk-AI-AGENTS) · [Čeština](uk-AI-AGENTS) · [Deutsch](uk-AI-AGENTS) · [Español](uk-AI-AGENTS) · [فارسی](uk-AI-AGENTS) · [Français](uk-AI-AGENTS) · [हिन्दी](uk-AI-AGENTS) · [Bahasa Indonesia](uk-AI-AGENTS) · [Italiano](uk-AI-AGENTS) · [日本語](uk-AI-AGENTS) · [한국어](uk-AI-AGENTS) · [Nederlands](uk-AI-AGENTS) · [Polski](uk-AI-AGENTS) · [Português](uk-AI-AGENTS) · [Русский](uk-AI-AGENTS) · [Svenska](uk-AI-AGENTS) · [ไทย](uk-AI-AGENTS) · [Türkçe](uk-AI-AGENTS) · Українська · [Tiếng Việt](uk-AI-AGENTS) · [中文](uk-AI-AGENTS)
+
+---
+
+# AI-агенти на вашому пристрої
+
+Постійна точка доступу SSH перетворює ваш телефон на пристрій, яким **автономний AI-агент може
+керувати безпосередньо**. Будь-який агент, здатний працювати з оболонкою або з'єднанням SSH (Claude
+Code, aider, скрипт із LLM у циклі, ваша власна автоматизація) отримує справжню root-сесію на
+пристрої через мережу, без USB-кабелю й без жодного з налагоджувальних прапорців ADB, що викривають
+самі себе.
+
+Ця сторінка розгортає ідею, викладену в README.
+
+## Чому для агентів SSH, а не ADB
+
+ADB заявляє про себе: `adb_enabled` та `development_settings_enabled` доступні для читання будь-кому,
+з'єднання журналюється, і немає підтримуваного способу приховати, що налагодження ввімкнено (чи було
+ввімкнене). Агент, що працює через ADB, залишає цей слід на пристрої, і будь-який застосунок чи
+антифрод-SDK може його прочитати. VD Dropbear є приватною альтернативою: звичайний вхід через SSH, з
+обліковими даними, які ви контролюєте, і банером, що нічого не розкриває.
+
+## Що може робити агент
+
+Через одне з'єднання агент бачить звичайну Linux-подібну оболонку і може:
+
+- читати й редагувати файли, перемикати налаштування та керувати модулями, пакетами й службами;
+- сортувати журнали, завантажувати артефакти та запускати діагностику чи форензику за потреби;
+- переміщувати й синхронізувати файли в обидва боки через `scp` / `sftp` / `rsync`: резервні копії,
+  міграції, провізіонування;
+- керувати цілим парком root-пристроїв з одного місця, причому кожен доступний за власним ключем.
+
+Оскільки проєкт створено **дружнім до AI** (задокументований файл конфігурації, явний
+[env-контракт](../../patches/README.md) середовища виконання, передбачувані шляхи та статус у вигляді
+звичайного тексту) агент може зрозуміти, як ним користуватися, без здогадок.
+
+## Як робити це безпечно
+
+Це root, тож ставтеся до нього як до root:
+
+- надайте агенту його **власні облікові дані**, а не свої особисті, і спрямуйте його на обліковий запис із меншими привілеями (`shell`), якщо хочете обмежити його досяжність;
+- обмежте прив'язки мережами, яким ви довіряєте: loopback чи VPN, а не відкритий Інтернет
+  (див. [Конфігурацію](uk-CONFIGURATION));
+- тримайте автентифікацію за паролем вимкненою; ключ можна відкликати, і його ніколи не вводять вручну;
+- ви будь-коли можете відкликати ключ або зупинити демон із WebUI;
+- пам'ятайте, що типове з'єднання є повноцінною root-сесією; надавайте агенту лише той доступ, який
+  йому потрібен.
+
+## Мінімальне налаштування
+
+1. Згенеруйте пару ключів спеціально для агента.
+2. Додайте його публічний ключ у WebUI (**Authorized keys**).
+3. Прив'яжіться лише до loopback або вашого VPN, на нестандартному порту.
+4. Спрямуйте SSH-конфігурацію агента на пристрій і дайте йому працювати.
+
+
+<!-- doc-footer -->
+
+---
+
+> Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](uk-CONTRIBUTING).
