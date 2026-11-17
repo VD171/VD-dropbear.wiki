@@ -67,9 +67,8 @@ upstream به‌محض اینکه CI آن‌ها را بردارد، دوبار�
 و زمان‌بندی افشا را با شما هماهنگ خواهیم کرد. برای آسیب‌پذیری‌های خودِ Dropbear، لطفاً به upstream نیز در
 <https://matt.ucc.asn.au/dropbear/> گزارش دهید.
 
-
 <!-- doc-footer -->
 
 ---
 
-> این مستندات با Claude (Anthropic) تولید شده و توسط VD171 نگهداری می‌شود. اصلاحات و بهبودها خوش‌آمد است؛ به [CONTRIBUTING.md](fa-CONTRIBUTING) مراجعه کنید.
+> _این مستندات با Claude (Anthropic) تولید شده و توسط VD171 نگهداری می‌شود. اصلاحات و بهبودها خوش‌آمد است؛ به [CONTRIBUTING.md](fa-CONTRIBUTING) مراجعه کنید._

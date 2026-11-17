@@ -124,9 +124,8 @@ liệu. Xem [Mô hình bảo mật](#) trong README.
 - **SFTP/scp thất bại nhưng shell hoạt động.** Hãy chắc chắn `sftp-server` đóng gói kèm theo đã được
   phát hành cho ABI của bạn; trạng thái WebUI hiển thị ABI được phát hiện.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Chúng tôi hoan nghênh các chỉnh sửa và cải tiến; xem [CONTRIBUTING.md](vi-CONTRIBUTING).
+> _Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Chúng tôi hoan nghênh các chỉnh sửa và cải tiến; xem [CONTRIBUTING.md](vi-CONTRIBUTING)._

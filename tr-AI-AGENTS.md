@@ -80,9 +80,8 @@ Bu root'tur, o yüzden ona root gibi davranın:
 
 USB üzerinden, ADB olmadan: USB bağlantı paylaşımını açın ve yalnızca kablo bağlantısı için USB adresine bağlayın; kabloyla bağlı bir dizüstünde çalışan bir aracı için kullanışlıdır. Kullanıcı kılavuzuna bakın.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Bu belgeler Claude (Anthropic) ile oluşturulmuş olup VD171 tarafından yürütülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır; bkz. [CONTRIBUTING.md](tr-CONTRIBUTING).
+> _Bu belgeler Claude (Anthropic) ile oluşturulmuş olup VD171 tarafından yürütülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır; bkz. [CONTRIBUTING.md](tr-CONTRIBUTING)._

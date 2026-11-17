@@ -77,9 +77,8 @@ hinzufügst, halte Struktur und Abschnittsanker identisch zur englischen Version
 Nutze für Fehler und Funktionswünsche die Issue-Vorlagen. Für alles, was ein Gerät gefährden könnte,
 folge [`SECURITY.md`](de-SECURITY) und melde es privat, statt ein öffentliches Issue zu öffnen.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen; siehe [CONTRIBUTING.md](de-CONTRIBUTING).
+> _Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen; siehe [CONTRIBUTING.md](de-CONTRIBUTING)._

@@ -13,6 +13,7 @@
 - [[आर्किटेक्चर|hi-ARCHITECTURE]]
 - [[फ़ाइल संरचना|hi-FILE-STRUCTURE]]
 - [[आपके डिवाइस पर AI एजेंट|hi-AI-AGENTS]]
+- [[VD Dropbear बनाना|hi-BUILDING]]
 - [[VD Dropbear में योगदान|hi-CONTRIBUTING]]
 - [[आचार संहिता|hi-CODE_OF_CONDUCT]]
 - [[सुरक्षा नीति|hi-SECURITY]]

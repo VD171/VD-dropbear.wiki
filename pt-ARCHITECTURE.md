@@ -83,9 +83,8 @@ de configuração e gerenciamento de chaves e contas de senha. Todos os dados cr
 em base64, de modo que o shell nunca os interpreta; os hashes de senha são calculados no navegador com
 WebCrypto, de modo que a senha em texto claro nunca sai da página.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Esta documentação foi gerada com o Claude (Anthropic) e é mantida por VD171. Correções e melhorias são bem-vindas; veja [CONTRIBUTING.md](pt-CONTRIBUTING).
+> _Esta documentação foi gerada com o Claude (Anthropic) e é mantida por VD171. Correções e melhorias são bem-vindas; veja [CONTRIBUTING.md](pt-CONTRIBUTING)._

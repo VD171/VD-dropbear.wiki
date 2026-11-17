@@ -70,9 +70,8 @@
 
 Адаптировано из [Contributor Covenant](https://www.contributor-covenant.org), версия 2.1.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Эта документация создана с помощью Claude (Anthropic) и поддерживается VD171. Исправления и улучшения приветствуются; см. [CONTRIBUTING.md](ru-CONTRIBUTING).
+> _Эта документация создана с помощью Claude (Anthropic) и поддерживается VD171. Исправления и улучшения приветствуются; см. [CONTRIBUTING.md](ru-CONTRIBUTING)._

@@ -105,9 +105,8 @@ scp -P 2222 file root@192.168.42.129:/sdcard/
 - **別のマシンから接続できない。** おそらくまだループバックのみにバインドされています。必要なインターフェースを有効にして再起動してください。
 - **SFTP/scpは失敗するがシェルは動く。** 同梱の `sftp-server` があなたのABI向けに配布されているか確認してください；WebUIのステータスに検出されたABIが表示されます。
 
-
 <!-- doc-footer -->
 
 ---
 
-> このドキュメントは Claude (Anthropic) で生成され、VD171 によって保守されています。修正や改善を歓迎します。[CONTRIBUTING.md](ja-CONTRIBUTING) を参照してください。
+> _このドキュメントは Claude (Anthropic) で生成され、VD171 によって保守されています。修正や改善を歓迎します。[CONTRIBUTING.md](ja-CONTRIBUTING) を参照してください。_

@@ -107,9 +107,8 @@ Hier niet geconfigureerd, afgeleid van `START_IN_BFU`:
 
 Die bevat de hostsleutel, `authorized_keys`, en het `passwd`-hashbestand. Zie [BUILDING.md](nl-BUILDING) voor het formaat van de wachtwoordhash.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom; zie [CONTRIBUTING.md](nl-CONTRIBUTING).
+> _Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom; zie [CONTRIBUTING.md](nl-CONTRIBUTING)._

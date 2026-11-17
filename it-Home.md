@@ -13,6 +13,7 @@
 - [[Architettura|it-ARCHITECTURE]]
 - [[Struttura dei file|it-FILE-STRUCTURE]]
 - [[Agenti AI sul tuo dispositivo|it-AI-AGENTS]]
+- [[Compilare VD Dropbear|it-BUILDING]]
 - [[Contribuire a VD Dropbear|it-CONTRIBUTING]]
 - [[Codice di Condotta|it-CODE_OF_CONDUCT]]
 - [[Politica di Sicurezza|it-SECURITY]]

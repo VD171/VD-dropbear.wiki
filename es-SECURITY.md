@@ -71,9 +71,8 @@ Incluye la versión, una descripción y (a ser posible) una forma de reproducirl
 recibo, y coordinaremos contigo un arreglo y un calendario de divulgación. Para vulnerabilidades en
 Dropbear mismo, repórtalas también a upstream en <https://matt.ucc.asn.au/dropbear/>.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Esta documentación se generó con Claude (Anthropic) y la mantiene VD171. Las correcciones y mejoras son bienvenidas; consulta [CONTRIBUTING.md](es-CONTRIBUTING).
+> _Esta documentación se generó con Claude (Anthropic) y la mantiene VD171. Las correcciones y mejoras son bienvenidas; consulta [CONTRIBUTING.md](es-CONTRIBUTING)._

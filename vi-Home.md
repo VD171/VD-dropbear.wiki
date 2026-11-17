@@ -13,6 +13,7 @@
 - [[Kiến trúc|vi-ARCHITECTURE]]
 - [[Cấu trúc tệp|vi-FILE-STRUCTURE]]
 - [[Các tác nhân AI trên thiết bị của bạn|vi-AI-AGENTS]]
+- [[Biên dịch VD Dropbear|vi-BUILDING]]
 - [[Đóng góp cho VD Dropbear|vi-CONTRIBUTING]]
 - [[Quy tắc ứng xử|vi-CODE_OF_CONDUCT]]
 - [[Chính sách bảo mật|vi-SECURITY]]

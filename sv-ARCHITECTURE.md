@@ -81,9 +81,8 @@ av konfiguration och hantering av nycklar och lösenordskonton. All data passera
 base64-kodad, så skalet tolkar den aldrig; lösenordshashar beräknas i webbläsaren med WebCrypto, så det
 klartextlösenordet lämnar aldrig sidan.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar välkomnas; se [CONTRIBUTING.md](sv-CONTRIBUTING).
+> _Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar välkomnas; se [CONTRIBUTING.md](sv-CONTRIBUTING)._

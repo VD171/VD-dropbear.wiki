@@ -78,9 +78,8 @@ To jest root, więc traktuj go jak roota:
 
 Przez USB, bez ADB: włącz tethering USB i przypnij do adresu USB dla połączenia tylko przez kabel, przydatne dla agenta na podłączonym laptopie. Zobacz przewodnik użytkownika.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Ta dokumentacja została wygenerowana za pomocą Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane; zobacz [CONTRIBUTING.md](pl-CONTRIBUTING).
+> _Ta dokumentacja została wygenerowana za pomocą Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane; zobacz [CONTRIBUTING.md](pl-CONTRIBUTING)._

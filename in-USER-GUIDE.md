@@ -123,9 +123,8 @@ unlock: sebuah trade-off yang disengaja dan terdokumentasi. Lihat [Security mode
 - **SFTP/scp gagal tetapi shell berfungsi.** Pastikan `sftp-server` yang disertakan dikirim untuk ABI
   Anda; status WebUI menampilkan ABI yang terdeteksi.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](in-CONTRIBUTING).
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](in-CONTRIBUTING)._

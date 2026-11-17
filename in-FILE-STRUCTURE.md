@@ -76,9 +76,8 @@ Konfigurasi runtime dan secret sengaja dipertahankan ketika Anda meng-uninstall,
 ulang mempertahankan pengaturan dan kunci Anda. Untuk menghapusnya, singkirkan direktori-direktori itu
 secara manual.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](in-CONTRIBUTING).
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](in-CONTRIBUTING)._

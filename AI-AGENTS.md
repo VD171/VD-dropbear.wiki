@@ -78,9 +78,8 @@ This is root, so treat it like root:
 
 Over USB, with no ADB: turn on USB tethering and bind to its USB address for a cable-only link, handy for an agent on a tethered laptop. See the user guide.
 
-
 <!-- doc-footer -->
 
 ---
 
-> This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [CONTRIBUTING.md](CONTRIBUTING).
+> _This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [CONTRIBUTING.md](CONTRIBUTING)._

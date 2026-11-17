@@ -80,9 +80,8 @@ Das ist Root, also behandle es wie Root:
 
 Über USB, ohne ADB: Schalte USB-Tethering ein und binde an die USB-Adresse für eine reine Kabelverbindung, praktisch für einen Agenten auf einem per Kabel verbundenen Laptop. Siehe das Benutzerhandbuch.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen; siehe [CONTRIBUTING.md](de-CONTRIBUTING).
+> _Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen; siehe [CONTRIBUTING.md](de-CONTRIBUTING)._

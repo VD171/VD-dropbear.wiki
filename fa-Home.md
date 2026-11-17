@@ -13,6 +13,7 @@
 - [[معماری|fa-ARCHITECTURE]]
 - [[ساختار فایل‌ها|fa-FILE-STRUCTURE]]
 - [[عامل‌های هوش مصنوعی روی دستگاه شما|fa-AI-AGENTS]]
+- [[ساخت VD Dropbear|fa-BUILDING]]
 - [[مشارکت در VD Dropbear|fa-CONTRIBUTING]]
 - [[آیین‌نامهٔ رفتار|fa-CODE_OF_CONDUCT]]
 - [[سیاست امنیتی|fa-SECURITY]]

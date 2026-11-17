@@ -69,9 +69,8 @@ READMEとドキュメントは多くの言語で維持されています（`READ
 
 バグと機能要望にはissueテンプレートを使ってください。デバイスを危険にさらしうるものについては、[`SECURITY.md`](ja-SECURITY) に従い、公開のissueを開く代わりに非公開で報告してください。
 
-
 <!-- doc-footer -->
 
 ---
 
-> このドキュメントは Claude (Anthropic) で生成され、VD171 によって保守されています。修正や改善を歓迎します。[CONTRIBUTING.md](ja-CONTRIBUTING) を参照してください。
+> _このドキュメントは Claude (Anthropic) で生成され、VD171 によって保守されています。修正や改善を歓迎します。[CONTRIBUTING.md](ja-CONTRIBUTING) を参照してください。_

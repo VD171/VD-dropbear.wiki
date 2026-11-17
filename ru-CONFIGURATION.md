@@ -114,9 +114,8 @@
 Оно хранит ключ хоста, `authorized_keys` и файл хешей `passwd`. См.
 [BUILDING.md](ru-BUILDING) для формата хеша пароля.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Эта документация создана с помощью Claude (Anthropic) и поддерживается VD171. Исправления и улучшения приветствуются; см. [CONTRIBUTING.md](ru-CONTRIBUTING).
+> _Эта документация создана с помощью Claude (Anthropic) и поддерживается VD171. Исправления и улучшения приветствуются; см. [CONTRIBUTING.md](ru-CONTRIBUTING)._

@@ -76,9 +76,8 @@ Cấu hình thời gian chạy và các secret được giữ lại một cách 
 cài lại giữ nguyên các thiết lập và khóa của bạn. Để xóa sạch chúng, hãy tự tay gỡ bỏ những thư mục
 đó.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Chúng tôi hoan nghênh các chỉnh sửa và cải tiến; xem [CONTRIBUTING.md](vi-CONTRIBUTING).
+> _Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Chúng tôi hoan nghênh các chỉnh sửa và cải tiến; xem [CONTRIBUTING.md](vi-CONTRIBUTING)._

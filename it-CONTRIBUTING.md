@@ -78,9 +78,8 @@ Usa i template delle issue per bug e richieste di funzionalità. Per qualsiasi c
 un dispositivo, segui [`SECURITY.md`](it-SECURITY) e segnala in privato anziché aprire una issue
 pubblica.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Questa documentazione è stata generata con Claude (Anthropic) ed è gestita da VD171. Correzioni e miglioramenti sono benvenuti; vedi [CONTRIBUTING.md](it-CONTRIBUTING).
+> _Questa documentazione è stata generata con Claude (Anthropic) ed è gestita da VD171. Correzioni e miglioramenti sono benvenuti; vedi [CONTRIBUTING.md](it-CONTRIBUTING)._

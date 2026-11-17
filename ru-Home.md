@@ -13,6 +13,7 @@
 - [[Архитектура|ru-ARCHITECTURE]]
 - [[Структура файлов|ru-FILE-STRUCTURE]]
 - [[Агенты ИИ на вашем устройстве|ru-AI-AGENTS]]
+- [[Сборка VD Dropbear|ru-BUILDING]]
 - [[Участие в VD Dropbear|ru-CONTRIBUTING]]
 - [[Кодекс поведения|ru-CODE_OF_CONDUCT]]
 - [[Политика безопасности|ru-SECURITY]]

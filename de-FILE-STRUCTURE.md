@@ -76,9 +76,8 @@ Die Laufzeitkonfiguration und die Geheimnisse bleiben bei der Deinstallation abs
 sodass eine Neuinstallation deine Einstellungen und Schlüssel behält. Um sie zu löschen, entferne
 diese Verzeichnisse von Hand.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen; siehe [CONTRIBUTING.md](de-CONTRIBUTING).
+> _Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen; siehe [CONTRIBUTING.md](de-CONTRIBUTING)._

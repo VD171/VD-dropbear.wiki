@@ -68,9 +68,8 @@ Sertakan versi, deskripsi, dan (idealnya) langkah reproduksi. Anda akan menerima
 akan menyelaraskan jadwal perbaikan dan pengungkapan bersama Anda. Untuk kerentanan di Dropbear itu
 sendiri, mohon laporkan juga ke upstream di <https://matt.ucc.asn.au/dropbear/>.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](in-CONTRIBUTING).
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](in-CONTRIBUTING)._

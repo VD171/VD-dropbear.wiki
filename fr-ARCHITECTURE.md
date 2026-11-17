@@ -86,9 +86,8 @@ pont encodées en base64, de sorte que le shell ne les interprète jamais ; les 
 sont calculés dans le navigateur avec WebCrypto, si bien que le mot de passe en clair ne quitte jamais la
 page.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues ; voir [CONTRIBUTING.md](fr-CONTRIBUTING).
+> _Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues ; voir [CONTRIBUTING.md](fr-CONTRIBUTING)._

@@ -123,9 +123,8 @@ scp -P 2222 file root@192.168.42.129:/sdcard/
 - **SFTP/scp ล้มเหลวแต่เชลล์ทำงานได้** ให้แน่ใจว่า `sftp-server` ที่รวมมาถูกส่งมอบสำหรับ ABI ของคุณ;
   สถานะใน WebUI แสดง ABI ที่ตรวจพบ
 
-
 <!-- doc-footer -->
 
 ---
 
-> เอกสารนี้สร้างขึ้นด้วย Claude (Anthropic) และดูแลโดย VD171 ยินดีรับการแก้ไขและการปรับปรุง ดู [CONTRIBUTING.md](th-CONTRIBUTING)
+> _เอกสารนี้สร้างขึ้นด้วย Claude (Anthropic) และดูแลโดย VD171 ยินดีรับการแก้ไขและการปรับปรุง ดู [CONTRIBUTING.md](th-CONTRIBUTING)_

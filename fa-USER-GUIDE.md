@@ -120,9 +120,8 @@ scp -P 2222 file root@192.168.42.129:/sdcard/
 - **SFTP/scp شکست می‌خورد اما شل کار می‌کند.** مطمئن شوید `sftp-server` همراه، برای ABI شما عرضه شده است؛
   وضعیت WebUI، ABI شناسایی‌شده را نشان می‌دهد.
 
-
 <!-- doc-footer -->
 
 ---
 
-> این مستندات با Claude (Anthropic) تولید شده و توسط VD171 نگهداری می‌شود. اصلاحات و بهبودها خوش‌آمد است؛ به [CONTRIBUTING.md](fa-CONTRIBUTING) مراجعه کنید.
+> _این مستندات با Claude (Anthropic) تولید شده و توسط VD171 نگهداری می‌شود. اصلاحات و بهبودها خوش‌آمد است؛ به [CONTRIBUTING.md](fa-CONTRIBUTING) مراجعه کنید._

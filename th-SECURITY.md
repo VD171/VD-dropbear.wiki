@@ -67,9 +67,8 @@ VD Dropbear เริ่ม SSH server และ **ทุกการเชื�
 กำหนดเวลาสำหรับการแก้ไขและการเปิดเผยกับคุณ สำหรับช่องโหว่ใน Dropbear เอง
 โปรดรายงานไปยัง upstream ที่ <https://matt.ucc.asn.au/dropbear/> ด้วย
 
-
 <!-- doc-footer -->
 
 ---
 
-> เอกสารนี้สร้างขึ้นด้วย Claude (Anthropic) และดูแลโดย VD171 ยินดีรับการแก้ไขและการปรับปรุง ดู [CONTRIBUTING.md](th-CONTRIBUTING)
+> _เอกสารนี้สร้างขึ้นด้วย Claude (Anthropic) และดูแลโดย VD171 ยินดีรับการแก้ไขและการปรับปรุง ดู [CONTRIBUTING.md](th-CONTRIBUTING)_

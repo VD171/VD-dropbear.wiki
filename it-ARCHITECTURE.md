@@ -82,9 +82,8 @@ della configurazione e gestione di chiavi e account password. Tutti i dati attra
 codificati in base64, così la shell non li interpreta mai; gli hash delle password sono calcolati nel
 browser con WebCrypto, così la password in chiaro non lascia mai la pagina.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Questa documentazione è stata generata con Claude (Anthropic) ed è gestita da VD171. Correzioni e miglioramenti sono benvenuti; vedi [CONTRIBUTING.md](it-CONTRIBUTING).
+> _Questa documentazione è stata generata con Claude (Anthropic) ed è gestita da VD171. Correzioni e miglioramenti sono benvenuti; vedi [CONTRIBUTING.md](it-CONTRIBUTING)._

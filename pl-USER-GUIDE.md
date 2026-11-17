@@ -127,9 +127,8 @@ który jest czytelny przed odblokowaniem: to celowy, udokumentowany kompromis. Z
 - **SFTP/scp zawodzi, ale powłoka działa.** Upewnij się, że dołączony `sftp-server` został dostarczony
   dla Twojego ABI; status WebUI pokazuje wykryte ABI.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Ta dokumentacja została wygenerowana za pomocą Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane; zobacz [CONTRIBUTING.md](pl-CONTRIBUTING).
+> _Ta dokumentacja została wygenerowana za pomocą Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane; zobacz [CONTRIBUTING.md](pl-CONTRIBUTING)._

@@ -13,6 +13,7 @@
 - [[Arkitektur|sv-ARCHITECTURE]]
 - [[Filstruktur|sv-FILE-STRUCTURE]]
 - [[AI-agenter på din enhet|sv-AI-AGENTS]]
+- [[Bygga VD Dropbear|sv-BUILDING]]
 - [[Bidra till VD Dropbear|sv-CONTRIBUTING]]
 - [[Uppförandekod|sv-CODE_OF_CONDUCT]]
 - [[Säkerhetspolicy|sv-SECURITY]]

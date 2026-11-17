@@ -81,9 +81,8 @@ và quản lý khóa cùng các tài khoản mật khẩu. Mọi dữ liệu đi
 shell không bao giờ diễn giải nó; các hash mật khẩu được tính trong trình duyệt bằng WebCrypto, nên mật
 khẩu dạng văn bản rõ không bao giờ rời khỏi trang.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Chúng tôi hoan nghênh các chỉnh sửa và cải tiến; xem [CONTRIBUTING.md](vi-CONTRIBUTING).
+> _Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Chúng tôi hoan nghênh các chỉnh sửa và cải tiến; xem [CONTRIBUTING.md](vi-CONTRIBUTING)._

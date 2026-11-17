@@ -71,9 +71,8 @@ Hãy bao gồm phiên bản, một mô tả, và (lý tưởng là) cách tái h
 chúng tôi sẽ phối hợp với bạn về bản sửa và mốc thời gian công bố. Với các lỗ hổng trong chính Dropbear,
 vui lòng cũng báo cáo lên upstream tại <https://matt.ucc.asn.au/dropbear/>.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Chúng tôi hoan nghênh các chỉnh sửa và cải tiến; xem [CONTRIBUTING.md](vi-CONTRIBUTING).
+> _Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Chúng tôi hoan nghênh các chỉnh sửa và cải tiến; xem [CONTRIBUTING.md](vi-CONTRIBUTING)._

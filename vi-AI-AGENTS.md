@@ -78,9 +78,8 @@ trạng thái ở dạng văn bản thuần) một tác nhân có thể tự tì
 
 Qua USB, không ADB: bật chia sẻ kết nối USB và bind vào địa chỉ USB để có liên kết chỉ qua cáp, tiện cho một agent trên laptop đã kết nối. Xem hướng dẫn người dùng.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Chúng tôi hoan nghênh các chỉnh sửa và cải tiến; xem [CONTRIBUTING.md](vi-CONTRIBUTING).
+> _Tài liệu này được tạo bằng Claude (Anthropic) và được duy trì bởi VD171. Chúng tôi hoan nghênh các chỉnh sửa và cải tiến; xem [CONTRIBUTING.md](vi-CONTRIBUTING)._

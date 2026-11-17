@@ -1,4 +1,4 @@
-**Languages:** English
+**Languages:** English | [العربية](ar-BUILDING) | [Čeština](cs-BUILDING) | [Deutsch](de-BUILDING) | [Español](es-BUILDING) | [فارسی](fa-BUILDING) | [Français](fr-BUILDING) | [हिन्दी](hi-BUILDING) | [Bahasa Indonesia](in-BUILDING) | [Italiano](it-BUILDING) | [日本語](ja-BUILDING) | [한국어](ko-BUILDING) | [Nederlands](nl-BUILDING) | [Polski](pl-BUILDING) | [Português](pt-BUILDING) | [Русский](ru-BUILDING) | [Svenska](sv-BUILDING) | [ไทย](th-BUILDING) | [Türkçe](tr-BUILDING) | [Українська](uk-BUILDING) | [Tiếng Việt](vi-BUILDING) | [中文](zh-BUILDING)
 
 ---
 
@@ -26,6 +26,7 @@
    E-mail         : vd.priv8@pm.me
   ======================================================================
 -->
+
 
 # Building VD Dropbear
 
@@ -226,9 +227,8 @@ make PROGRAMS="dropbear dropbearkey" -j"$(nproc)"
 file ./dropbear   # -> dynamically linked, interpreter /system/bin/linker64, for Android 24
 ```
 
-
 <!-- doc-footer -->
 
 ---
 
-> This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [CONTRIBUTING.md](CONTRIBUTING).
+> _This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [CONTRIBUTING.md](CONTRIBUTING)._

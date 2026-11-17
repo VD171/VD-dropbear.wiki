@@ -75,9 +75,8 @@ UPSTREAM_VERSION            the pinned upstream Dropbear tag
 يُحتفَظ عمداً بإعدادات وقت التشغيل والأسرار عند إلغاء التثبيت، فتحافظ إعادة التثبيت على إعداداتك
 ومفاتيحك. ولمسحها، احذف تلك الأدلة يدوياً.
 
-
 <!-- doc-footer -->
 
 ---
 
-> تم إنشاء هذا التوثيق باستخدام Claude (Anthropic) ويتولى صيانته VD171. التصحيحات والتحسينات مرحّب بها؛ راجع [CONTRIBUTING.md](ar-CONTRIBUTING).
+> _تم إنشاء هذا التوثيق باستخدام Claude (Anthropic) ويتولى صيانته VD171. التصحيحات والتحسينات مرحّب بها؛ راجع [CONTRIBUTING.md](ar-CONTRIBUTING)._

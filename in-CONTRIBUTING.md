@@ -77,9 +77,8 @@ Gunakan templat issue untuk bug dan permintaan fitur. Untuk apa pun yang bisa me
 perangkat, ikuti [`SECURITY.md`](in-SECURITY) dan laporkan secara pribadi alih-alih membuka issue
 publik.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](in-CONTRIBUTING).
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](in-CONTRIBUTING)._

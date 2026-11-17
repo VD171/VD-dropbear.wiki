@@ -69,9 +69,8 @@ Uveď verzi, popis a (ideálně) postup reprodukce. Dostaneš potvrzení o přij
 opravu a časový plán zveřejnění. U zranitelností v samotném Dropbearu prosím nahlas také upstream na
 <https://matt.ucc.asn.au/dropbear/>.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Tato dokumentace byla vytvořena pomocí Claude (Anthropic) a spravuje ji VD171. Opravy a vylepšení jsou vítány; viz [CONTRIBUTING.md](cs-CONTRIBUTING).
+> _Tato dokumentace byla vytvořena pomocí Claude (Anthropic) a spravuje ji VD171. Opravy a vylepšení jsou vítány; viz [CONTRIBUTING.md](cs-CONTRIBUTING)._

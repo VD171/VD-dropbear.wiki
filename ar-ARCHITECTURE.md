@@ -80,9 +80,8 @@ VD Dropbear هو وحدة KernelSU / APatch / Magisk تشغّل خادم Dropbea
 base64، فلا تفسّرها الصدفة أبداً؛ وتُحسَب بصمات كلمات المرور في المتصفح باستخدام WebCrypto، فلا تغادر
 كلمة المرور الصريحة الصفحة أبداً.
 
-
 <!-- doc-footer -->
 
 ---
 
-> تم إنشاء هذا التوثيق باستخدام Claude (Anthropic) ويتولى صيانته VD171. التصحيحات والتحسينات مرحّب بها؛ راجع [CONTRIBUTING.md](ar-CONTRIBUTING).
+> _تم إنشاء هذا التوثيق باستخدام Claude (Anthropic) ويتولى صيانته VD171. التصحيحات والتحسينات مرحّب بها؛ راجع [CONTRIBUTING.md](ar-CONTRIBUTING)._

@@ -77,9 +77,8 @@ estrutura e as âncoras de seção idênticas às da versão em inglês.
 Use os templates de issue para bugs e pedidos de recurso. Para qualquer coisa que possa comprometer um
 dispositivo, siga o [`SECURITY.md`](pt-SECURITY) e relate em privado em vez de abrir uma issue pública.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Esta documentação foi gerada com o Claude (Anthropic) e é mantida por VD171. Correções e melhorias são bem-vindas; veja [CONTRIBUTING.md](pt-CONTRIBUTING).
+> _Esta documentação foi gerada com o Claude (Anthropic) e é mantida por VD171. Correções e melhorias são bem-vindas; veja [CONTRIBUTING.md](pt-CONTRIBUTING)._

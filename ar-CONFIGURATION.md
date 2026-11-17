@@ -113,9 +113,8 @@
 يحتوي على مفتاح المضيف و`authorized_keys` وملف بصمات `passwd`. انظر
 [BUILDING.md](ar-BUILDING) لمعرفة صيغة بصمة كلمة المرور.
 
-
 <!-- doc-footer -->
 
 ---
 
-> تم إنشاء هذا التوثيق باستخدام Claude (Anthropic) ويتولى صيانته VD171. التصحيحات والتحسينات مرحّب بها؛ راجع [CONTRIBUTING.md](ar-CONTRIBUTING).
+> _تم إنشاء هذا التوثيق باستخدام Claude (Anthropic) ويتولى صيانته VD171. التصحيحات والتحسينات مرحّب بها؛ راجع [CONTRIBUTING.md](ar-CONTRIBUTING)._

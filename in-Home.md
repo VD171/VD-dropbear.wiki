@@ -13,6 +13,7 @@
 - [[Arsitektur|in-ARCHITECTURE]]
 - [[Struktur berkas|in-FILE-STRUCTURE]]
 - [[Agen AI di perangkat Anda|in-AI-AGENTS]]
+- [[Membangun VD Dropbear|in-BUILDING]]
 - [[Berkontribusi ke VD Dropbear|in-CONTRIBUTING]]
 - [[Kode Etik|in-CODE_OF_CONDUCT]]
 - [[Kebijakan Keamanan|in-SECURITY]]

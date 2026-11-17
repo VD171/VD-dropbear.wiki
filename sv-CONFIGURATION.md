@@ -114,9 +114,8 @@ Konfigureras inte här, löses upp utifrån `START_IN_BFU`:
 Det innehåller värdnyckeln, `authorized_keys` och `passwd`-hashfilen. Se
 [BUILDING.md](sv-BUILDING) för lösenordshashens format.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar välkomnas; se [CONTRIBUTING.md](sv-CONTRIBUTING).
+> _Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar välkomnas; se [CONTRIBUTING.md](sv-CONTRIBUTING)._

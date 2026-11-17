@@ -13,6 +13,7 @@
 - [[Architektura|cs-ARCHITECTURE]]
 - [[Struktura souborů|cs-FILE-STRUCTURE]]
 - [[Agenti umělé inteligence na tvém zařízení|cs-AI-AGENTS]]
+- [[Sestavení VD Dropbear|cs-BUILDING]]
 - [[Přispívání do VD Dropbear|cs-CONTRIBUTING]]
 - [[Kodex chování|cs-CODE_OF_CONDUCT]]
 - [[Zásady zabezpečení|cs-SECURITY]]

@@ -71,9 +71,8 @@ inapproprié, menaçant ou nuisible.
 
 Adapté du [Contributor Covenant](https://www.contributor-covenant.org), version 2.1.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues ; voir [CONTRIBUTING.md](fr-CONTRIBUTING).
+> _Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues ; voir [CONTRIBUTING.md](fr-CONTRIBUTING)._

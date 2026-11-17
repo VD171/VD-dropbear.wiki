@@ -68,9 +68,8 @@ Podaj wersję, opis oraz (najlepiej) sposób odtworzenia. Otrzymasz potwierdzeni
 poprawkę oraz harmonogram ujawnienia. W przypadku podatności w samym Dropbearze prosimy zgłosić je także
 do upstreamu pod adresem <https://matt.ucc.asn.au/dropbear/>.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Ta dokumentacja została wygenerowana za pomocą Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane; zobacz [CONTRIBUTING.md](pl-CONTRIBUTING).
+> _Ta dokumentacja została wygenerowana za pomocą Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane; zobacz [CONTRIBUTING.md](pl-CONTRIBUTING)._

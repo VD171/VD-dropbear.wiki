@@ -85,9 +85,8 @@ escritura de la configuración, y gestión de claves y cuentas con contraseña. 
 puente codificados en base64, de modo que la shell nunca los interpreta; los hashes de contraseña se
 calculan en el navegador con WebCrypto, así que la contraseña en texto claro nunca sale de la página.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Esta documentación se generó con Claude (Anthropic) y la mantiene VD171. Las correcciones y mejoras son bienvenidas; consulta [CONTRIBUTING.md](es-CONTRIBUTING).
+> _Esta documentación se generó con Claude (Anthropic) y la mantiene VD171. Las correcciones y mejoras son bienvenidas; consulta [CONTRIBUTING.md](es-CONTRIBUTING)._

@@ -124,9 +124,8 @@ bilinçli, belgelenmiş bir takas. README'deki [Güvenlik modeli](#) bölümüne
 - **SFTP/scp başarısız oluyor ama kabuk çalışıyor.** Paket içindeki `sftp-server`'ın ABI'niz için
   gönderildiğinden emin olun; WebUI durumu algılanan ABI'yi gösterir.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Bu belgeler Claude (Anthropic) ile oluşturulmuş olup VD171 tarafından yürütülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır; bkz. [CONTRIBUTING.md](tr-CONTRIBUTING).
+> _Bu belgeler Claude (Anthropic) ile oluşturulmuş olup VD171 tarafından yürütülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır; bkz. [CONTRIBUTING.md](tr-CONTRIBUTING)._

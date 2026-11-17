@@ -115,9 +115,8 @@ Non configuré ici, résolu à partir de `START_IN_BFU` :
 Il contient la host key, `authorized_keys` et le fichier de hachages `passwd`. Voir
 [BUILDING.md](fr-BUILDING) pour le format du hachage de mot de passe.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues ; voir [CONTRIBUTING.md](fr-CONTRIBUTING).
+> _Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues ; voir [CONTRIBUTING.md](fr-CONTRIBUTING)._

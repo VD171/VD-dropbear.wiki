@@ -13,6 +13,7 @@
 - [[สถาปัตยกรรม|th-ARCHITECTURE]]
 - [[โครงสร้างไฟล์|th-FILE-STRUCTURE]]
 - [[เอเจนต์ AI บนอุปกรณ์ของคุณ|th-AI-AGENTS]]
+- [[การสร้าง VD Dropbear|th-BUILDING]]
 - [[การมีส่วนร่วมกับ VD Dropbear|th-CONTRIBUTING]]
 - [[จรรยาบรรณ|th-CODE_OF_CONDUCT]]
 - [[นโยบายความปลอดภัย|th-SECURITY]]

@@ -114,9 +114,8 @@ loopback باند می‌شود.
 این انبار host key، `authorized_keys` و فایل هش `passwd` را نگه می‌دارد. برای قالب هش رمز عبور به
 [BUILDING.md](fa-BUILDING) نگاه کنید.
 
-
 <!-- doc-footer -->
 
 ---
 
-> این مستندات با Claude (Anthropic) تولید شده و توسط VD171 نگهداری می‌شود. اصلاحات و بهبودها خوش‌آمد است؛ به [CONTRIBUTING.md](fa-CONTRIBUTING) مراجعه کنید.
+> _این مستندات با Claude (Anthropic) تولید شده و توسط VD171 نگهداری می‌شود. اصلاحات و بهبودها خوش‌آمد است؛ به [CONTRIBUTING.md](fa-CONTRIBUTING) مراجعه کنید._

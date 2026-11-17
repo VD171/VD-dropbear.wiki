@@ -13,6 +13,7 @@
 - [[Архітектура|uk-ARCHITECTURE]]
 - [[Структура файлів|uk-FILE-STRUCTURE]]
 - [[AI-агенти на вашому пристрої|uk-AI-AGENTS]]
+- [[Збірка VD Dropbear|uk-BUILDING]]
 - [[Внесок у VD Dropbear|uk-CONTRIBUTING]]
 - [[Кодекс поведінки|uk-CODE_OF_CONDUCT]]
 - [[Політика безпеки|uk-SECURITY]]

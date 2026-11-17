@@ -115,9 +115,8 @@ Not configured here; resolved from `START_IN_BFU`:
 It holds the host key, `authorized_keys`, and the `passwd` hash file. See
 [BUILDING.md](BUILDING) for the password hash format.
 
-
 <!-- doc-footer -->
 
 ---
 
-> This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [CONTRIBUTING.md](CONTRIBUTING).
+> _This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [CONTRIBUTING.md](CONTRIBUTING)._

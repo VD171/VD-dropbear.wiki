@@ -13,6 +13,7 @@
 - [[Architectuur|nl-ARCHITECTURE]]
 - [[Bestandsstructuur|nl-FILE-STRUCTURE]]
 - [[AI-agents op je toestel|nl-AI-AGENTS]]
+- [[VD Dropbear bouwen|nl-BUILDING]]
 - [[Bijdragen aan VD Dropbear|nl-CONTRIBUTING]]
 - [[Gedragscode|nl-CODE_OF_CONDUCT]]
 - [[Beveiligingsbeleid|nl-SECURITY]]

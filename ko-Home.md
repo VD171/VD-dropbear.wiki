@@ -13,6 +13,7 @@
 - [[아키텍처|ko-ARCHITECTURE]]
 - [[파일 구조|ko-FILE-STRUCTURE]]
 - [[기기 위의 AI 에이전트|ko-AI-AGENTS]]
+- [[VD Dropbear 빌드|ko-BUILDING]]
 - [[VD Dropbear에 기여하기|ko-CONTRIBUTING]]
 - [[행동 강령|ko-CODE_OF_CONDUCT]]
 - [[보안 정책|ko-SECURITY]]

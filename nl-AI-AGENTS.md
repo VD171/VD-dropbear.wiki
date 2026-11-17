@@ -68,9 +68,8 @@ Dit is root, dus behandel het als root:
 
 Via USB, zonder ADB: zet USB-tethering aan en bind aan het USB-adres voor een verbinding alleen via de kabel, handig voor een agent op een gekoppelde laptop. Zie de gebruikershandleiding.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom; zie [CONTRIBUTING.md](nl-CONTRIBUTING).
+> _Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom; zie [CONTRIBUTING.md](nl-CONTRIBUTING)._

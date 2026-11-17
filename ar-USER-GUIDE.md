@@ -121,9 +121,8 @@ scp -P 2222 file root@192.168.42.129:/sdcard/
 - **تفشل SFTP/scp لكن الصدفة تعمل.** تأكد أن `sftp-server` المُضمَّن قد شُحِن لمعمارية ABI الخاصة بك؛
   تعرض حالة WebUI الـ ABI المكتشَفة.
 
-
 <!-- doc-footer -->
 
 ---
 
-> تم إنشاء هذا التوثيق باستخدام Claude (Anthropic) ويتولى صيانته VD171. التصحيحات والتحسينات مرحّب بها؛ راجع [CONTRIBUTING.md](ar-CONTRIBUTING).
+> _تم إنشاء هذا التوثيق باستخدام Claude (Anthropic) ويتولى صيانته VD171. التصحيحات والتحسينات مرحّب بها؛ راجع [CONTRIBUTING.md](ar-CONTRIBUTING)._

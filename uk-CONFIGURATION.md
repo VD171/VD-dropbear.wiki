@@ -115,9 +115,8 @@
 Воно містить host key, `authorized_keys` та файл хешів `passwd`. Формат хешу пароля див. у
 [BUILDING.md](uk-BUILDING).
 
-
 <!-- doc-footer -->
 
 ---
 
-> Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](uk-CONTRIBUTING).
+> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](uk-CONTRIBUTING)._

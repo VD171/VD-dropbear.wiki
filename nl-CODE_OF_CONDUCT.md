@@ -62,9 +62,8 @@ Meld onacceptabel gedrag aan **vd.priv8@pm.me**. Meldingen worden discreet behan
 
 Aangepast van het [Contributor Covenant](https://www.contributor-covenant.org), versie 2.1.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom; zie [CONTRIBUTING.md](nl-CONTRIBUTING).
+> _Deze documentatie is gegenereerd met Claude (Anthropic) en wordt onderhouden door VD171. Correcties en verbeteringen zijn welkom; zie [CONTRIBUTING.md](nl-CONTRIBUTING)._

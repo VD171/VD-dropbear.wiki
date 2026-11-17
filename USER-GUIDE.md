@@ -124,9 +124,8 @@ device-encrypted storage, which is readable before unlock: a deliberate, documen
 - **SFTP/scp fails but shell works.** Make sure the bundled `sftp-server` shipped for your ABI; the
   WebUI status shows the detected ABI.
 
-
 <!-- doc-footer -->
 
 ---
 
-> This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [CONTRIBUTING.md](CONTRIBUTING).
+> _This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [CONTRIBUTING.md](CONTRIBUTING)._

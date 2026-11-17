@@ -78,9 +78,8 @@ Utilisez les modèles de tickets pour les bugs et les demandes de fonctionnalit�
 pourrait compromettre un appareil, suivez [`SECURITY.md`](fr-SECURITY) et signalez-le en privé plutôt que
 d'ouvrir un ticket public.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues ; voir [CONTRIBUTING.md](fr-CONTRIBUTING).
+> _Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues ; voir [CONTRIBUTING.md](fr-CONTRIBUTING)._

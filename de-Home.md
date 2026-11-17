@@ -13,6 +13,7 @@
 - [[Architektur|de-ARCHITECTURE]]
 - [[Dateistruktur|de-FILE-STRUCTURE]]
 - [[KI-Agenten auf deinem Gerät|de-AI-AGENTS]]
+- [[VD Dropbear bauen|de-BUILDING]]
 - [[Zu VD Dropbear beitragen|de-CONTRIBUTING]]
 - [[Verhaltenskodex|de-CODE_OF_CONDUCT]]
 - [[Sicherheitsrichtlinie|de-SECURITY]]

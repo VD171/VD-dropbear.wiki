@@ -78,9 +78,8 @@ Hatalar ve özellik istekleri için sorun şablonlarını kullanın. Bir cihazı
 için, [`SECURITY.md`](tr-SECURITY)'yi izleyin ve kamuya açık bir sorun açmak yerine özel olarak
 bildirin.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Bu belgeler Claude (Anthropic) ile oluşturulmuş olup VD171 tarafından yürütülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır; bkz. [CONTRIBUTING.md](tr-CONTRIBUTING).
+> _Bu belgeler Claude (Anthropic) ile oluşturulmuş olup VD171 tarafından yürütülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır; bkz. [CONTRIBUTING.md](tr-CONTRIBUTING)._

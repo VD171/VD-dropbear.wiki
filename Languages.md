@@ -4,6 +4,7 @@
 
 - [[ar-AI-AGENTS]]
 - [[ar-ARCHITECTURE]]
+- [[ar-BUILDING]]
 - [[ar-CODE_OF_CONDUCT]]
 - [[ar-CONFIGURATION]]
 - [[ar-CONTRIBUTING]]
@@ -15,6 +16,7 @@
 
 - [[cs-AI-AGENTS]]
 - [[cs-ARCHITECTURE]]
+- [[cs-BUILDING]]
 - [[cs-CODE_OF_CONDUCT]]
 - [[cs-CONFIGURATION]]
 - [[cs-CONTRIBUTING]]
@@ -26,6 +28,7 @@
 
 - [[de-AI-AGENTS]]
 - [[de-ARCHITECTURE]]
+- [[de-BUILDING]]
 - [[de-CODE_OF_CONDUCT]]
 - [[de-CONFIGURATION]]
 - [[de-CONTRIBUTING]]
@@ -37,6 +40,7 @@
 
 - [[es-AI-AGENTS]]
 - [[es-ARCHITECTURE]]
+- [[es-BUILDING]]
 - [[es-CODE_OF_CONDUCT]]
 - [[es-CONFIGURATION]]
 - [[es-CONTRIBUTING]]
@@ -48,6 +52,7 @@
 
 - [[fa-AI-AGENTS]]
 - [[fa-ARCHITECTURE]]
+- [[fa-BUILDING]]
 - [[fa-CODE_OF_CONDUCT]]
 - [[fa-CONFIGURATION]]
 - [[fa-CONTRIBUTING]]
@@ -59,6 +64,7 @@
 
 - [[fr-AI-AGENTS]]
 - [[fr-ARCHITECTURE]]
+- [[fr-BUILDING]]
 - [[fr-CODE_OF_CONDUCT]]
 - [[fr-CONFIGURATION]]
 - [[fr-CONTRIBUTING]]
@@ -70,6 +76,7 @@
 
 - [[hi-AI-AGENTS]]
 - [[hi-ARCHITECTURE]]
+- [[hi-BUILDING]]
 - [[hi-CODE_OF_CONDUCT]]
 - [[hi-CONFIGURATION]]
 - [[hi-CONTRIBUTING]]
@@ -81,6 +88,7 @@
 
 - [[in-AI-AGENTS]]
 - [[in-ARCHITECTURE]]
+- [[in-BUILDING]]
 - [[in-CODE_OF_CONDUCT]]
 - [[in-CONFIGURATION]]
 - [[in-CONTRIBUTING]]
@@ -92,6 +100,7 @@
 
 - [[it-AI-AGENTS]]
 - [[it-ARCHITECTURE]]
+- [[it-BUILDING]]
 - [[it-CODE_OF_CONDUCT]]
 - [[it-CONFIGURATION]]
 - [[it-CONTRIBUTING]]
@@ -103,6 +112,7 @@
 
 - [[ja-AI-AGENTS]]
 - [[ja-ARCHITECTURE]]
+- [[ja-BUILDING]]
 - [[ja-CODE_OF_CONDUCT]]
 - [[ja-CONFIGURATION]]
 - [[ja-CONTRIBUTING]]
@@ -114,6 +124,7 @@
 
 - [[ko-AI-AGENTS]]
 - [[ko-ARCHITECTURE]]
+- [[ko-BUILDING]]
 - [[ko-CODE_OF_CONDUCT]]
 - [[ko-CONFIGURATION]]
 - [[ko-CONTRIBUTING]]
@@ -125,6 +136,7 @@
 
 - [[nl-AI-AGENTS]]
 - [[nl-ARCHITECTURE]]
+- [[nl-BUILDING]]
 - [[nl-CODE_OF_CONDUCT]]
 - [[nl-CONFIGURATION]]
 - [[nl-CONTRIBUTING]]
@@ -136,6 +148,7 @@
 
 - [[pl-AI-AGENTS]]
 - [[pl-ARCHITECTURE]]
+- [[pl-BUILDING]]
 - [[pl-CODE_OF_CONDUCT]]
 - [[pl-CONFIGURATION]]
 - [[pl-CONTRIBUTING]]
@@ -147,6 +160,7 @@
 
 - [[pt-AI-AGENTS]]
 - [[pt-ARCHITECTURE]]
+- [[pt-BUILDING]]
 - [[pt-CODE_OF_CONDUCT]]
 - [[pt-CONFIGURATION]]
 - [[pt-CONTRIBUTING]]
@@ -158,6 +172,7 @@
 
 - [[ru-AI-AGENTS]]
 - [[ru-ARCHITECTURE]]
+- [[ru-BUILDING]]
 - [[ru-CODE_OF_CONDUCT]]
 - [[ru-CONFIGURATION]]
 - [[ru-CONTRIBUTING]]
@@ -169,6 +184,7 @@
 
 - [[sv-AI-AGENTS]]
 - [[sv-ARCHITECTURE]]
+- [[sv-BUILDING]]
 - [[sv-CODE_OF_CONDUCT]]
 - [[sv-CONFIGURATION]]
 - [[sv-CONTRIBUTING]]
@@ -180,6 +196,7 @@
 
 - [[th-AI-AGENTS]]
 - [[th-ARCHITECTURE]]
+- [[th-BUILDING]]
 - [[th-CODE_OF_CONDUCT]]
 - [[th-CONFIGURATION]]
 - [[th-CONTRIBUTING]]
@@ -191,6 +208,7 @@
 
 - [[tr-AI-AGENTS]]
 - [[tr-ARCHITECTURE]]
+- [[tr-BUILDING]]
 - [[tr-CODE_OF_CONDUCT]]
 - [[tr-CONFIGURATION]]
 - [[tr-CONTRIBUTING]]
@@ -202,6 +220,7 @@
 
 - [[uk-AI-AGENTS]]
 - [[uk-ARCHITECTURE]]
+- [[uk-BUILDING]]
 - [[uk-CODE_OF_CONDUCT]]
 - [[uk-CONFIGURATION]]
 - [[uk-CONTRIBUTING]]
@@ -213,6 +232,7 @@
 
 - [[vi-AI-AGENTS]]
 - [[vi-ARCHITECTURE]]
+- [[vi-BUILDING]]
 - [[vi-CODE_OF_CONDUCT]]
 - [[vi-CONFIGURATION]]
 - [[vi-CONTRIBUTING]]
@@ -224,6 +244,7 @@
 
 - [[zh-AI-AGENTS]]
 - [[zh-ARCHITECTURE]]
+- [[zh-BUILDING]]
 - [[zh-CODE_OF_CONDUCT]]
 - [[zh-CONFIGURATION]]
 - [[zh-CONTRIBUTING]]

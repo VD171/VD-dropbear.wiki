@@ -87,9 +87,8 @@ Konfiguration lesen/schreiben sowie Verwaltung von Schlüsseln und Passwortkonte
 überqueren die Brücke base64-codiert, sodass die Shell sie nie interpretiert; Passwort-Hashes werden
 im Browser mit WebCrypto berechnet, sodass das Klartext-Passwort die Seite nie verlässt.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen; siehe [CONTRIBUTING.md](de-CONTRIBUTING).
+> _Diese Dokumentation wurde mit Claude (Anthropic) erstellt und wird von VD171 gepflegt. Korrekturen und Verbesserungen sind willkommen; siehe [CONTRIBUTING.md](de-CONTRIBUTING)._

@@ -69,9 +69,8 @@ Conduta, e podem banir colaboradores por comportamento que considerem inadequado
 
 Adaptado do [Contributor Covenant](https://www.contributor-covenant.org), versão 2.1.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Esta documentação foi gerada com o Claude (Anthropic) e é mantida por VD171. Correções e melhorias são bem-vindas; veja [CONTRIBUTING.md](pt-CONTRIBUTING).
+> _Esta documentação foi gerada com o Claude (Anthropic) e é mantida por VD171. Correções e melhorias são bem-vindas; veja [CONTRIBUTING.md](pt-CONTRIBUTING)._

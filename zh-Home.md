@@ -13,6 +13,7 @@
 - [[架构|zh-ARCHITECTURE]]
 - [[文件结构|zh-FILE-STRUCTURE]]
 - [[设备上的 AI 代理|zh-AI-AGENTS]]
+- [[构建 VD Dropbear|zh-BUILDING]]
 - [[为 VD Dropbear 做贡献|zh-CONTRIBUTING]]
 - [[行为准则|zh-CODE_OF_CONDUCT]]
 - [[安全策略|zh-SECURITY]]

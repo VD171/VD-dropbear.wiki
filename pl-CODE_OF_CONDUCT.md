@@ -69,9 +69,8 @@ a także mogą zbanować osoby, których zachowanie uznają za niewłaściwe, gr
 
 Zaadaptowano z [Contributor Covenant](https://www.contributor-covenant.org), wersja 2.1.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Ta dokumentacja została wygenerowana za pomocą Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane; zobacz [CONTRIBUTING.md](pl-CONTRIBUTING).
+> _Ta dokumentacja została wygenerowana za pomocą Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane; zobacz [CONTRIBUTING.md](pl-CONTRIBUTING)._

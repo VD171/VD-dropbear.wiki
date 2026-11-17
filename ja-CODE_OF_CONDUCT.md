@@ -62,9 +62,8 @@
 
 [Contributor Covenant](https://www.contributor-covenant.org) バージョン2.1 を基に改変しています。
 
-
 <!-- doc-footer -->
 
 ---
 
-> このドキュメントは Claude (Anthropic) で生成され、VD171 によって保守されています。修正や改善を歓迎します。[CONTRIBUTING.md](ja-CONTRIBUTING) を参照してください。
+> _このドキュメントは Claude (Anthropic) で生成され、VD171 によって保守されています。修正や改善を歓迎します。[CONTRIBUTING.md](ja-CONTRIBUTING) を参照してください。_

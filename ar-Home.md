@@ -13,6 +13,7 @@
 - [[البنية|ar-ARCHITECTURE]]
 - [[بنية الملفات|ar-FILE-STRUCTURE]]
 - [[عملاء الذكاء الاصطناعي على جهازك|ar-AI-AGENTS]]
+- [[بناء VD Dropbear|ar-BUILDING]]
 - [[المساهمة في VD Dropbear|ar-CONTRIBUTING]]
 - [[مدونة قواعد السلوك|ar-CODE_OF_CONDUCT]]
 - [[سياسة الأمان|ar-SECURITY]]

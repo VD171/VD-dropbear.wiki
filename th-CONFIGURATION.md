@@ -113,9 +113,8 @@
 มันเก็บ host key, `authorized_keys` และไฟล์แฮช `passwd` ดู
 [BUILDING.md](th-BUILDING) สำหรับรูปแบบแฮชรหัสผ่าน
 
-
 <!-- doc-footer -->
 
 ---
 
-> เอกสารนี้สร้างขึ้นด้วย Claude (Anthropic) และดูแลโดย VD171 ยินดีรับการแก้ไขและการปรับปรุง ดู [CONTRIBUTING.md](th-CONTRIBUTING)
+> _เอกสารนี้สร้างขึ้นด้วย Claude (Anthropic) และดูแลโดย VD171 ยินดีรับการแก้ไขและการปรับปรุง ดู [CONTRIBUTING.md](th-CONTRIBUTING)_

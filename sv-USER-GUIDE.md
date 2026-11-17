@@ -123,9 +123,8 @@ en medveten, dokumenterad avvägning. Se [Säkerhetsmodell](#) i README.
 - **SFTP/scp misslyckas men skalet fungerar.** Se till att den medföljande `sftp-server` levererades
   för din ABI; WebUI:ns status visar den upptäckta ABI:n.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar välkomnas; se [CONTRIBUTING.md](sv-CONTRIBUTING).
+> _Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar välkomnas; se [CONTRIBUTING.md](sv-CONTRIBUTING)._

@@ -68,9 +68,8 @@ stänga av bidragsgivare för beteende de anser olämpligt, hotfullt eller skadl
 
 Anpassad från [Contributor Covenant](https://www.contributor-covenant.org), version 2.1.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar välkomnas; se [CONTRIBUTING.md](sv-CONTRIBUTING).
+> _Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar välkomnas; se [CONTRIBUTING.md](sv-CONTRIBUTING)._

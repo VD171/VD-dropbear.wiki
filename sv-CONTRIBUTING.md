@@ -76,9 +76,8 @@ strukturen och sektionsankarna identiska med den engelska versionen.
 Använd ärendemallarna för buggar och funktionsförfrågningar. För allt som kan äventyra en enhet, följ
 [`SECURITY.md`](sv-SECURITY) och rapportera privat i stället för att öppna ett offentligt ärende.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar välkomnas; se [CONTRIBUTING.md](sv-CONTRIBUTING).
+> _Denna dokumentation genererades med Claude (Anthropic) och underhålls av VD171. Rättelser och förbättringar välkomnas; se [CONTRIBUTING.md](sv-CONTRIBUTING)._

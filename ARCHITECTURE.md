@@ -81,9 +81,8 @@ read/write, and management of keys and password accounts. All data crosses the b
 so the shell never interprets it; password hashes are computed in the browser with WebCrypto, so the
 clear-text password never leaves the page.
 
-
 <!-- doc-footer -->
 
 ---
 
-> This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [CONTRIBUTING.md](CONTRIBUTING).
+> _This documentation was generated with Claude (Anthropic) and is maintained by VD171. Corrections and improvements are welcome; see [CONTRIBUTING.md](CONTRIBUTING)._

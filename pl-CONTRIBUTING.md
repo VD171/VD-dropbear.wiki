@@ -77,9 +77,8 @@ Do zgłaszania błędów i propozycji funkcji używaj szablonów zgłoszeń. W p
 narazić urządzenie, postępuj zgodnie z [`SECURITY.md`](pl-SECURITY) i zgłoś to prywatnie, zamiast
 otwierać publiczne zgłoszenie.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Ta dokumentacja została wygenerowana za pomocą Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane; zobacz [CONTRIBUTING.md](pl-CONTRIBUTING).
+> _Ta dokumentacja została wygenerowana za pomocą Claude (Anthropic) i jest utrzymywana przez VD171. Poprawki i ulepszenia są mile widziane; zobacz [CONTRIBUTING.md](pl-CONTRIBUTING)._

@@ -13,6 +13,7 @@
 - [[Mimari|tr-ARCHITECTURE]]
 - [[Dosya yapısı|tr-FILE-STRUCTURE]]
 - [[Cihazınızdaki yapay zeka ajanları|tr-AI-AGENTS]]
+- [[VD Dropbear derleme|tr-BUILDING]]
 - [[VD Dropbear'a Katkıda Bulunma|tr-CONTRIBUTING]]
 - [[Davranış Kuralları|tr-CODE_OF_CONDUCT]]
 - [[Güvenlik Politikası|tr-SECURITY]]

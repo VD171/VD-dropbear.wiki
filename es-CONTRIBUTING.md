@@ -78,9 +78,8 @@ Usa las plantillas de incidencias para errores y solicitudes de funciones. Para 
 comprometer un dispositivo, sigue [`SECURITY.md`](es-SECURITY) y repórtalo de forma privada en lugar de
 abrir una incidencia pública.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Esta documentación se generó con Claude (Anthropic) y la mantiene VD171. Las correcciones y mejoras son bienvenidas; consulta [CONTRIBUTING.md](es-CONTRIBUTING).
+> _Esta documentación se generó con Claude (Anthropic) y la mantiene VD171. Las correcciones y mejoras son bienvenidas; consulta [CONTRIBUTING.md](es-CONTRIBUTING)._

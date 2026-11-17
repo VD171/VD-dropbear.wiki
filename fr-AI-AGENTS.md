@@ -79,9 +79,8 @@ C'est du root, alors traitez-le comme du root :
 
 Par USB, sans ADB : activez le partage de connexion USB et liez le démon à son adresse USB pour un lien uniquement par câble, pratique pour un agent sur un portable connecté. Voir le guide de l'utilisateur.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues ; voir [CONTRIBUTING.md](fr-CONTRIBUTING).
+> _Cette documentation a été générée avec Claude (Anthropic) et est maintenue par VD171. Les corrections et améliorations sont les bienvenues ; voir [CONTRIBUTING.md](fr-CONTRIBUTING)._

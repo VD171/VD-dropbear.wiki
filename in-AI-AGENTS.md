@@ -79,9 +79,8 @@ Ini adalah root, jadi perlakukan seperti root:
 
 Lewat USB, tanpa ADB: nyalakan tethering USB dan ikat ke alamat USB untuk tautan khusus kabel, berguna untuk agen di laptop yang terhubung. Lihat panduan pengguna.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](in-CONTRIBUTING).
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](in-CONTRIBUTING)._

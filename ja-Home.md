@@ -13,6 +13,7 @@
 - [[アーキテクチャ|ja-ARCHITECTURE]]
 - [[ファイル構成|ja-FILE-STRUCTURE]]
 - [[デバイス上のAIエージェント|ja-AI-AGENTS]]
+- [[VD Dropbear のビルド|ja-BUILDING]]
 - [[VD Dropbearへの貢献|ja-CONTRIBUTING]]
 - [[行動規範|ja-CODE_OF_CONDUCT]]
 - [[セキュリティポリシー|ja-SECURITY]]

@@ -82,9 +82,8 @@ okuma/yazma ve anahtarların ve parola hesaplarının yönetimi. Tüm veriler k�
 olarak geçer, böylece kabuk onu asla yorumlamaz; parola karmaları tarayıcıda WebCrypto ile hesaplanır,
 böylece açık metin parola asla sayfadan çıkmaz.
 
-
 <!-- doc-footer -->
 
 ---
 
-> Bu belgeler Claude (Anthropic) ile oluşturulmuş olup VD171 tarafından yürütülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır; bkz. [CONTRIBUTING.md](tr-CONTRIBUTING).
+> _Bu belgeler Claude (Anthropic) ile oluşturulmuş olup VD171 tarafından yürütülmektedir. Düzeltmeler ve iyileştirmeler memnuniyetle karşılanır; bkz. [CONTRIBUTING.md](tr-CONTRIBUTING)._
