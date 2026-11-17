@@ -62,7 +62,7 @@ serta konfigurasi runtime. Mohon jaga patch baru tetap kecil, terdokumentasi, da
 - Satu perubahan logis per PR; jelaskan motivasi dan dampak keamanannya.
 - Sesuaikan dengan gaya shell yang ada (POSIX `sh` / `mksh` Android; tanpa bashism).
 - Setiap berkas memuat header SPDX singkat. Pertahankan.
-- Perbarui [`CHANGELOG.md`](../../CHANGELOG.md) di bawah `[Unreleased]` untuk setiap perubahan nyata yang terlihat pengguna.
+- Perbarui [`CHANGELOG.md`](id-CHANGELOG) di bawah `[Unreleased]` untuk setiap perubahan nyata yang terlihat pengguna.
 - Dengan mengirimkan PR, Anda setuju melisensikan kontribusi Anda di bawah lisensi [Apache-2.0](../../LICENSE) proyek ini.
 
 ## Terjemahan
@@ -74,11 +74,11 @@ struktur dan anchor bagian tetap identik dengan versi bahasa Inggris.
 ## Melaporkan bug dan masalah keamanan
 
 Gunakan templat issue untuk bug dan permintaan fitur. Untuk apa pun yang bisa membahayakan sebuah
-perangkat, ikuti [`SECURITY.md`](in-SECURITY) dan laporkan secara pribadi alih-alih membuka issue
+perangkat, ikuti [`SECURITY.md`](id-SECURITY) dan laporkan secara pribadi alih-alih membuka issue
 publik.
 
 <!-- doc-footer -->
 
 ---
 
-> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](in-CONTRIBUTING)._
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](id-CONTRIBUTING)._

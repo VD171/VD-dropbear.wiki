@@ -1,4 +1,4 @@
-**Languages:** [English](CONTRIBUTING) | [العربية](ar-CONTRIBUTING) | [Čeština](cs-CONTRIBUTING) | [Deutsch](de-CONTRIBUTING) | [Español](es-CONTRIBUTING) | [فارسی](fa-CONTRIBUTING) | [Français](fr-CONTRIBUTING) | [हिन्दी](hi-CONTRIBUTING) | [Bahasa Indonesia](in-CONTRIBUTING) | [Italiano](it-CONTRIBUTING) | [日本語](ja-CONTRIBUTING) | [한국어](ko-CONTRIBUTING) | [Nederlands](nl-CONTRIBUTING) | [Polski](pl-CONTRIBUTING) | [Português](pt-CONTRIBUTING) | Русский | [Svenska](sv-CONTRIBUTING) | [ไทย](th-CONTRIBUTING) | [Türkçe](tr-CONTRIBUTING) | [Українська](uk-CONTRIBUTING) | [Tiếng Việt](vi-CONTRIBUTING) | [中文](zh-CONTRIBUTING)
+**Languages:** [English](CONTRIBUTING) | [العربية](ar-CONTRIBUTING) | [Čeština](cs-CONTRIBUTING) | [Deutsch](de-CONTRIBUTING) | [Español](es-CONTRIBUTING) | [فارسی](fa-CONTRIBUTING) | [Français](fr-CONTRIBUTING) | [हिन्दी](hi-CONTRIBUTING) | [Bahasa Indonesia](id-CONTRIBUTING) | [Italiano](it-CONTRIBUTING) | [日本語](ja-CONTRIBUTING) | [한국어](ko-CONTRIBUTING) | [Nederlands](nl-CONTRIBUTING) | [Polski](pl-CONTRIBUTING) | [Português](pt-CONTRIBUTING) | Русский | [Svenska](sv-CONTRIBUTING) | [ไทย](th-CONTRIBUTING) | [Türkçe](tr-CONTRIBUTING) | [Українська](uk-CONTRIBUTING) | [Tiếng Việt](vi-CONTRIBUTING) | [中文](zh-CONTRIBUTING)
 
 ---
 
@@ -63,7 +63,7 @@ scripts/build.sh            # fetches the tracked upstream, applies patches, bui
 - Одно логическое изменение на PR; опишите мотивацию и влияние на безопасность.
 - Придерживайтесь существующего стиля шелла (POSIX `sh` / Android `mksh`; без башизмов).
 - В каждом файле есть короткий заголовок SPDX. Сохраняйте его.
-- Обновляйте [`CHANGELOG.md`](../../CHANGELOG.md) в разделе `[Unreleased]` при любом реальном, видимом пользователю изменении.
+- Обновляйте [`CHANGELOG.md`](ru-CHANGELOG) в разделе `[Unreleased]` при любом реальном, видимом пользователю изменении.
 - Отправляя PR, вы соглашаетесь лицензировать свой вклад под лицензией проекта [Apache-2.0](../../LICENSE).
 
 ## Переводы

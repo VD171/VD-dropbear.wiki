@@ -1,4 +1,4 @@
-**Languages:** [English](CONTRIBUTING) | [العربية](ar-CONTRIBUTING) | [Čeština](cs-CONTRIBUTING) | [Deutsch](de-CONTRIBUTING) | [Español](es-CONTRIBUTING) | [فارسی](fa-CONTRIBUTING) | [Français](fr-CONTRIBUTING) | [हिन्दी](hi-CONTRIBUTING) | [Bahasa Indonesia](in-CONTRIBUTING) | [Italiano](it-CONTRIBUTING) | [日本語](ja-CONTRIBUTING) | [한국어](ko-CONTRIBUTING) | [Nederlands](nl-CONTRIBUTING) | [Polski](pl-CONTRIBUTING) | [Português](pt-CONTRIBUTING) | [Русский](ru-CONTRIBUTING) | [Svenska](sv-CONTRIBUTING) | [ไทย](th-CONTRIBUTING) | [Türkçe](tr-CONTRIBUTING) | [Українська](uk-CONTRIBUTING) | Tiếng Việt | [中文](zh-CONTRIBUTING)
+**Languages:** [English](CONTRIBUTING) | [العربية](ar-CONTRIBUTING) | [Čeština](cs-CONTRIBUTING) | [Deutsch](de-CONTRIBUTING) | [Español](es-CONTRIBUTING) | [فارسی](fa-CONTRIBUTING) | [Français](fr-CONTRIBUTING) | [हिन्दी](hi-CONTRIBUTING) | [Bahasa Indonesia](id-CONTRIBUTING) | [Italiano](it-CONTRIBUTING) | [日本語](ja-CONTRIBUTING) | [한국어](ko-CONTRIBUTING) | [Nederlands](nl-CONTRIBUTING) | [Polski](pl-CONTRIBUTING) | [Português](pt-CONTRIBUTING) | [Русский](ru-CONTRIBUTING) | [Svenska](sv-CONTRIBUTING) | [ไทย](th-CONTRIBUTING) | [Türkçe](tr-CONTRIBUTING) | [Українська](uk-CONTRIBUTING) | Tiếng Việt | [中文](zh-CONTRIBUTING)
 
 ---
 
@@ -63,7 +63,7 @@ trong PR.
 - Mỗi PR một thay đổi logic; mô tả động cơ và tác động bảo mật.
 - Khớp với phong cách shell hiện có (POSIX `sh` / Android `mksh`; không dùng bashisms).
 - Mỗi tệp mang một header SPDX ngắn. Hãy giữ nó.
-- Cập nhật [`CHANGELOG.md`](../../CHANGELOG.md) dưới mục `[Unreleased]` cho bất kỳ thay đổi thực sự, hữu
+- Cập nhật [`CHANGELOG.md`](vi-CHANGELOG) dưới mục `[Unreleased]` cho bất kỳ thay đổi thực sự, hữu
   hình với người dùng nào.
 - Khi gửi một PR, bạn đồng ý cấp phép đóng góp của mình theo giấy phép [Apache-2.0](../../LICENSE) của
   dự án.

@@ -112,10 +112,10 @@ Tidak dikonfigurasi di sini, ditentukan dari `START_IN_BFU`:
 - **BFU:** `/data/adb/vddropbear/secret`: device-encrypted, dapat dibaca sebelum first unlock.
 
 Store ini menyimpan host key, `authorized_keys`, dan berkas hash `passwd`. Lihat
-[BUILDING.md](in-BUILDING) untuk format hash kata sandi.
+[BUILDING.md](id-BUILDING) untuk format hash kata sandi.
 
 <!-- doc-footer -->
 
 ---
 
-> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](in-CONTRIBUTING)._
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](id-CONTRIBUTING)._

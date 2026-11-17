@@ -1,4 +1,4 @@
-**Languages:** [English](BUILDING) | [العربية](ar-BUILDING) | [Čeština](cs-BUILDING) | [Deutsch](de-BUILDING) | [Español](es-BUILDING) | [فارسی](fa-BUILDING) | Français | [हिन्दी](hi-BUILDING) | [Bahasa Indonesia](in-BUILDING) | [Italiano](it-BUILDING) | [日本語](ja-BUILDING) | [한국어](ko-BUILDING) | [Nederlands](nl-BUILDING) | [Polski](pl-BUILDING) | [Português](pt-BUILDING) | [Русский](ru-BUILDING) | [Svenska](sv-BUILDING) | [ไทย](th-BUILDING) | [Türkçe](tr-BUILDING) | [Українська](uk-BUILDING) | [Tiếng Việt](vi-BUILDING) | [中文](zh-BUILDING)
+**Languages:** [English](BUILDING) | [العربية](ar-BUILDING) | [Čeština](cs-BUILDING) | [Deutsch](de-BUILDING) | [Español](es-BUILDING) | [فارسی](fa-BUILDING) | Français | [हिन्दी](hi-BUILDING) | [Bahasa Indonesia](id-BUILDING) | [Italiano](it-BUILDING) | [日本語](ja-BUILDING) | [한국어](ko-BUILDING) | [Nederlands](nl-BUILDING) | [Polski](pl-BUILDING) | [Português](pt-BUILDING) | [Русский](ru-BUILDING) | [Svenska](sv-BUILDING) | [ไทย](th-BUILDING) | [Türkçe](tr-BUILDING) | [Українська](uk-BUILDING) | [Tiếng Việt](vi-BUILDING) | [中文](zh-BUILDING)
 
 ---
 
@@ -31,8 +31,8 @@
 # Compiler VD Dropbear
 
 VD Dropbear livre le **[Dropbear](https://github.com/mkj/dropbear) upstream** (le tag figé dans
-[`UPSTREAM_VERSION`](../UPSTREAM_VERSION)) plus le petit jeu de patches auditable dans
-[`patches/`](../patches/). La CI le compile ; vous pouvez le reproduire localement.
+[`UPSTREAM_VERSION`](../../UPSTREAM_VERSION)) plus le petit jeu de patches auditable dans
+[`patches/`](../../patches/). La CI le compile ; vous pouvez le reproduire localement.
 
 ## Démarrage rapide
 
@@ -54,7 +54,7 @@ cross-compile `vddropbear` et `dropbearkey` dans `module/bin/<abi>/`. La sortie 
 le binaire ; seule la bibliothèque C est dynamique. Voir [Dynamique, pas static-PIE](#dynamique-pas-static-pie).
 
 Les binaires **ne sont pas commités** ; ils sont compilés par la CI à chaque tag et joints à la
-release. Voir [`.gitignore`](../.gitignore).
+release. Voir [`.gitignore`](../../.gitignore).
 
 ---
 
@@ -64,7 +64,7 @@ L'authentification par mot de passe de Dropbear est écrite pour un hôte Unix n
 `/etc/shadow`. Android **n'a ni l'un ni l'autre**, et cela entre en conflit avec la compilation à trois
 endroits distincts. Cette section documente chacun d'eux, car c'est exactement le genre de chose
 pénible à redécouvrir. Tout cela est géré par le patch
-[`0003-password-file.patch`](../patches/0003-password-file.patch) ; rien de ce qui suit n'est laissé au
+[`0003-password-file.patch`](../../patches/0003-password-file.patch) ; rien de ce qui suit n'est laissé au
 hasard à l'exécution.
 
 ### 1. bionic n'a pas de `crypt()` utilisable
@@ -78,7 +78,7 @@ pour un hash de mot de passe serait une dépendance lourde et maladroite pour un
 **Notre réponse :** ne pas utiliser `crypt()` du tout. L'auth par mot de passe vérifie le mot de passe
 présenté avec **PBKDF2-HMAC-SHA256** contre un fichier de hash (`DROPBEAR_PASSWD_FILE`), une KDF
 publique, standard, salée et itérée. Le format du fichier est documenté dans
-[`patches/README.md`](../patches/README.md).
+[`patches/README.md`](../../patches/README.md).
 
 ### 2. le garde-fou à la compilation dans `sysoptions.h`
 

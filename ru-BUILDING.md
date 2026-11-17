@@ -1,4 +1,4 @@
-**Languages:** [English](BUILDING) | [العربية](ar-BUILDING) | [Čeština](cs-BUILDING) | [Deutsch](de-BUILDING) | [Español](es-BUILDING) | [فارسی](fa-BUILDING) | [Français](fr-BUILDING) | [हिन्दी](hi-BUILDING) | [Bahasa Indonesia](in-BUILDING) | [Italiano](it-BUILDING) | [日本語](ja-BUILDING) | [한국어](ko-BUILDING) | [Nederlands](nl-BUILDING) | [Polski](pl-BUILDING) | [Português](pt-BUILDING) | Русский | [Svenska](sv-BUILDING) | [ไทย](th-BUILDING) | [Türkçe](tr-BUILDING) | [Українська](uk-BUILDING) | [Tiếng Việt](vi-BUILDING) | [中文](zh-BUILDING)
+**Languages:** [English](BUILDING) | [العربية](ar-BUILDING) | [Čeština](cs-BUILDING) | [Deutsch](de-BUILDING) | [Español](es-BUILDING) | [فارسی](fa-BUILDING) | [Français](fr-BUILDING) | [हिन्दी](hi-BUILDING) | [Bahasa Indonesia](id-BUILDING) | [Italiano](it-BUILDING) | [日本語](ja-BUILDING) | [한국어](ko-BUILDING) | [Nederlands](nl-BUILDING) | [Polski](pl-BUILDING) | [Português](pt-BUILDING) | Русский | [Svenska](sv-BUILDING) | [ไทย](th-BUILDING) | [Türkçe](tr-BUILDING) | [Українська](uk-BUILDING) | [Tiếng Việt](vi-BUILDING) | [中文](zh-BUILDING)
 
 ---
 
@@ -31,8 +31,8 @@
 # Сборка VD Dropbear
 
 VD Dropbear поставляет **[Dropbear](https://github.com/mkj/dropbear) upstream** (тег, закреплённый в
-[`UPSTREAM_VERSION`](../UPSTREAM_VERSION)) плюс небольшой проверяемый набор патчей в
-[`patches/`](../patches/). CI собирает его; вы можете воспроизвести это локально.
+[`UPSTREAM_VERSION`](../../UPSTREAM_VERSION)) плюс небольшой проверяемый набор патчей в
+[`patches/`](../../patches/). CI собирает его; вы можете воспроизвести это локально.
 
 ## Быстрый старт
 
@@ -54,7 +54,7 @@ ABIS="arm64-v8a" ./scripts/build.sh
 встроенным в бинарник; динамической является только библиотека C. См. [Динамический, не static-PIE](#динамический-не-static-pie).
 
 Бинарники **не коммитятся**; их собирает CI при каждом теге и прикрепляет к релизу. См.
-[`.gitignore`](../.gitignore).
+[`.gitignore`](../../.gitignore).
 
 ---
 
@@ -63,7 +63,7 @@ ABIS="arm64-v8a" ./scripts/build.sh
 Аутентификация по паролю в Dropbear написана для обычного Unix-хоста с `crypt()` и `/etc/shadow`. В
 Android **нет ни того, ни другого**, и это сталкивается со сборкой в трёх отдельных местах. Этот раздел
 документирует каждое из них, потому что это именно тот тип вещей, который больно открывать заново. Всё
-это обрабатывает патч [`0003-password-file.patch`](../patches/0003-password-file.patch); ничто ниже не
+это обрабатывает патч [`0003-password-file.patch`](../../patches/0003-password-file.patch); ничто ниже не
 оставлено на волю случая во время выполнения.
 
 ### 1. в bionic нет пригодного `crypt()`
@@ -76,7 +76,7 @@ Android **нет ни того, ни другого**, и это сталкив�
 
 **Наш ответ:** вообще не использовать `crypt()`. Аутентификация по паролю проверяет предъявленный пароль
 с помощью **PBKDF2-HMAC-SHA256** против файла хешей (`DROPBEAR_PASSWD_FILE`), публичной, стандартной, с
-солью, итеративной KDF. Формат файла задокументирован в [`patches/README.md`](../patches/README.md).
+солью, итеративной KDF. Формат файла задокументирован в [`patches/README.md`](../../patches/README.md).
 
 ### 2. защита на этапе компиляции в `sysoptions.h`
 

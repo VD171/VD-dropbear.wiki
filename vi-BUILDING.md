@@ -1,4 +1,4 @@
-**Languages:** [English](BUILDING) | [العربية](ar-BUILDING) | [Čeština](cs-BUILDING) | [Deutsch](de-BUILDING) | [Español](es-BUILDING) | [فارسی](fa-BUILDING) | [Français](fr-BUILDING) | [हिन्दी](hi-BUILDING) | [Bahasa Indonesia](in-BUILDING) | [Italiano](it-BUILDING) | [日本語](ja-BUILDING) | [한국어](ko-BUILDING) | [Nederlands](nl-BUILDING) | [Polski](pl-BUILDING) | [Português](pt-BUILDING) | [Русский](ru-BUILDING) | [Svenska](sv-BUILDING) | [ไทย](th-BUILDING) | [Türkçe](tr-BUILDING) | [Українська](uk-BUILDING) | Tiếng Việt | [中文](zh-BUILDING)
+**Languages:** [English](BUILDING) | [العربية](ar-BUILDING) | [Čeština](cs-BUILDING) | [Deutsch](de-BUILDING) | [Español](es-BUILDING) | [فارسی](fa-BUILDING) | [Français](fr-BUILDING) | [हिन्दी](hi-BUILDING) | [Bahasa Indonesia](id-BUILDING) | [Italiano](it-BUILDING) | [日本語](ja-BUILDING) | [한국어](ko-BUILDING) | [Nederlands](nl-BUILDING) | [Polski](pl-BUILDING) | [Português](pt-BUILDING) | [Русский](ru-BUILDING) | [Svenska](sv-BUILDING) | [ไทย](th-BUILDING) | [Türkçe](tr-BUILDING) | [Українська](uk-BUILDING) | Tiếng Việt | [中文](zh-BUILDING)
 
 ---
 
@@ -31,8 +31,8 @@
 # Biên dịch VD Dropbear
 
 VD Dropbear cung cấp **[Dropbear](https://github.com/mkj/dropbear) upstream** (tag được ghim trong
-[`UPSTREAM_VERSION`](../UPSTREAM_VERSION)) cùng bộ patch nhỏ, có thể kiểm toán trong
-[`patches/`](../patches/). CI biên dịch nó; bạn có thể tái tạo cục bộ.
+[`UPSTREAM_VERSION`](../../UPSTREAM_VERSION)) cùng bộ patch nhỏ, có thể kiểm toán trong
+[`patches/`](../../patches/). CI biên dịch nó; bạn có thể tái tạo cục bộ.
 
 ## Bắt đầu nhanh
 
@@ -54,7 +54,7 @@ mọi thiết bị Android đã có sẵn. libtomcrypt vẫn được nhúng bê
 động. Xem [Động, không phải static-PIE](#động-không-phải-static-pie).
 
 Các tệp nhị phân **không được commit**; chúng được CI biên dịch ở mỗi tag và đính kèm vào bản phát hành.
-Xem [`.gitignore`](../.gitignore).
+Xem [`.gitignore`](../../.gitignore).
 
 ---
 
@@ -63,7 +63,7 @@ Xem [`.gitignore`](../.gitignore).
 Xác thực bằng mật khẩu của Dropbear được viết cho một máy chủ Unix thông thường với `crypt()` và
 `/etc/shadow`. Android **không có cả hai**, và điều đó xung đột với quá trình biên dịch ở ba chỗ riêng
 biệt. Phần này ghi lại từng chỗ, vì đây đúng là loại việc gây đau đớn khi phải khám phá lại. Tất cả được
-xử lý bởi patch [`0003-password-file.patch`](../patches/0003-password-file.patch); không có gì bên dưới
+xử lý bởi patch [`0003-password-file.patch`](../../patches/0003-password-file.patch); không có gì bên dưới
 bị phó mặc cho may rủi lúc chạy.
 
 ### 1. bionic không có `crypt()` dùng được
@@ -76,7 +76,7 @@ khẩu sẽ là một phụ thuộc lớn, vụng về cho một tệp nhị ph�
 
 **Câu trả lời của chúng tôi:** không dùng `crypt()` chút nào. Xác thực mật khẩu kiểm tra mật khẩu được
 cung cấp bằng **PBKDF2-HMAC-SHA256** đối chiếu với một tệp hash (`DROPBEAR_PASSWD_FILE`), một KDF công
-khai, chuẩn, có salt và lặp. Định dạng tệp được ghi lại trong [`patches/README.md`](../patches/README.md).
+khai, chuẩn, có salt và lặp. Định dạng tệp được ghi lại trong [`patches/README.md`](../../patches/README.md).
 
 ### 2. bộ bảo vệ thời điểm biên dịch trong `sysoptions.h`
 

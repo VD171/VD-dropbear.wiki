@@ -84,17 +84,17 @@
 - [[hi-SECURITY]]
 - [[hi-USER-GUIDE]]
 
-## Bahasa Indonesia (in)
+## Bahasa Indonesia (id)
 
-- [[in-AI-AGENTS]]
-- [[in-ARCHITECTURE]]
-- [[in-BUILDING]]
-- [[in-CODE_OF_CONDUCT]]
-- [[in-CONFIGURATION]]
-- [[in-CONTRIBUTING]]
-- [[in-FILE-STRUCTURE]]
-- [[in-SECURITY]]
-- [[in-USER-GUIDE]]
+- [[id-AI-AGENTS]]
+- [[id-ARCHITECTURE]]
+- [[id-BUILDING]]
+- [[id-CODE_OF_CONDUCT]]
+- [[id-CONFIGURATION]]
+- [[id-CONTRIBUTING]]
+- [[id-FILE-STRUCTURE]]
+- [[id-SECURITY]]
+- [[id-USER-GUIDE]]
 
 ## Italiano (it)
 

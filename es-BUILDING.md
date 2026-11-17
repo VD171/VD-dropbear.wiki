@@ -1,4 +1,4 @@
-**Languages:** [English](BUILDING) | [العربية](ar-BUILDING) | [Čeština](cs-BUILDING) | [Deutsch](de-BUILDING) | Español | [فارسی](fa-BUILDING) | [Français](fr-BUILDING) | [हिन्दी](hi-BUILDING) | [Bahasa Indonesia](in-BUILDING) | [Italiano](it-BUILDING) | [日本語](ja-BUILDING) | [한국어](ko-BUILDING) | [Nederlands](nl-BUILDING) | [Polski](pl-BUILDING) | [Português](pt-BUILDING) | [Русский](ru-BUILDING) | [Svenska](sv-BUILDING) | [ไทย](th-BUILDING) | [Türkçe](tr-BUILDING) | [Українська](uk-BUILDING) | [Tiếng Việt](vi-BUILDING) | [中文](zh-BUILDING)
+**Languages:** [English](BUILDING) | [العربية](ar-BUILDING) | [Čeština](cs-BUILDING) | [Deutsch](de-BUILDING) | Español | [فارسی](fa-BUILDING) | [Français](fr-BUILDING) | [हिन्दी](hi-BUILDING) | [Bahasa Indonesia](id-BUILDING) | [Italiano](it-BUILDING) | [日本語](ja-BUILDING) | [한국어](ko-BUILDING) | [Nederlands](nl-BUILDING) | [Polski](pl-BUILDING) | [Português](pt-BUILDING) | [Русский](ru-BUILDING) | [Svenska](sv-BUILDING) | [ไทย](th-BUILDING) | [Türkçe](tr-BUILDING) | [Українська](uk-BUILDING) | [Tiếng Việt](vi-BUILDING) | [中文](zh-BUILDING)
 
 ---
 
@@ -31,8 +31,8 @@
 # Compilar VD Dropbear
 
 VD Dropbear entrega el **[Dropbear](https://github.com/mkj/dropbear) upstream** (la etiqueta fijada en
-[`UPSTREAM_VERSION`](../UPSTREAM_VERSION)) más el conjunto de parches pequeño y auditable en
-[`patches/`](../patches/). La CI lo compila; puedes reproducirlo localmente.
+[`UPSTREAM_VERSION`](../../UPSTREAM_VERSION)) más el conjunto de parches pequeño y auditable en
+[`patches/`](../../patches/). La CI lo compila; puedes reproducirlo localmente.
 
 ## Inicio rápido
 
@@ -54,7 +54,7 @@ enlazado contra la libc bionic que todo dispositivo Android ya tiene. libtomcryp
 dentro del binario; solo la biblioteca C es dinámica. Véase [Dinámico, no static-PIE](#dinámico-no-static-pie).
 
 Los binarios **no se commitean**; los compila la CI en cada etiqueta y se adjuntan a la release.
-Véase [`.gitignore`](../.gitignore).
+Véase [`.gitignore`](../../.gitignore).
 
 ---
 
@@ -64,7 +64,7 @@ La autenticación por contraseña de Dropbear está escrita para un host Unix no
 `/etc/shadow`. Android **no tiene ninguno de los dos**, y eso choca con la compilación en tres lugares
 distintos. Esta sección documenta cada uno de ellos, porque es exactamente el tipo de cosa dolorosa de
 redescubrir. Todo ello lo gestiona el parche
-[`0003-password-file.patch`](../patches/0003-password-file.patch); nada de lo de abajo se deja al azar
+[`0003-password-file.patch`](../../patches/0003-password-file.patch); nada de lo de abajo se deja al azar
 en tiempo de ejecución.
 
 ### 1. bionic no tiene un `crypt()` utilizable
@@ -78,7 +78,7 @@ hash de contraseña sería una dependencia grande y torpe para un binario estát
 **Nuestra respuesta:** no usar `crypt()` en absoluto. La autenticación por contraseña verifica la
 contraseña presentada con **PBKDF2-HMAC-SHA256** contra un archivo de hash (`DROPBEAR_PASSWD_FILE`), una
 KDF pública, estándar, con salt e iterada. El formato del archivo está documentado en
-[`patches/README.md`](../patches/README.md).
+[`patches/README.md`](../../patches/README.md).
 
 ### 2. el guard de tiempo de compilación en `sysoptions.h`
 

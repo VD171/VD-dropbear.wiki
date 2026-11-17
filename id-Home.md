@@ -8,15 +8,15 @@
 
 ## Dokumentasi
 
-- [[Panduan pengguna|in-USER-GUIDE]]
-- [[Konfigurasi|in-CONFIGURATION]]
-- [[Arsitektur|in-ARCHITECTURE]]
-- [[Struktur berkas|in-FILE-STRUCTURE]]
-- [[Agen AI di perangkat Anda|in-AI-AGENTS]]
-- [[Membangun VD Dropbear|in-BUILDING]]
-- [[Berkontribusi ke VD Dropbear|in-CONTRIBUTING]]
-- [[Kode Etik|in-CODE_OF_CONDUCT]]
-- [[Kebijakan Keamanan|in-SECURITY]]
+- [[Panduan pengguna|id-USER-GUIDE]]
+- [[Konfigurasi|id-CONFIGURATION]]
+- [[Arsitektur|id-ARCHITECTURE]]
+- [[Struktur berkas|id-FILE-STRUCTURE]]
+- [[Agen AI di perangkat Anda|id-AI-AGENTS]]
+- [[Membangun VD Dropbear|id-BUILDING]]
+- [[Berkontribusi ke VD Dropbear|id-CONTRIBUTING]]
+- [[Kode Etik|id-CODE_OF_CONDUCT]]
+- [[Kebijakan Keamanan|id-SECURITY]]
 
 Semua bahasa: [[Languages]]
 
@@ -25,4 +25,4 @@ Semua bahasa: [[Languages]]
 
 ---
 
-> Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](in-CONTRIBUTING).
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](id-CONTRIBUTING)._

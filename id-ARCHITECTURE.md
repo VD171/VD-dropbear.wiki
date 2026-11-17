@@ -71,7 +71,7 @@ Server SSH tetap Dropbear upstream; perubahan kami hanya beberapa patch yang dap
 - banner identitas yang netral dan dapat dikonfigurasi saat runtime;
 - `authorized_keys` dibaca dari jalur yang diatur lewat environment (agar kunci berada di secret store);
 - autentikasi kata sandi terhadap berkas hash PBKDF2, bukan `crypt()`/shadow sistem yang tidak ada di
-  Android (lihat [BUILDING.md](in-BUILDING)).
+  Android (lihat [BUILDING.md](id-BUILDING)).
 
 ## WebUI
 
@@ -85,4 +85,4 @@ WebCrypto, sehingga kata sandi teks-jelas tidak pernah keluar dari halaman.
 
 ---
 
-> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](in-CONTRIBUTING)._
+> _Dokumentasi ini dibuat dengan Claude (Anthropic) dan dikelola oleh VD171. Koreksi dan perbaikan dipersilakan; lihat [CONTRIBUTING.md](id-CONTRIBUTING)._
