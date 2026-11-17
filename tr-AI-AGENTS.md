@@ -57,7 +57,7 @@ Tek bir bağlantı üzerinden, bir ajan sıradan, Linux benzeri bir kabuk görü
 - tek bir yerden, her biri kendi anahtarıyla erişilebilen bütün bir root cihaz filosunu sürebilir.
 
 Proje **yapay zeka dostu** olacak şekilde inşa edildiği için (belgelenmiş bir yapılandırma dosyası,
-açık bir çalışma zamanı [env sözleşmesi](../../patches/README.md), öngörülebilir yollar ve düz metin
+açık bir çalışma zamanı [env sözleşmesi](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md), öngörülebilir yollar ve düz metin
 durum bilgisi) bir ajan onu nasıl kullanacağını tahmin yürütmeden keşfedebilir.
 
 ## Bunu güvenli yapmak

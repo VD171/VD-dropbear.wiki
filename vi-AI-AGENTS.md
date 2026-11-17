@@ -55,7 +55,7 @@ Qua một kết nối, tác nhân thấy một shell kiểu Linux bình thườn
 - điều khiển cả một đội thiết bị đã root từ một nơi, mỗi thiết bị truy cập được bằng khóa riêng của nó.
 
 Vì dự án được xây dựng để **thân thiện với AI** (một tệp cấu hình có tài liệu, một
-[hợp đồng env](../../patches/README.md) thời gian chạy rõ ràng, các đường dẫn có thể đoán trước và
+[hợp đồng env](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md) thời gian chạy rõ ràng, các đường dẫn có thể đoán trước và
 trạng thái ở dạng văn bản thuần) một tác nhân có thể tự tìm ra cách dùng nó mà không cần phỏng đoán.
 
 ## Làm điều đó một cách an toàn

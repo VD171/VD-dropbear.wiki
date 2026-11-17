@@ -69,7 +69,7 @@ VD Dropbear является модулем KernelSU / APatch / Magisk, кото
 ## Набор патчей
 
 SSH-сервер остаётся апстрим-Dropbear; наши изменения представляют собой несколько поддающихся проверке патчей (см.
-[patches/README.md](../../patches/README.md)):
+[patches/README.md](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md)):
 
 - нейтральный, настраиваемый во время выполнения баннер идентификации;
 - `authorized_keys`, читаемые из пути, заданного в окружении (чтобы ключи находились в хранилище секретов);

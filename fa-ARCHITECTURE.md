@@ -66,7 +66,7 @@ VD Dropbear یک ماژول KernelSU / APatch / Magisk است که دقیقاً 
 ## مجموعهٔ وصله‌ها
 
 سرور SSH همان Dropbear upstream می‌ماند؛ تغییرات ما تنها چند وصلهٔ قابل‌بازبینی است (نگاه کنید به
-[patches/README.md](../../patches/README.md)):
+[patches/README.md](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md)):
 
 - یک بنر هویت خنثی و قابل‌پیکربندی در زمان اجرا؛
 - `authorized_keys` که از مسیری تعیین‌شده با محیط خوانده می‌شود (تا کلیدها در انبار راز قرار گیرند)؛

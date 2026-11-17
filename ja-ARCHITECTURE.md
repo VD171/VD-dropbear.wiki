@@ -51,7 +51,7 @@ VD Dropbearは、ちょうど1つのDropbear SSHデーモンを実行するKerne
 
 ## パッチセット
 
-SSHサーバーはupstreamのDropbearのままで、私たちの変更はレビュー可能ないくつかのパッチにとどめています（[patches/README.md](../../patches/README.md) を参照）：
+SSHサーバーはupstreamのDropbearのままで、私たちの変更はレビュー可能ないくつかのパッチにとどめています（[patches/README.md](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md) を参照）：
 
 - 中立で、ランタイムに設定可能なアイデンティティバナー；
 - 環境変数で設定したパスから読み込む `authorized_keys`（これにより鍵はシークレットストアに置かれる）；

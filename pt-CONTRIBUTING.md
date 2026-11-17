@@ -63,8 +63,8 @@ patches pequenos, documentados e justificados no PR.
 - Uma mudança lógica por PR; descreva a motivação e o impacto na segurança.
 - Siga o estilo de shell existente (POSIX `sh` / Android `mksh`; sem bashisms).
 - Todo arquivo carrega um cabeçalho SPDX curto. Mantenha-o.
-- Atualize o [`CHANGELOG.md`](pt-CHANGELOG) sob `[Unreleased]` para qualquer mudança real e visível ao usuário.
-- Ao enviar um PR você concorda em licenciar sua contribuição sob a licença [Apache-2.0](../../LICENSE) do projeto.
+- Atualize o [`CHANGELOG.md`](CHANGELOG) sob `[Unreleased]` para qualquer mudança real e visível ao usuário.
+- Ao enviar um PR você concorda em licenciar sua contribuição sob a licença [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/master/LICENSE) do projeto.
 
 ## Traduções
 

@@ -63,8 +63,8 @@ im PR begründet.
 - Eine logische Änderung pro PR; beschreibe die Motivation und die Sicherheitsauswirkung.
 - Halte dich an den bestehenden Shell-Stil (POSIX `sh` / Android `mksh`; keine Bashismen).
 - Jede Datei trägt einen kurzen SPDX-Header. Behalte ihn bei.
-- Aktualisiere [`CHANGELOG.md`](de-CHANGELOG) unter `[Unreleased]` bei jeder echten, für Nutzer sichtbaren Änderung.
-- Mit dem Einreichen eines PR stimmst du zu, deinen Beitrag unter der [Apache-2.0](../../LICENSE)-Lizenz des Projekts zu lizenzieren.
+- Aktualisiere [`CHANGELOG.md`](CHANGELOG) unter `[Unreleased]` bei jeder echten, für Nutzer sichtbaren Änderung.
+- Mit dem Einreichen eines PR stimmst du zu, deinen Beitrag unter der [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/master/LICENSE)-Lizenz des Projekts zu lizenzieren.
 
 ## Übersetzungen
 

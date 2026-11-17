@@ -61,7 +61,7 @@ VD Dropbear 是一个 KernelSU / APatch / Magisk 模块，仅运行一个 Dropbe
 ## 补丁集
 
 SSH 服务器仍为 upstream Dropbear；我们的改动只是几个可供审阅的补丁（见
-[patches/README.md](../../patches/README.md)）：
+[patches/README.md](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md)）：
 
 - 一个中性的、可在运行时配置的身份横幅；
 - `authorized_keys` 从由环境设定的路径读取（因此密钥存放在 secret 存储中）；

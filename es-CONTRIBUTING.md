@@ -63,8 +63,8 @@ pequeños, documentados y justificados en la PR.
 - Un cambio lógico por PR; describe la motivación y el impacto en seguridad.
 - Respeta el estilo de shell existente (POSIX `sh` / `mksh` de Android; sin bashismos).
 - Cada archivo lleva una breve cabecera SPDX. Consérvala.
-- Actualiza [`CHANGELOG.md`](es-CHANGELOG) bajo `[Unreleased]` para cualquier cambio real y visible para el usuario.
-- Al enviar una PR aceptas licenciar tu contribución bajo la licencia [Apache-2.0](../../LICENSE) del proyecto.
+- Actualiza [`CHANGELOG.md`](CHANGELOG) bajo `[Unreleased]` para cualquier cambio real y visible para el usuario.
+- Al enviar una PR aceptas licenciar tu contribución bajo la licencia [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/master/LICENSE) del proyecto.
 
 ## Traducciones
 

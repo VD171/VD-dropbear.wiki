@@ -68,7 +68,6 @@ Include the version, a description, and (ideally) a reproduction. You will get a
 we will coordinate a fix and disclosure timeline with you. For vulnerabilities in Dropbear itself,
 please also report upstream at <https://matt.ucc.asn.au/dropbear/>.
 
-
 <!-- doc-footer -->
 
 ---

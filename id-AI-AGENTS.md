@@ -56,7 +56,7 @@ Melalui satu koneksi, agen melihat shell mirip Linux yang biasa dan dapat:
 - mengendalikan seluruh armada perangkat ter-root dari satu tempat, masing-masing dapat dijangkau dengan kuncinya sendiri.
 
 Karena proyek ini dibangun agar **ramah AI** (berkas konfigurasi yang terdokumentasi, sebuah
-[env contract](../../patches/README.md) runtime yang eksplisit, jalur yang dapat diprediksi, dan status
+[env contract](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md) runtime yang eksplisit, jalur yang dapat diprediksi, dan status
 dalam teks biasa), sebuah agen dapat menemukan cara menggunakannya tanpa menebak-nebak.
 
 ## Melakukannya dengan aman

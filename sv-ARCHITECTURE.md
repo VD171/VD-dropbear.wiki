@@ -66,7 +66,7 @@ läsbara tidigare. Modulen räknar ut vilket lager som ska användas i varje upp
 ## Patchuppsättningen
 
 SSH-servern förblir upstream Dropbear; våra ändringar är ett fåtal granskningsbara patchar (se
-[patches/README.md](../../patches/README.md)):
+[patches/README.md](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md)):
 
 - en neutral, körtidskonfigurerbar identitetsbanner;
 - `authorized_keys` läses från en sökväg satt via miljön (så att nycklar ligger i hemlighetslagret);

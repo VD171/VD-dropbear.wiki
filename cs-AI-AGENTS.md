@@ -56,7 +56,7 @@ Přes jediné spojení vidí agent běžný shell podobný Linuxu a může:
 - řídit celou flotilu rootnutých zařízení z jednoho místa, každé dosažitelné vlastním klíčem.
 
 Protože je projekt navržen tak, aby byl **přívětivý k umělé inteligenci** (zdokumentovaný
-konfigurační soubor, explicitní [kontrakt běhového prostředí](../../patches/README.md), předvídatelné
+konfigurační soubor, explicitní [kontrakt běhového prostředí](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md), předvídatelné
 cesty a stav v prostém textu), může agent zjistit, jak jej používat, bez hádání.
 
 ## Jak na to bezpečně

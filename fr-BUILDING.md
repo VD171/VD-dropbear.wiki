@@ -31,8 +31,8 @@
 # Compiler VD Dropbear
 
 VD Dropbear livre le **[Dropbear](https://github.com/mkj/dropbear) upstream** (le tag figé dans
-[`UPSTREAM_VERSION`](../../UPSTREAM_VERSION)) plus le petit jeu de patches auditable dans
-[`patches/`](../../patches/). La CI le compile ; vous pouvez le reproduire localement.
+[`UPSTREAM_VERSION`](https://github.com/VD171/VD-dropbear/blob/master/UPSTREAM_VERSION)) plus le petit jeu de patches auditable dans
+[`patches/`](https://github.com/VD171/VD-dropbear/tree/master/patches/). La CI le compile ; vous pouvez le reproduire localement.
 
 ## Démarrage rapide
 
@@ -54,7 +54,7 @@ cross-compile `vddropbear` et `dropbearkey` dans `module/bin/<abi>/`. La sortie 
 le binaire ; seule la bibliothèque C est dynamique. Voir [Dynamique, pas static-PIE](#dynamique-pas-static-pie).
 
 Les binaires **ne sont pas commités** ; ils sont compilés par la CI à chaque tag et joints à la
-release. Voir [`.gitignore`](../../.gitignore).
+release. Voir [`.gitignore`](https://github.com/VD171/VD-dropbear/blob/master/.gitignore).
 
 ---
 
@@ -64,7 +64,7 @@ L'authentification par mot de passe de Dropbear est écrite pour un hôte Unix n
 `/etc/shadow`. Android **n'a ni l'un ni l'autre**, et cela entre en conflit avec la compilation à trois
 endroits distincts. Cette section documente chacun d'eux, car c'est exactement le genre de chose
 pénible à redécouvrir. Tout cela est géré par le patch
-[`0003-password-file.patch`](../../patches/0003-password-file.patch) ; rien de ce qui suit n'est laissé au
+[`0003-password-file.patch`](https://github.com/VD171/VD-dropbear/blob/master/patches/0003-password-file.patch) ; rien de ce qui suit n'est laissé au
 hasard à l'exécution.
 
 ### 1. bionic n'a pas de `crypt()` utilisable
@@ -78,7 +78,7 @@ pour un hash de mot de passe serait une dépendance lourde et maladroite pour un
 **Notre réponse :** ne pas utiliser `crypt()` du tout. L'auth par mot de passe vérifie le mot de passe
 présenté avec **PBKDF2-HMAC-SHA256** contre un fichier de hash (`DROPBEAR_PASSWD_FILE`), une KDF
 publique, standard, salée et itérée. Le format du fichier est documenté dans
-[`patches/README.md`](../../patches/README.md).
+[`patches/README.md`](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md).
 
 ### 2. le garde-fou à la compilation dans `sysoptions.h`
 

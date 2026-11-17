@@ -31,8 +31,8 @@
 # ساخت VD Dropbear
 
 ‏VD Dropbear نسخهٔ **[Dropbear](https://github.com/mkj/dropbear) اصلی (upstream)** را (تگ پین‌شده در
-[`UPSTREAM_VERSION`](../../UPSTREAM_VERSION)) به‌همراه مجموعهٔ کوچک و قابل‌ممیزی وصله‌ها در
-[`patches/`](../../patches/) عرضه می‌کند. CI آن را می‌سازد؛ می‌توانید آن را به‌صورت محلی بازتولید کنید.
+[`UPSTREAM_VERSION`](https://github.com/VD171/VD-dropbear/blob/master/UPSTREAM_VERSION)) به‌همراه مجموعهٔ کوچک و قابل‌ممیزی وصله‌ها در
+[`patches/`](https://github.com/VD171/VD-dropbear/tree/master/patches/) عرضه می‌کند. CI آن را می‌سازد؛ می‌توانید آن را به‌صورت محلی بازتولید کنید.
 
 ## شروع سریع
 
@@ -54,7 +54,7 @@ ELF **پویا** است (`file` گزارش می‌دهد `dynamically linked, in
 می‌ماند؛ تنها کتابخانهٔ C پویاست. ببینید [پویا، نه static-PIE](#پویا-نه-static-pie).
 
 باینری‌ها **کامیت نمی‌شوند**؛ در هر تگ توسط CI ساخته و به ریلیز پیوست می‌شوند. ببینید
-[`.gitignore`](../../.gitignore).
+[`.gitignore`](https://github.com/VD171/VD-dropbear/blob/master/.gitignore).
 
 ---
 
@@ -63,7 +63,7 @@ ELF **پویا** است (`file` گزارش می‌دهد `dynamically linked, in
 احراز هویت با گذرواژهٔ Dropbear برای یک میزبان یونیکس معمولی با `crypt()` و `/etc/shadow` نوشته شده است.
 اندروید **هیچ‌کدام را ندارد**، و این در سه جای جداگانه با ساخت تداخل می‌کند. این بخش هر یک از آن‌ها را
 مستند می‌کند، زیرا دقیقاً از آن نوع چیزهایی است که کشف دوبارهٔ آن دردناک است. همهٔ این‌ها را وصلهٔ
-[`0003-password-file.patch`](../../patches/0003-password-file.patch) مدیریت می‌کند؛ هیچ‌چیزِ زیر در زمان اجرا
+[`0003-password-file.patch`](https://github.com/VD171/VD-dropbear/blob/master/patches/0003-password-file.patch) مدیریت می‌کند؛ هیچ‌چیزِ زیر در زمان اجرا
 به شانس واگذار نشده است.
 
 ### ۱. bionic یک `crypt()` قابل‌استفاده ندارد
@@ -76,7 +76,7 @@ ELF **پویا** است (`file` گزارش می‌دهد `dynamically linked, in
 
 **پاسخ ما:** اصلاً از `crypt()` استفاده نکنیم. احراز هویت با گذرواژه، گذرواژهٔ ارائه‌شده را با
 **PBKDF2-HMAC-SHA256** در برابر یک فایل هش (`DROPBEAR_PASSWD_FILE`) راستی‌آزمایی می‌کند؛ یک KDF عمومی،
-استاندارد، نمک‌دار و تکرارشونده. قالب فایل در [`patches/README.md`](../../patches/README.md) مستند شده است.
+استاندارد، نمک‌دار و تکرارشونده. قالب فایل در [`patches/README.md`](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md) مستند شده است.
 
 ### ۲. نگهبان زمان کامپایل در `sysoptions.h`
 

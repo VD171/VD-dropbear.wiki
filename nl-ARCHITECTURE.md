@@ -51,7 +51,7 @@ Instellingen zijn niet geheim en staan op device-encrypted opslag (`/data/adb/vd
 
 ## De patchset
 
-De SSH-server blijft upstream Dropbear; onze wijzigingen zijn een paar controleerbare patches (zie [patches/README.md](../../patches/README.md)):
+De SSH-server blijft upstream Dropbear; onze wijzigingen zijn een paar controleerbare patches (zie [patches/README.md](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md)):
 
 - een neutrale, tijdens runtime configureerbare identiteitsbanner;
 - `authorized_keys` die wordt gelezen vanuit een via de omgeving ingesteld pad (zodat sleutels in de geheimenopslag staan);

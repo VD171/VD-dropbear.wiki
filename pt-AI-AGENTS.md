@@ -55,7 +55,7 @@ Por uma única conexão, um agente vê um shell comum no estilo Linux e pode:
 - comandar uma frota inteira de dispositivos com root a partir de um só lugar, cada um acessível pela sua própria chave.
 
 Como o projeto foi construído para ser **amigável à IA** (um arquivo de configuração documentado, um
-[contrato de ambiente](../../patches/README.md) de execução explícito, caminhos previsíveis e status
+[contrato de ambiente](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md) de execução explícito, caminhos previsíveis e status
 em texto puro) um agente consegue descobrir como usá-lo sem adivinhação.
 
 ## Fazendo isso com segurança

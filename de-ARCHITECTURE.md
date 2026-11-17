@@ -71,7 +71,7 @@ verwenden ist.
 ## Der Patch-Satz
 
 Der SSH-Server bleibt Upstream-Dropbear; unsere Änderungen sind einige wenige überprüfbare Patches
-(siehe [patches/README.md](../../patches/README.md)):
+(siehe [patches/README.md](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md)):
 
 - ein neutraler, zur Laufzeit konfigurierbarer Identitäts-Banner;
 - `authorized_keys` wird aus einem per Umgebung gesetzten Pfad gelesen (damit die Schlüssel im

@@ -58,8 +58,8 @@ De patchset is bewust minimaal en controleerbaar: een neutrale/configureerbare i
 - Eén logische wijziging per PR; beschrijf de motivatie en de beveiligingsimpact.
 - Sluit aan bij de bestaande shellstijl (POSIX `sh` / Android `mksh`; geen bashisms).
 - Elk bestand draagt een korte SPDX-header. Houd die.
-- Werk [`CHANGELOG.md`](nl-CHANGELOG) bij onder `[Unreleased]` voor elke echte, voor gebruikers zichtbare wijziging.
-- Door een PR in te dienen ga je ermee akkoord je bijdrage te licentiëren onder de [Apache-2.0](../../LICENSE)-licentie van het project.
+- Werk [`CHANGELOG.md`](CHANGELOG) bij onder `[Unreleased]` voor elke echte, voor gebruikers zichtbare wijziging.
+- Door een PR in te dienen ga je ermee akkoord je bijdrage te licentiëren onder de [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/master/LICENSE)-licentie van het project.
 
 ## Vertalingen
 

@@ -67,7 +67,7 @@ okunabilir olmasıdır. Modül, her önyükleme aşamasında hangi deponun kulla
 ## Yama kümesi
 
 SSH sunucusu upstream Dropbear olarak kalır; değişikliklerimiz birkaç incelenebilir yamadır (bkz.
-[patches/README.md](../../patches/README.md)):
+[patches/README.md](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md)):
 
 - nötr, çalışma zamanında yapılandırılabilir bir kimlik banner'ı;
 - ortamda ayarlanan bir yoldan okunan `authorized_keys` (böylece anahtarlar sır deposunda bulunur);

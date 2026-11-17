@@ -63,7 +63,7 @@ configuration. Please keep new patches small, documented, and justified in the P
 - Match the existing shell style (POSIX `sh` / Android `mksh`; no bashisms).
 - Every file carries a short SPDX header; keep it.
 - Update [`CHANGELOG.md`](CHANGELOG) under `[Unreleased]` for any real, user-visible change.
-- By submitting a PR you agree to license your contribution under the project's [Apache-2.0](LICENSE) license.
+- By submitting a PR you agree to license your contribution under the project's [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/master/LICENSE) license.
 
 ## Translations
 
@@ -75,7 +75,6 @@ section anchors identical to the English version.
 
 Use the issue templates for bugs and feature requests. For anything that could compromise a device,
 follow [`SECURITY.md`](SECURITY) and report privately instead of opening a public issue.
-
 
 <!-- doc-footer -->
 

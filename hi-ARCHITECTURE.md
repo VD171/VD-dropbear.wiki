@@ -67,7 +67,7 @@ VD Dropbear एक KernelSU / APatch / Magisk मॉड्यूल है ज�
 ## पैच सेट
 
 SSH सर्वर अपस्ट्रीम Dropbear ही रहता है; हमारे बदलाव कुछ समीक्षा-योग्य पैच हैं (देखें
-[patches/README.md](../../patches/README.md)):
+[patches/README.md](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md)):
 
 - एक तटस्थ, रनटाइम पर कॉन्फ़िगर किया जा सकने वाला पहचान बैनर;
 - `authorized_keys` को एक एनवायरनमेंट में सेट किए गए पथ से पढ़ा जाता है (ताकि कुंजियाँ सीक्रेट स्टोर में रहें);

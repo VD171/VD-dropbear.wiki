@@ -56,7 +56,7 @@ A través de una sola conexión, un agente ve una shell normal parecida a la de 
 - manejar toda una flota de dispositivos rooteados desde un único lugar, cada uno accesible con su propia clave.
 
 Como el proyecto está diseñado para ser **compatible con la IA** (un archivo de configuración
-documentado, un [contrato de entorno](../../patches/README.md) explícito en tiempo de ejecución, rutas
+documentado, un [contrato de entorno](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md) explícito en tiempo de ejecución, rutas
 predecibles y estado en texto plano), un agente puede descubrir cómo usarlo sin conjeturas.
 
 ## Hacerlo de forma segura

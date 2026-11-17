@@ -63,10 +63,10 @@ scripts/build.sh            # fetches the tracked upstream, applies patches, bui
 - Одна логічна зміна на PR; опишіть мотивацію та вплив на безпеку.
 - Дотримуйтеся наявного стилю оболонки (POSIX `sh` / Android `mksh`; без bashisms).
 - Кожен файл містить короткий SPDX-заголовок. Зберігайте його.
-- Оновлюйте [`CHANGELOG.md`](uk-CHANGELOG) у розділі `[Unreleased]` для будь-якої реальної
+- Оновлюйте [`CHANGELOG.md`](CHANGELOG) у розділі `[Unreleased]` для будь-якої реальної
   зміни, видимої користувачу.
 - Надсилаючи PR, ви погоджуєтеся ліцензувати свій внесок за ліцензією проєкту
-  [Apache-2.0](../../LICENSE).
+  [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/master/LICENSE).
 
 ## Переклади
 

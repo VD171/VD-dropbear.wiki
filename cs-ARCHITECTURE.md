@@ -66,7 +66,7 @@ fázi startu určí, které úložiště použít.
 ## Sada záplat
 
 Server SSH zůstává upstreamovým Dropbearem; naše změny jsou jen několik přezkoumatelných záplat (viz
-[patches/README.md](../../patches/README.md)):
+[patches/README.md](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md)):
 
 - neutrální banner identity konfigurovatelný za běhu;
 - `authorized_keys` čtené z cesty nastavené prostředím (aby klíče ležely v úložišti tajemství);
