@@ -32,7 +32,7 @@
 
 VD Dropbear постачає **[Dropbear](https://github.com/mkj/dropbear) upstream** (тег, закріплений у
 [`UPSTREAM_VERSION`](https://github.com/VD171/VD-dropbear/blob/master/UPSTREAM_VERSION)) плюс невеликий набір патчів, який можна перевірити, у
-[`patches/`](https://github.com/VD171/VD-dropbear/tree/master/patches/). CI його збирає; ви можете відтворити це локально.
+[`patches/`](https://github.com/VD171/VD-dropbear/tree/master/patches/). CI його збирає, ви можете відтворити це локально.
 
 ## Швидкий старт
 
@@ -53,7 +53,7 @@ ABIS="arm64-v8a" ./scripts/build.sh
 із libc bionic, яку вже має кожен пристрій Android. libtomcrypt лишається вбудованим у бінарник;
 динамічною є лише бібліотека C. Див. [Динамічний, не static-PIE](#динамічний-не-static-pie).
 
-Бінарники **не комітяться**; їх збирає CI на кожен тег і прикріплює до релізу. Див.
+Бінарники **не комітяться**, їх збирає CI на кожен тег і прикріплює до релізу. Див.
 [`.gitignore`](https://github.com/VD171/VD-dropbear/blob/master/.gitignore).
 
 ---
@@ -63,7 +63,7 @@ ABIS="arm64-v8a" ./scripts/build.sh
 Автентифікацію за паролем у Dropbear написано для звичайного Unix-хоста з `crypt()` та `/etc/shadow`.
 Android **не має жодного з них**, і це стикається зі збіркою у трьох окремих місцях. Цей розділ
 документує кожне з них, бо це саме той тип речей, який боляче відкривати заново. Усе це обробляє патч
-[`0003-password-file.patch`](https://github.com/VD171/VD-dropbear/blob/master/patches/0003-password-file.patch); ніщо нижче не лишено на волю випадку
+[`0003-password-file.patch`](https://github.com/VD171/VD-dropbear/blob/master/patches/0003-password-file.patch), ніщо нижче не лишено на волю випадку
 під час виконання.
 
 ### 1. bionic не має придатного `crypt()`
@@ -140,7 +140,7 @@ PBKDF2-HMAC-SHA256 напряму (RFC 2898; один 32-байтовий вих
 - Збірка **static-PIE** *виглядає* нормально (`file` повідомляє чистий `static-pie executable`) і
   лінкується без помилки, але **дає SIGSEGV у ту саму мить, коли запускається на пристрої** (перевірено
   на телефоні arm64 з Android 16, exit 139, без корисного tombstone). Статичні виконувані файли на
-  Android крихкі; надійна форма це звичайний динамічний бінарник, і саме так постачається кожен усталений
+  Android крихкі, надійна форма це звичайний динамічний бінарник, і саме так постачається кожен усталений
   dropbear для Android.
 - Збірка **статична, non-PIE** навіть не запускається: bionic відхиляє її з
   `executable's TLS segment is underaligned … needs to be at least 64 for ARM64 Bionic`.
@@ -157,14 +157,14 @@ segfault на цих бінарниках), як і успішна компіл�
 ## Немає прапорця `-E`
 
 Сервер зібрано з `--disable-syslog`, тож він завжди логує в stderr, а upstream-опція `-E` ("log to
-stderr") **не існує** в цьому бінарнику; її передача друкує `Invalid option -E`, і демон ніколи не
+stderr") **не існує** в цьому бінарнику, її передача друкує `Invalid option -E`, і демон ніколи не
 запускається. Тому будівник аргументів модуля не передає `-E`.
 
 ## openpty
 
 Інтерактивні сесії PTY використовують `openpty()`. bionic оголошує його в `<pty.h>`, а крос-`configure`
 Dropbear виявляє його за допомогою NDK (`HAVE_OPENPTY` встановлюється, `HAVE_PTY_H 1`), тож **жодного
-патча не потрібно**; PTY працюють одразу. (Неінтерактивне використання, як-от exec, SFTP, rsync і
+патча не потрібно**, PTY працюють одразу. (Неінтерактивне використання, як-от exec, SFTP, rsync і
 переадресація портів, від нього все одно не залежить.)
 
 ## Вбудовані інструменти: sftp-server, scp, rsync
@@ -179,7 +179,7 @@ Dropbear виявляє його за допомогою NDK (`HAVE_OPENPTY` в�
   першим.
 
 OpenSSH на Android такий самий примхливий, як історія crypt() вище, бо його `configure` неправильно
-визначає кілька функцій libc при крос-компіляції. Скрипт кодує виправлення; для протоколу, частини такі:
+визначає кілька функцій libc при крос-компіляції. Скрипт кодує виправлення, для протоколу, частини такі:
 
 1. **Seed кешу функцій, яких bracує bionic**, але configure гадає, що має їх, щоб натомість компілювалися
    compat-версії: `recallocarray`, `close_range`, `getentropy`, `getrandom`, `nl_langinfo`,
@@ -224,4 +224,4 @@ file ./dropbear   # -> dynamically linked, interpreter /system/bin/linker64, for
 
 ---
 
-> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються; див. [CONTRIBUTING.md](uk-CONTRIBUTING)._
+> _Ця документація створена за допомогою Claude (Anthropic) і підтримується VD171. Виправлення та покращення вітаються, див. [CONTRIBUTING.md](uk-CONTRIBUTING)._
