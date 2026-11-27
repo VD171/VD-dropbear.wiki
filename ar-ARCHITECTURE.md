@@ -76,7 +76,7 @@ VD Dropbear هو وحدة KernelSU / APatch / Magisk تشغّل خادم Dropbea
 ## مجموعة التصحيحات
 
 يبقى خادم SSH هو Dropbear الأصلي؛ وتغييراتنا ليست سوى بضعة تصحيحات قابلة للمراجعة (انظر
-[patches/README.md](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md)):
+[patches/README.md](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md)):
 
 - لافتة هوية محايدة قابلة للضبط وقت التشغيل؛
 - قراءة `authorized_keys` من مسار يُحدَّد عبر البيئة (كي تقيم المفاتيح في مخزن الأسرار)؛

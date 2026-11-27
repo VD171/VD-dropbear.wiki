@@ -79,7 +79,7 @@ secret leggibili prima. Il modulo calcola quale store usare a ogni fase dell'avv
 ## L'insieme di patch
 
 Il server SSH resta Dropbear upstream, le nostre modifiche sono poche patch verificabili (vedi
-[patches/README.md](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md)):
+[patches/README.md](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md)):
 
 - un banner d'identità neutro, configurabile a runtime;
 - `authorized_keys` letto da un percorso impostato tramite environment (così le chiavi vivono nel secret store);

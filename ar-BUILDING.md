@@ -31,8 +31,8 @@
 # بناء VD Dropbear
 
 يوفّر VD Dropbear نسخة **[Dropbear](https://github.com/mkj/dropbear) الأصلية (upstream)** (الوسم المثبّت في
-[`UPSTREAM_VERSION`](https://github.com/VD171/VD-dropbear/blob/master/UPSTREAM_VERSION)) إضافة إلى مجموعة الرقع الصغيرة القابلة للتدقيق في
-[`patches/`](https://github.com/VD171/VD-dropbear/tree/master/patches/). يبنيه الـ CI؛ ويمكنك إعادة إنتاجه محليًا.
+[`UPSTREAM_VERSION`](https://github.com/VD171/VD-dropbear/blob/main/UPSTREAM_VERSION)) إضافة إلى مجموعة الرقع الصغيرة القابلة للتدقيق في
+[`patches/`](https://github.com/VD171/VD-dropbear/tree/main/patches/). يبنيه الـ CI؛ ويمكنك إعادة إنتاجه محليًا.
 
 ## بداية سريعة
 
@@ -54,7 +54,7 @@ ABIS="arm64-v8a" ./scripts/build.sh
 [ديناميكي، وليس static-PIE](#ديناميكي-وليس-static-pie).
 
 الملفات الثنائية **لا تُودع (commit)**؛ يبنيها الـ CI عند كل وسم ويُرفقها بالإصدار. انظر
-[`.gitignore`](https://github.com/VD171/VD-dropbear/blob/master/.gitignore).
+[`.gitignore`](https://github.com/VD171/VD-dropbear/blob/main/.gitignore).
 
 ---
 
@@ -63,7 +63,7 @@ ABIS="arm64-v8a" ./scripts/build.sh
 كُتبت مصادقة كلمة المرور في Dropbear لمضيف Unix اعتيادي فيه `crypt()` و`/etc/shadow`. ولا يملك Android
 **أيًّا منهما**، وهذا يصطدم بالبناء في ثلاثة مواضع منفصلة. يوثّق هذا القسم كلًّا منها، لأنه بالضبط من النوع
 المؤلم عند إعادة اكتشافه. كل ذلك تتولّاه الرقعة
-[`0003-password-file.patch`](https://github.com/VD171/VD-dropbear/blob/master/patches/0003-password-file.patch)؛ ولا شيء مما يلي متروك للصدفة وقت
+[`0003-password-file.patch`](https://github.com/VD171/VD-dropbear/blob/main/patches/0003-password-file.patch)؛ ولا شيء مما يلي متروك للصدفة وقت
 التشغيل.
 
 ### 1. لا تملك bionic دالة `crypt()` صالحة للاستخدام
@@ -75,7 +75,7 @@ ABIS="arm64-v8a" ./scripts/build.sh
 
 **جوابنا:** عدم استخدام `crypt()` إطلاقًا. تتحقق مصادقة كلمة المرور من كلمة المرور المقدَّمة باستخدام
 **PBKDF2-HMAC-SHA256** مقابل ملف تجزئة (`DROPBEAR_PASSWD_FILE`)، وهو دالة اشتقاق مفاتيح (KDF) عامة
-وقياسية ومملّحة ومتكرّرة. صيغة الملف موثّقة في [`patches/README.md`](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md).
+وقياسية ومملّحة ومتكرّرة. صيغة الملف موثّقة في [`patches/README.md`](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md).
 
 ### 2. حارس وقت الترجمة في `sysoptions.h`
 

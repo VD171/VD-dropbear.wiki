@@ -47,7 +47,7 @@ ADBは自らの存在を公言します。`adb_enabled` と `development_setting
 - `scp` / `sftp` / `rsync` による双方向のファイル移動・同期：バックアップ、移行、プロビジョニング；
 - それぞれが専用の鍵で到達できる、root化デバイスの群れ全体を一箇所から操作。
 
-このプロジェクトは **AIフレンドリー** に作られているため（文書化された設定ファイル、明示的なランタイムの [env contract](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md)、予測可能なパス、プレーンテキストのステータス）、エージェントは当て推量なしに使い方を把握できます。
+このプロジェクトは **AIフレンドリー** に作られているため（文書化された設定ファイル、明示的なランタイムの [env contract](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md)、予測可能なパス、プレーンテキストのステータス）、エージェントは当て推量なしに使い方を把握できます。
 
 ## 安全に行うために
 

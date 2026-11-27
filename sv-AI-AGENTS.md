@@ -55,7 +55,7 @@ inloggningsuppgifter du styr och en banner som inte avslöjar något.
 - styra en hel flotta av root-enheter från ett ställe, var och en nåbar med sin egen nyckel.
 
 Eftersom projektet är byggt för att vara **AI-vänligt** (en dokumenterad konfigurationsfil, ett
-uttryckligt [env-kontrakt](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md) vid körning, förutsägbara sökvägar och status i
+uttryckligt [env-kontrakt](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md) vid körning, förutsägbara sökvägar och status i
 klartext) kan en agent lista ut hur den ska användas utan gissningar.
 
 ## Att göra det säkert

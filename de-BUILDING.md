@@ -31,8 +31,8 @@
 # VD Dropbear bauen
 
 VD Dropbear liefert das **[Dropbear](https://github.com/mkj/dropbear)-Upstream** (das in
-[`UPSTREAM_VERSION`](https://github.com/VD171/VD-dropbear/blob/master/UPSTREAM_VERSION) fixierte Tag) plus das kleine, prüfbare Patch-Set in
-[`patches/`](https://github.com/VD171/VD-dropbear/tree/master/patches/). Die CI baut es, du kannst es lokal reproduzieren.
+[`UPSTREAM_VERSION`](https://github.com/VD171/VD-dropbear/blob/main/UPSTREAM_VERSION) fixierte Tag) plus das kleine, prüfbare Patch-Set in
+[`patches/`](https://github.com/VD171/VD-dropbear/tree/main/patches/). Die CI baut es, du kannst es lokal reproduzieren.
 
 ## Schnellstart
 
@@ -54,7 +54,7 @@ cross-kompiliert dann `vddropbear` und `dropbearkey` nach `module/bin/<abi>/`. D
 eingebettet, nur die C-Bibliothek ist dynamisch. Siehe [Dynamisch, nicht static-PIE](#dynamisch-nicht-static-pie).
 
 Die Binaries werden **nicht committet**, sie werden von der CI bei jedem Tag gebaut und an das Release
-angehängt. Siehe [`.gitignore`](https://github.com/VD171/VD-dropbear/blob/master/.gitignore).
+angehängt. Siehe [`.gitignore`](https://github.com/VD171/VD-dropbear/blob/main/.gitignore).
 
 ---
 
@@ -64,7 +64,7 @@ Die Passwort-Authentifizierung von Dropbear ist für einen normalen Unix-Host mi
 `/etc/shadow` geschrieben. Android hat **keines von beidem**, und das kollidiert an drei getrennten
 Stellen mit dem Build. Dieser Abschnitt dokumentiert jede davon, weil es genau die Art Sache ist, die
 schmerzhaft neu zu entdecken ist. All das übernimmt der Patch
-[`0003-password-file.patch`](https://github.com/VD171/VD-dropbear/blob/master/patches/0003-password-file.patch), nichts davon ist zur Laufzeit dem
+[`0003-password-file.patch`](https://github.com/VD171/VD-dropbear/blob/main/patches/0003-password-file.patch), nichts davon ist zur Laufzeit dem
 Zufall überlassen.
 
 ### 1. bionic hat kein brauchbares `crypt()`
@@ -77,7 +77,7 @@ Passwort-Hash hereinzuziehen wäre eine große, unhandliche Abhängigkeit für e
 
 **Unsere Antwort:** `crypt()` gar nicht verwenden. Die Passwort-Auth prüft das vorgelegte Passwort mit
 **PBKDF2-HMAC-SHA256** gegen eine Hash-Datei (`DROPBEAR_PASSWD_FILE`), eine öffentliche, standardisierte,
-gesalzene, iterierte KDF. Das Dateiformat ist in [`patches/README.md`](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md)
+gesalzene, iterierte KDF. Das Dateiformat ist in [`patches/README.md`](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md)
 dokumentiert.
 
 ### 2. der Compile-Time-Guard in `sysoptions.h`

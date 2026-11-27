@@ -79,7 +79,7 @@ cgroup, щойно кешує застосунок, і демон заморож
 ## Набір патчів
 
 SSH-сервер лишається upstream-версією Dropbear, наші зміни становлять кілька придатних для перегляду патчів
-(див. [patches/README.md](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md)):
+(див. [patches/README.md](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md)):
 
 - нейтральний, налаштовуваний у середовищі виконання банер ідентичності;
 - `authorized_keys` читаються зі шляху, заданого через середовище (тож ключі зберігаються у сховищі

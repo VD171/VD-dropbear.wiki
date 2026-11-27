@@ -79,7 +79,7 @@ którego magazynu użyć.
 ## Zestaw łatek
 
 Serwer SSH pozostaje oryginalnym Dropbearem, nasze zmiany to kilka łatek do przejrzenia (zobacz
-[patches/README.md](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md)):
+[patches/README.md](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md)):
 
 - neutralny, konfigurowalny w czasie działania banner tożsamości;
 - `authorized_keys` odczytywane ze ścieżki ustawionej w środowisku (aby klucze znajdowały się w magazynie sekretów);

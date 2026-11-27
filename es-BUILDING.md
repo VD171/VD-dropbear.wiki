@@ -31,8 +31,8 @@
 # Compilar VD Dropbear
 
 VD Dropbear entrega el **[Dropbear](https://github.com/mkj/dropbear) upstream** (la etiqueta fijada en
-[`UPSTREAM_VERSION`](https://github.com/VD171/VD-dropbear/blob/master/UPSTREAM_VERSION)) más el conjunto de parches pequeño y auditable en
-[`patches/`](https://github.com/VD171/VD-dropbear/tree/master/patches/). La CI lo compila, puedes reproducirlo localmente.
+[`UPSTREAM_VERSION`](https://github.com/VD171/VD-dropbear/blob/main/UPSTREAM_VERSION)) más el conjunto de parches pequeño y auditable en
+[`patches/`](https://github.com/VD171/VD-dropbear/tree/main/patches/). La CI lo compila, puedes reproducirlo localmente.
 
 ## Inicio rápido
 
@@ -54,7 +54,7 @@ enlazado contra la libc bionic que todo dispositivo Android ya tiene. libtomcryp
 dentro del binario, solo la biblioteca C es dinámica. Véase [Dinámico, no static-PIE](#dinámico-no-static-pie).
 
 Los binarios **no se commitean**, los compila la CI en cada etiqueta y se adjuntan a la release.
-Véase [`.gitignore`](https://github.com/VD171/VD-dropbear/blob/master/.gitignore).
+Véase [`.gitignore`](https://github.com/VD171/VD-dropbear/blob/main/.gitignore).
 
 ---
 
@@ -64,7 +64,7 @@ La autenticación por contraseña de Dropbear está escrita para un host Unix no
 `/etc/shadow`. Android **no tiene ninguno de los dos**, y eso choca con la compilación en tres lugares
 distintos. Esta sección documenta cada uno de ellos, porque es exactamente el tipo de cosa dolorosa de
 redescubrir. Todo ello lo gestiona el parche
-[`0003-password-file.patch`](https://github.com/VD171/VD-dropbear/blob/master/patches/0003-password-file.patch), nada de lo de abajo se deja al azar
+[`0003-password-file.patch`](https://github.com/VD171/VD-dropbear/blob/main/patches/0003-password-file.patch), nada de lo de abajo se deja al azar
 en tiempo de ejecución.
 
 ### 1. bionic no tiene un `crypt()` utilizable
@@ -78,7 +78,7 @@ hash de contraseña sería una dependencia grande y torpe para un binario estát
 **Nuestra respuesta:** no usar `crypt()` en absoluto. La autenticación por contraseña verifica la
 contraseña presentada con **PBKDF2-HMAC-SHA256** contra un archivo de hash (`DROPBEAR_PASSWD_FILE`), una
 KDF pública, estándar, con salt e iterada. El formato del archivo está documentado en
-[`patches/README.md`](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md).
+[`patches/README.md`](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md).
 
 ### 2. el guard de tiempo de compilación en `sysoptions.h`
 

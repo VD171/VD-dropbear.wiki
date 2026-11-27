@@ -81,7 +81,7 @@ calcula qué almacén usar en cada etapa del arranque.
 ## El conjunto de parches
 
 El servidor SSH se mantiene como Dropbear upstream, nuestros cambios son unos pocos parches revisables
-(consulta [patches/README.md](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md)):
+(consulta [patches/README.md](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md)):
 
 - un banner de identidad neutro y configurable en tiempo de ejecución;
 - `authorized_keys` leído desde una ruta fijada por el entorno (para que las claves vivan en el almacén

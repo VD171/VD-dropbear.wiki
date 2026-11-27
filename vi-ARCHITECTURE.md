@@ -77,7 +77,7 @@ khởi động.
 ## Bộ bản vá
 
 Máy chủ SSH vẫn là Dropbear upstream, các thay đổi của chúng tôi là vài bản vá có thể xem xét (xem
-[patches/README.md](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md)):
+[patches/README.md](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md)):
 
 - một banner nhận dạng trung tính, cấu hình được ở thời gian chạy;
 - `authorized_keys` được đọc từ một đường dẫn đặt qua biến môi trường (nên khóa nằm trong kho secret);

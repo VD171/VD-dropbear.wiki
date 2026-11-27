@@ -77,7 +77,7 @@ each boot stage.
 ## The patch set
 
 The SSH server stays upstream Dropbear, our changes are a few reviewable patches (see
-[patches/README.md](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md)):
+[patches/README.md](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md)):
 
 - a neutral, runtime-configurable identity banner;
 - `authorized_keys` read from an environment-set path (so keys live in the secret store);

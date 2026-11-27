@@ -61,7 +61,7 @@ scripts/build.sh            # fetches the tracked upstream, applies patches, bui
 - 匹配现有的 shell 风格（POSIX `sh` / Android `mksh`；不使用 bashisms）。
 - 每个文件都带有一个简短的 SPDX 头，请保留它。
 - 对任何真实、对用户可见的改动，在 [`CHANGELOG.md`](CHANGELOG) 的 `[Unreleased]` 下进行更新。
-- 提交 PR 即表示你同意按项目的 [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/master/LICENSE) 许可证授权你的贡献。
+- 提交 PR 即表示你同意按项目的 [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/main/LICENSE) 许可证授权你的贡献。
 
 ## 翻译
 

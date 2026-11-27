@@ -78,7 +78,7 @@ awal. Modul menghitung store mana yang dipakai di setiap tahap boot.
 ## Kumpulan patch
 
 Server SSH tetap Dropbear upstream, perubahan kami hanya beberapa patch yang dapat ditinjau (lihat
-[patches/README.md](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md)):
+[patches/README.md](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md)):
 
 - banner identitas yang netral dan dapat dikonfigurasi saat runtime;
 - `authorized_keys` dibaca dari jalur yang diatur lewat environment (agar kunci berada di secret store);

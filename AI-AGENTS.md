@@ -55,7 +55,7 @@ Over one connection, an agent sees a normal Linux-like shell and can:
 - drive a whole fleet of rooted devices from one place, each reachable by its own key.
 
 Because the project is built to be **AI-friendly**, with a documented configuration file, an explicit
-runtime [env contract](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md), predictable paths and plain-text status, an agent can
+runtime [env contract](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md), predictable paths and plain-text status, an agent can
 discover how to use it without guesswork.
 
 ## Doing it safely

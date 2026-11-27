@@ -55,7 +55,7 @@ W ramach jednego połączenia agent widzi zwykłą powłokę w stylu Linuksa i m
 - sterować całą flotą zrootowanych urządzeń z jednego miejsca, przy czym każde jest dostępne za pomocą własnego klucza.
 
 Ponieważ projekt został zbudowany tak, aby był **przyjazny dla AI** (udokumentowany plik
-konfiguracyjny, jawny [kontrakt środowiska](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md) uruchomieniowego, przewidywalne
+konfiguracyjny, jawny [kontrakt środowiska](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md) uruchomieniowego, przewidywalne
 ścieżki i status w zwykłym tekście) agent może sam odkryć, jak z niego korzystać, bez zgadywania.
 
 ## Jak robić to bezpiecznie

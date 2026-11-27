@@ -63,7 +63,7 @@ scripts/build.sh            # fetches the tracked upstream, applies patches, bui
 - ให้เข้ากับสไตล์เชลล์ที่มีอยู่ (POSIX `sh` / Android `mksh`, ห้ามใช้ bashism)
 - ทุกไฟล์มีส่วนหัว SPDX สั้น ๆ เก็บมันไว้
 - อัปเดต [`CHANGELOG.md`](CHANGELOG) ภายใต้ `[Unreleased]` สำหรับการเปลี่ยนแปลงจริงที่ผู้ใช้มองเห็นได้
-- การส่ง PR ถือว่าคุณยอมรับที่จะอนุญาตให้ใช้สิทธิ์การมีส่วนร่วมของคุณภายใต้สัญญาอนุญาต [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/master/LICENSE) ของโครงการ
+- การส่ง PR ถือว่าคุณยอมรับที่จะอนุญาตให้ใช้สิทธิ์การมีส่วนร่วมของคุณภายใต้สัญญาอนุญาต [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/main/LICENSE) ของโครงการ
 
 ## การแปล
 

@@ -81,7 +81,7 @@ magasin utiliser à chaque étape du démarrage.
 ## Le jeu de correctifs
 
 Le serveur SSH reste Dropbear upstream, nos modifications se limitent à quelques correctifs relisibles
-(voir [patches/README.md](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md)) :
+(voir [patches/README.md](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md)) :
 
 - une bannière d'identité neutre, configurable à l'exécution ;
 - `authorized_keys` lu depuis un chemin fixé par l'environnement (afin que les clés vivent dans le

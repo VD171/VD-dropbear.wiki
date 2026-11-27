@@ -66,7 +66,7 @@ scripts/build.sh            # fetches the tracked upstream, applies patches, bui
 - Оновлюйте [`CHANGELOG.md`](CHANGELOG) у розділі `[Unreleased]` для будь-якої реальної
   зміни, видимої користувачу.
 - Надсилаючи PR, ви погоджуєтеся ліцензувати свій внесок за ліцензією проєкту
-  [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/master/LICENSE).
+  [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/main/LICENSE).
 
 ## Переклади
 

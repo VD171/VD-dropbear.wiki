@@ -56,7 +56,7 @@ Su un'unica connessione, un agente vede una normale shell in stile Linux e può:
 - pilotare un'intera flotta di dispositivi con root da un unico punto, ciascuno raggiungibile con la propria chiave.
 
 Poiché il progetto è costruito per essere **AI-friendly** (un file di configurazione documentato, un
-esplicito [env contract](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md) di runtime, percorsi prevedibili e stato in testo
+esplicito [env contract](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md) di runtime, percorsi prevedibili e stato in testo
 semplice), un agente può scoprire come usarlo senza tirare a indovinare.
 
 ## Farlo in sicurezza

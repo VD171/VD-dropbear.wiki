@@ -52,7 +52,7 @@ VD Dropbear 是私密的替代方案：一次普通的 SSH 登录，凭据由你
 - 从一个地方驱动整支 root 设备机群，每台都可用各自的密钥访问。
 
 由于本项目被构建为**对 AI 友好**的（带文档的配置文件、明确的运行时
-[env 契约](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md)、可预测的路径以及纯文本状态）代理无需猜测即可发现如何使用它。
+[env 契约](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md)、可预测的路径以及纯文本状态）代理无需猜测即可发现如何使用它。
 
 ## 安全地进行
 

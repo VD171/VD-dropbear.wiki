@@ -47,7 +47,7 @@ Over één verbinding ziet een agent een normale Linux-achtige shell en kan die:
 - bestanden beide kanten op verplaatsen en synchroniseren via `scp` / `sftp` / `rsync`: back-ups, migraties, provisioning;
 - een hele vloot van geroote toestellen vanaf één plek aansturen, elk bereikbaar met een eigen sleutel.
 
-Omdat het project **AI-vriendelijk** is gebouwd (een gedocumenteerd configuratiebestand, een expliciet runtime [env contract](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md), voorspelbare paden en status in platte tekst) kan een agent zonder giswerk ontdekken hoe die het moet gebruiken.
+Omdat het project **AI-vriendelijk** is gebouwd (een gedocumenteerd configuratiebestand, een expliciet runtime [env contract](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md), voorspelbare paden en status in platte tekst) kan een agent zonder giswerk ontdekken hoe die het moet gebruiken.
 
 ## Het veilig doen
 

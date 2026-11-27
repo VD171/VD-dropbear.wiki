@@ -56,7 +56,7 @@ Au cours d'une seule connexion, un agent voit un shell normal de type Linux et p
 - piloter toute une flotte d'appareils rootés depuis un seul endroit, chacun accessible par sa propre clé.
 
 Comme le projet est conçu pour être **compatible avec l'IA** (un fichier de configuration documenté, un
-[contrat d'environnement](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md) explicite à l'exécution, des chemins prévisibles et un
+[contrat d'environnement](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md) explicite à l'exécution, des chemins prévisibles et un
 état en texte clair), un agent peut découvrir comment l'utiliser sans deviner.
 
 ## Le faire en toute sécurité

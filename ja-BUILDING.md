@@ -30,8 +30,8 @@
 
 # VD Dropbear のビルド
 
-VD Dropbear は **[Dropbear](https://github.com/mkj/dropbear) upstream**（[`UPSTREAM_VERSION`](https://github.com/VD171/VD-dropbear/blob/master/UPSTREAM_VERSION)
-でピン留めされたタグ）に、[`patches/`](https://github.com/VD171/VD-dropbear/tree/master/patches/) にある小さく監査可能なパッチ群を加えて提供します。CI
+VD Dropbear は **[Dropbear](https://github.com/mkj/dropbear) upstream**（[`UPSTREAM_VERSION`](https://github.com/VD171/VD-dropbear/blob/main/UPSTREAM_VERSION)
+でピン留めされたタグ）に、[`patches/`](https://github.com/VD171/VD-dropbear/tree/main/patches/) にある小さく監査可能なパッチ群を加えて提供します。CI
 がこれをビルドします。ローカルで再現できます。
 
 ## クイックスタート
@@ -55,7 +55,7 @@ ABIS="arm64-v8a" ./scripts/build.sh
 を参照してください。
 
 バイナリは **コミットされません**。タグごとに CI がビルドし、リリースに添付します。
-[`.gitignore`](https://github.com/VD171/VD-dropbear/blob/master/.gitignore) を参照してください。
+[`.gitignore`](https://github.com/VD171/VD-dropbear/blob/main/.gitignore) を参照してください。
 
 ---
 
@@ -64,7 +64,7 @@ ABIS="arm64-v8a" ./scripts/build.sh
 Dropbear のパスワード認証は、`crypt()` と `/etc/shadow` を備えた通常の Unix ホスト向けに書かれていま
 す。Android には **どちらもありません**。これはビルドと三つの別々の箇所で衝突します。本節はそのそれぞ
 れを記録します。まさに再発見するのが苦痛な類いのものだからです。これらはすべてパッチ
-[`0003-password-file.patch`](https://github.com/VD171/VD-dropbear/blob/master/patches/0003-password-file.patch) が処理し、以下の何ひとつ実行時に運任
+[`0003-password-file.patch`](https://github.com/VD171/VD-dropbear/blob/main/patches/0003-password-file.patch) が処理し、以下の何ひとつ実行時に運任
 せにしていません。
 
 ### 1. bionic には使える `crypt()` がない
@@ -77,7 +77,7 @@ Dropbear の標準パスワード経路は、Android ではそもそもビルド
 
 **私たちの答え:** `crypt()` をまったく使わないことです。パスワード認証は、提示されたパスワードを
 **PBKDF2-HMAC-SHA256** でハッシュファイル（`DROPBEAR_PASSWD_FILE`）に対して検証します。これは公開・標
-準・ソルト付き・反復の KDF です。ファイル形式は [`patches/README.md`](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md) に記載して
+準・ソルト付き・反復の KDF です。ファイル形式は [`patches/README.md`](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md) に記載して
 います。
 
 ### 2. `sysoptions.h` のコンパイル時ガード

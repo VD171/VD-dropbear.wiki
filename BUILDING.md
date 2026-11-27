@@ -31,8 +31,8 @@
 # Building VD Dropbear
 
 VD Dropbear ships **upstream [Dropbear](https://github.com/mkj/dropbear)** (the tag pinned in
-[`UPSTREAM_VERSION`](https://github.com/VD171/VD-dropbear/blob/master/UPSTREAM_VERSION)) plus the small, auditable patch set in
-[`patches/`](https://github.com/VD171/VD-dropbear/tree/master/patches/). CI builds it, you can reproduce it locally.
+[`UPSTREAM_VERSION`](https://github.com/VD171/VD-dropbear/blob/main/UPSTREAM_VERSION)) plus the small, auditable patch set in
+[`patches/`](https://github.com/VD171/VD-dropbear/tree/main/patches/). CI builds it, you can reproduce it locally.
 
 ## Quick start
 
@@ -54,7 +54,7 @@ then cross-compiles `vddropbear` and `dropbearkey` into `module/bin/<abi>/`. The
 inside the binary, only the C library is dynamic. See [Dynamic, not static-PIE](#dynamic-not-static-pie).
 
 The binaries are **not committed**, they are built by CI on every tag and attached to the release.
-See [`.gitignore`](https://github.com/VD171/VD-dropbear/blob/master/.gitignore).
+See [`.gitignore`](https://github.com/VD171/VD-dropbear/blob/main/.gitignore).
 
 ---
 
@@ -64,7 +64,7 @@ Dropbear's password authentication is written for a normal Unix host with `crypt
 `/etc/shadow`. Android has **neither**, and that collides with the build in three separate places.
 This section documents every one of them, because it is exactly the kind of thing that is painful to
 rediscover. All of it is handled by patch
-[`0003-password-file.patch`](https://github.com/VD171/VD-dropbear/blob/master/patches/0003-password-file.patch), nothing below is left to chance at
+[`0003-password-file.patch`](https://github.com/VD171/VD-dropbear/blob/main/patches/0003-password-file.patch), nothing below is left to chance at
 runtime.
 
 ### 1. bionic has no usable `crypt()`
@@ -77,7 +77,7 @@ large, awkward dependency for a static binary.
 
 **Our answer:** don't use `crypt()` at all. Password auth verifies the presented password with
 **PBKDF2-HMAC-SHA256** against a hash file (`DROPBEAR_PASSWD_FILE`), a public, standard, salted,
-iterated KDF. The file format is documented in [`patches/README.md`](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md).
+iterated KDF. The file format is documented in [`patches/README.md`](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md).
 
 ### 2. The compile-time guard in `sysoptions.h`
 

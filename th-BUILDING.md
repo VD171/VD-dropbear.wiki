@@ -31,7 +31,7 @@
 # การสร้าง VD Dropbear
 
 VD Dropbear ส่งมอบ **[Dropbear](https://github.com/mkj/dropbear) upstream** (แท็กที่ปักหมุดใน
-[`UPSTREAM_VERSION`](https://github.com/VD171/VD-dropbear/blob/master/UPSTREAM_VERSION)) พร้อมชุดแพตช์เล็กๆ ที่ตรวจสอบได้ใน [`patches/`](https://github.com/VD171/VD-dropbear/tree/master/patches/)
+[`UPSTREAM_VERSION`](https://github.com/VD171/VD-dropbear/blob/main/UPSTREAM_VERSION)) พร้อมชุดแพตช์เล็กๆ ที่ตรวจสอบได้ใน [`patches/`](https://github.com/VD171/VD-dropbear/tree/main/patches/)
 CI สร้างมัน คุณสามารถทำซ้ำได้ในเครื่องของคุณ
 
 ## เริ่มต้นอย่างรวดเร็ว
@@ -53,7 +53,7 @@ ABIS="arm64-v8a" ./scripts/build.sh
 bionic libc ที่ทุกอุปกรณ์ Android มีอยู่แล้ว libtomcrypt ยังคงฝังอยู่ภายในไบนารี มีเพียงไลบรารี C เท่านั้น
 ที่เป็นไดนามิก ดู [ไดนามิก ไม่ใช่ static-PIE](#ไดนามก-ไมใช-static-pie)
 
-ไบนารี **ไม่ถูกคอมมิต** ถูกสร้างโดย CI ในทุกแท็กและแนบไปกับรีลีส ดู [`.gitignore`](https://github.com/VD171/VD-dropbear/blob/master/.gitignore)
+ไบนารี **ไม่ถูกคอมมิต** ถูกสร้างโดย CI ในทุกแท็กและแนบไปกับรีลีส ดู [`.gitignore`](https://github.com/VD171/VD-dropbear/blob/main/.gitignore)
 
 ---
 
@@ -62,7 +62,7 @@ bionic libc ที่ทุกอุปกรณ์ Android มีอยู่�
 การยืนยันตัวตนด้วยรหัสผ่านของ Dropbear เขียนขึ้นสำหรับโฮสต์ Unix ปกติที่มี `crypt()` และ `/etc/shadow`
 Android **ไม่มีทั้งสองอย่าง** และนั่นปะทะกับการสร้างในสามจุดแยกกัน หัวข้อนี้บันทึกแต่ละจุดไว้ เพราะมันเป็น
 สิ่งที่เจ็บปวดเวลาต้องมาค้นพบใหม่อย่างแท้จริง ทั้งหมดนี้จัดการโดยแพตช์
-[`0003-password-file.patch`](https://github.com/VD171/VD-dropbear/blob/master/patches/0003-password-file.patch) ไม่มีสิ่งใดด้านล่างถูกปล่อยให้เป็นเรื่อง
+[`0003-password-file.patch`](https://github.com/VD171/VD-dropbear/blob/main/patches/0003-password-file.patch) ไม่มีสิ่งใดด้านล่างถูกปล่อยให้เป็นเรื่อง
 ของโชคในเวลารันไทม์
 
 ### 1. bionic ไม่มี `crypt()` ที่ใช้งานได้
@@ -74,7 +74,7 @@ Android **ไม่มีทั้งสองอย่าง** และนั�
 
 **คำตอบของเรา:** ไม่ใช้ `crypt()` เลย การยืนยันตัวตนด้วยรหัสผ่านตรวจสอบรหัสผ่านที่ให้มาด้วย
 **PBKDF2-HMAC-SHA256** เทียบกับไฟล์แฮช (`DROPBEAR_PASSWD_FILE`) ซึ่งเป็น KDF ที่เปิดเผย เป็นมาตรฐาน มีเกลือ
-และวนซ้ำ รูปแบบไฟล์มีบันทึกไว้ใน [`patches/README.md`](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md)
+และวนซ้ำ รูปแบบไฟล์มีบันทึกไว้ใน [`patches/README.md`](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md)
 
 ### 2. ตัวป้องกันเวลาคอมไพล์ใน `sysoptions.h`
 

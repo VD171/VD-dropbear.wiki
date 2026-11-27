@@ -64,7 +64,7 @@ petits, documentés et justifiés dans la PR.
 - Respectez le style de shell existant (POSIX `sh` / `mksh` d'Android, pas de bashismes).
 - Chaque fichier porte un court en-tête SPDX. Conservez-le.
 - Mettez à jour [`CHANGELOG.md`](CHANGELOG) sous `[Unreleased]` pour tout changement réel et visible par l'utilisateur.
-- En soumettant une PR, vous acceptez de licencier votre contribution sous la licence [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/master/LICENSE) du projet.
+- En soumettant une PR, vous acceptez de licencier votre contribution sous la licence [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/main/LICENSE) du projet.
 
 ## Traductions
 

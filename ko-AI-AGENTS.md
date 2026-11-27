@@ -47,7 +47,7 @@ ADB는 스스로를 드러냅니다. `adb_enabled` 와 `development_settings_ena
 - `scp` / `sftp` / `rsync` 로 양방향 파일 이동과 동기화: 백업, 마이그레이션, 프로비저닝;
 - 각각 고유한 키로 접근할 수 있는, root 기기 무리 전체를 한곳에서 운용.
 
-이 프로젝트는 **AI 친화적** 으로 만들어졌기 때문에(문서화된 설정 파일, 명시적인 런타임 [env contract](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md), 예측 가능한 경로, 평문 상태) 에이전트는 추측 없이 사용법을 파악할 수 있습니다.
+이 프로젝트는 **AI 친화적** 으로 만들어졌기 때문에(문서화된 설정 파일, 명시적인 런타임 [env contract](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md), 예측 가능한 경로, 평문 상태) 에이전트는 추측 없이 사용법을 파악할 수 있습니다.
 
 ## 안전하게 하기
 

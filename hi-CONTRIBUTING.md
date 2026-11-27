@@ -63,7 +63,7 @@ scripts/build.sh            # fetches the tracked upstream, applies patches, bui
 - मौजूदा शेल शैली से मेल खाएँ (POSIX `sh` / Android `mksh`, कोई bashism नहीं)।
 - हर फ़ाइल में एक छोटा SPDX हेडर होता है। उसे बनाए रखें।
 - किसी भी असली, उपयोगकर्ता-दृश्य बदलाव के लिए [`CHANGELOG.md`](CHANGELOG) को `[Unreleased]` के अंतर्गत अद्यतन करें।
-- PR जमा करके आप अपने योगदान को परियोजना के [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/master/LICENSE) लाइसेंस के तहत लाइसेंस देने पर सहमत होते हैं।
+- PR जमा करके आप अपने योगदान को परियोजना के [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/main/LICENSE) लाइसेंस के तहत लाइसेंस देने पर सहमत होते हैं।
 
 ## अनुवाद
 

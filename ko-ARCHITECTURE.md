@@ -53,7 +53,7 @@ VD Dropbear는 정확히 하나의 Dropbear SSH 데몬을 실행하는 KernelSU 
 
 ## 패치 세트
 
-SSH 서버는 upstream Dropbear 그대로이며, 우리의 변경은 검토 가능한 몇 개의 패치뿐입니다([patches/README.md](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md) 참고):
+SSH 서버는 upstream Dropbear 그대로이며, 우리의 변경은 검토 가능한 몇 개의 패치뿐입니다([patches/README.md](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md) 참고):
 
 - 중립적이고 런타임에 설정 가능한 신원 배너;
 - 환경 변수로 설정한 경로에서 읽는 `authorized_keys`(그래서 키가 시크릿 저장소에 있게 됨);

@@ -79,7 +79,7 @@ módulo calcula qual cofre usar em cada etapa do boot.
 ## O conjunto de patches
 
 O servidor SSH continua sendo o Dropbear upstream, nossas mudanças são alguns patches revisáveis (veja
-[patches/README.md](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md)):
+[patches/README.md](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md)):
 
 - um banner de identidade neutro e configurável em tempo de execução;
 - `authorized_keys` lido de um caminho definido por ambiente (para que as chaves fiquem no cofre de segredos);

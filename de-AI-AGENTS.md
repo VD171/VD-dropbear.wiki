@@ -56,7 +56,7 @@ normale SSH-Anmeldung, mit Zugangsdaten, die du kontrollierst, und einem Banner,
 - eine ganze Flotte gerooteter Geräte von einem Ort aus steuern, jedes über seinen eigenen Schlüssel erreichbar.
 
 Weil das Projekt darauf ausgelegt ist, **KI-freundlich** zu sein (eine dokumentierte
-Konfigurationsdatei, ein expliziter [Env-Vertrag](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md) zur Laufzeit,
+Konfigurationsdatei, ein expliziter [Env-Vertrag](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md) zur Laufzeit,
 vorhersehbare Pfade und Status im Klartext), kann ein Agent ohne Raten herausfinden, wie er es
 benutzt.
 

@@ -31,8 +31,8 @@
 # Sestavení VD Dropbear
 
 VD Dropbear dodává **[Dropbear](https://github.com/mkj/dropbear) upstream** (tag připnutý v
-[`UPSTREAM_VERSION`](https://github.com/VD171/VD-dropbear/blob/master/UPSTREAM_VERSION)) plus malou, auditovatelnou sadu patchů v
-[`patches/`](https://github.com/VD171/VD-dropbear/tree/master/patches/). CI jej sestavuje, můžeš to reprodukovat lokálně.
+[`UPSTREAM_VERSION`](https://github.com/VD171/VD-dropbear/blob/main/UPSTREAM_VERSION)) plus malou, auditovatelnou sadu patchů v
+[`patches/`](https://github.com/VD171/VD-dropbear/tree/main/patches/). CI jej sestavuje, můžeš to reprodukovat lokálně.
 
 ## Rychlý start
 
@@ -54,7 +54,7 @@ bionic libc, kterou každé zařízení s Androidem už má. libtomcrypt zůstá
 je jen knihovna C. Viz [Dynamický, ne static-PIE](#dynamický-ne-static-pie).
 
 Binárky se **necommitují**, sestavuje je CI při každém tagu a připojuje je k vydání. Viz
-[`.gitignore`](https://github.com/VD171/VD-dropbear/blob/master/.gitignore).
+[`.gitignore`](https://github.com/VD171/VD-dropbear/blob/main/.gitignore).
 
 ---
 
@@ -63,7 +63,7 @@ Binárky se **necommitují**, sestavuje je CI při každém tagu a připojuje je
 Autentizace heslem v Dropbearu je napsaná pro běžný unixový host s `crypt()` a `/etc/shadow`. Android
 **nemá ani jedno**, a to naráží na sestavení na třech samostatných místech. Tato sekce dokumentuje každé
 z nich, protože je to přesně ten druh věci, který je bolestivé znovu objevovat. Vše řeší patch
-[`0003-password-file.patch`](https://github.com/VD171/VD-dropbear/blob/master/patches/0003-password-file.patch), nic níže není za běhu ponecháno
+[`0003-password-file.patch`](https://github.com/VD171/VD-dropbear/blob/main/patches/0003-password-file.patch), nic níže není za běhu ponecháno
 náhodě.
 
 ### 1. bionic nemá použitelné `crypt()`
@@ -76,7 +76,7 @@ velká, nemotorná závislost pro statickou binárku.
 
 **Naše odpověď:** `crypt()` vůbec nepoužívat. Autentizace heslem ověřuje předložené heslo pomocí
 **PBKDF2-HMAC-SHA256** proti souboru hashů (`DROPBEAR_PASSWD_FILE`), veřejné, standardní, solené,
-iterované KDF. Formát souboru je zdokumentován v [`patches/README.md`](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md).
+iterované KDF. Formát souboru je zdokumentován v [`patches/README.md`](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md).
 
 ### 2. kontrola v době kompilace v `sysoptions.h`
 

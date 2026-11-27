@@ -64,7 +64,7 @@ scripts/build.sh            # fetches the tracked upstream, applies patches, bui
 - Придерживайтесь существующего стиля шелла (POSIX `sh` / Android `mksh`, без башизмов).
 - В каждом файле есть короткий заголовок SPDX. Сохраняйте его.
 - Обновляйте [`CHANGELOG.md`](CHANGELOG) в разделе `[Unreleased]` при любом реальном, видимом пользователю изменении.
-- Отправляя PR, вы соглашаетесь лицензировать свой вклад под лицензией проекта [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/master/LICENSE).
+- Отправляя PR, вы соглашаетесь лицензировать свой вклад под лицензией проекта [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/main/LICENSE).
 
 ## Переводы
 

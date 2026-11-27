@@ -31,8 +31,8 @@
 # Budowanie VD Dropbear
 
 VD Dropbear dostarcza **[Dropbear](https://github.com/mkj/dropbear) upstream** (tag przypięty w
-[`UPSTREAM_VERSION`](https://github.com/VD171/VD-dropbear/blob/master/UPSTREAM_VERSION)) oraz mały, audytowalny zestaw łatek w
-[`patches/`](https://github.com/VD171/VD-dropbear/tree/master/patches/). CI go buduje, możesz to odtworzyć lokalnie.
+[`UPSTREAM_VERSION`](https://github.com/VD171/VD-dropbear/blob/main/UPSTREAM_VERSION)) oraz mały, audytowalny zestaw łatek w
+[`patches/`](https://github.com/VD171/VD-dropbear/tree/main/patches/). CI go buduje, możesz to odtworzyć lokalnie.
 
 ## Szybki start
 
@@ -54,7 +54,7 @@ następnie kompiluje skrośnie `vddropbear` i `dropbearkey` do `module/bin/<abi>
 w binarkę, dynamiczna jest tylko biblioteka C. Zobacz [Dynamiczny, nie static-PIE](#dynamiczny-nie-static-pie).
 
 Binarki **nie są commitowane**, buduje je CI przy każdym tagu i dołącza do wydania. Zobacz
-[`.gitignore`](https://github.com/VD171/VD-dropbear/blob/master/.gitignore).
+[`.gitignore`](https://github.com/VD171/VD-dropbear/blob/main/.gitignore).
 
 ---
 
@@ -63,7 +63,7 @@ Binarki **nie są commitowane**, buduje je CI przy każdym tagu i dołącza do w
 Uwierzytelnianie hasłem w Dropbear jest napisane dla zwykłego hosta Unix z `crypt()` i `/etc/shadow`.
 Android **nie ma żadnego z nich**, i to koliduje z budowaniem w trzech osobnych miejscach. Ten rozdział
 dokumentuje każde z nich, bo to dokładnie ten rodzaj rzeczy, który boli przy ponownym odkrywaniu.
-Wszystkim zajmuje się łatka [`0003-password-file.patch`](https://github.com/VD171/VD-dropbear/blob/master/patches/0003-password-file.patch), nic
+Wszystkim zajmuje się łatka [`0003-password-file.patch`](https://github.com/VD171/VD-dropbear/blob/main/patches/0003-password-file.patch), nic
 poniżej nie jest zostawione przypadkowi w czasie działania.
 
 ### 1. bionic nie ma użytecznego `crypt()`
@@ -77,7 +77,7 @@ niewygodną zależnością dla statycznej binarki.
 **Nasza odpowiedź:** w ogóle nie używać `crypt()`. Uwierzytelnianie hasłem weryfikuje przedstawione
 hasło za pomocą **PBKDF2-HMAC-SHA256** wobec pliku skrótu (`DROPBEAR_PASSWD_FILE`), publicznej,
 standardowej, solonej, iterowanej KDF. Format pliku jest udokumentowany w
-[`patches/README.md`](https://github.com/VD171/VD-dropbear/blob/master/patches/README.md).
+[`patches/README.md`](https://github.com/VD171/VD-dropbear/blob/main/patches/README.md).
 
 ### 2. strażnik kompilacji w `sysoptions.h`
 
