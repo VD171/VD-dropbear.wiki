@@ -63,7 +63,7 @@ körtidskonfiguration. Håll gärna nya patchar små, dokumenterade och motivera
 - En logisk ändring per PR, beskriv motivet och säkerhetspåverkan.
 - Följ den befintliga skalstilen (POSIX `sh` / Android `mksh`, inga bashismer).
 - Varje fil bär en kort SPDX-header. Behåll den.
-- Uppdatera [`CHANGELOG.md`](CHANGELOG) under `[Unreleased]` för varje verklig, användarsynlig ändring.
+- Uppdatera [`CHANGELOG.md`](https://github.com/VD171/VD-dropbear/blob/main/CHANGELOG.md) under `[Unreleased]` för varje verklig, användarsynlig ändring.
 - Genom att skicka in en PR godkänner du att licensiera ditt bidrag under projektets [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/main/LICENSE)-licens.
 
 ## Översättningar

@@ -63,7 +63,7 @@ konfiguracja uruchomieniowa. Prosimy, aby nowe łatki były małe, udokumentowan
 - Jedna logiczna zmiana na PR, opisz motywację i wpływ na bezpieczeństwo.
 - Trzymaj się istniejącego stylu powłoki (POSIX `sh` / Android `mksh`, bez bashizmów).
 - Każdy plik ma krótki nagłówek SPDX. Zachowaj go.
-- Zaktualizuj [`CHANGELOG.md`](CHANGELOG) w sekcji `[Unreleased]` przy każdej realnej, widocznej dla użytkownika zmianie.
+- Zaktualizuj [`CHANGELOG.md`](https://github.com/VD171/VD-dropbear/blob/main/CHANGELOG.md) w sekcji `[Unreleased]` przy każdej realnej, widocznej dla użytkownika zmianie.
 - Przesyłając PR, zgadzasz się na licencjonowanie swojego wkładu na licencji projektu [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/main/LICENSE).
 
 ## Tłumaczenia

@@ -63,7 +63,7 @@ a běhová konfigurace. Nové záplaty prosím udržuj malé, zdokumentované a 
 - Jedna logická změna na jeden PR, popiš motivaci a bezpečnostní dopad.
 - Drž se stávajícího stylu shellu (POSIX `sh` / Android `mksh`, žádné bashismy).
 - Každý soubor nese krátkou hlavičku SPDX. Zachovej ji.
-- Aktualizuj [`CHANGELOG.md`](CHANGELOG) pod `[Unreleased]` u každé reálné změny viditelné pro uživatele.
+- Aktualizuj [`CHANGELOG.md`](https://github.com/VD171/VD-dropbear/blob/main/CHANGELOG.md) pod `[Unreleased]` u každé reálné změny viditelné pro uživatele.
 - Odesláním PR souhlasíš s licencováním svého příspěvku pod licencí projektu [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/main/LICENSE).
 
 ## Překlady

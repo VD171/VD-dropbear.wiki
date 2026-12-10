@@ -63,7 +63,7 @@ scripts/build.sh            # fetches the tracked upstream, applies patches, bui
 - یک تغییر منطقی در هر PR؛ انگیزه و تأثیر امنیتی را شرح دهید.
 - سبک شل موجود را رعایت کنید (POSIX `sh` / `mksh` اندروید؛ بدون bashism).
 - هر فایل یک سربرگ کوتاه SPDX دارد. آن را نگه دارید.
-- [`CHANGELOG.md`](CHANGELOG) را زیر `[Unreleased]` برای هر تغییر واقعی و قابل‌مشاهده برای کاربر به‌روز کنید.
+- [`CHANGELOG.md`](https://github.com/VD171/VD-dropbear/blob/main/CHANGELOG.md) را زیر `[Unreleased]` برای هر تغییر واقعی و قابل‌مشاهده برای کاربر به‌روز کنید.
 - با ارسال یک PR موافقت می‌کنید که مشارکت خود را تحت مجوز [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/main/LICENSE) پروژه منتشر کنید.
 
 ## ترجمه‌ها

@@ -64,7 +64,7 @@ trong PR.
 - Mỗi PR một thay đổi logic, mô tả động cơ và tác động bảo mật.
 - Khớp với phong cách shell hiện có (POSIX `sh` / Android `mksh`, không dùng bashisms).
 - Mỗi tệp mang một header SPDX ngắn. Hãy giữ nó.
-- Cập nhật [`CHANGELOG.md`](CHANGELOG) dưới mục `[Unreleased]` cho bất kỳ thay đổi thực sự, hữu
+- Cập nhật [`CHANGELOG.md`](https://github.com/VD171/VD-dropbear/blob/main/CHANGELOG.md) dưới mục `[Unreleased]` cho bất kỳ thay đổi thực sự, hữu
   hình với người dùng nào.
 - Khi gửi một PR, bạn đồng ý cấp phép đóng góp của mình theo giấy phép [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/main/LICENSE) của
   dự án.

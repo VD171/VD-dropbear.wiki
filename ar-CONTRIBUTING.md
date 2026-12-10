@@ -63,7 +63,7 @@ scripts/build.sh            # fetches the tracked upstream, applies patches, bui
 - تغيير منطقي واحد لكل PR؛ واوصف الدافع والأثر الأمني.
 - التزم بأسلوب الصدفة القائم (POSIX `sh` / Android `mksh`؛ دون bashisms).
 - كل ملف يحمل ترويسة SPDX قصيرة. أبقِها.
-- حدّث [`CHANGELOG.md`](CHANGELOG) تحت `[Unreleased]` عند أي تغيير حقيقي يراه المستخدم.
+- حدّث [`CHANGELOG.md`](https://github.com/VD171/VD-dropbear/blob/main/CHANGELOG.md) تحت `[Unreleased]` عند أي تغيير حقيقي يراه المستخدم.
 - بتقديمك PR فإنك توافق على ترخيص مساهمتك بموجب رخصة [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/main/LICENSE) الخاصة بالمشروع.
 
 ## الترجمات

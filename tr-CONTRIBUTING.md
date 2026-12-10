@@ -64,7 +64,7 @@ tutun.
 - PR başına bir mantıksal değişiklik, motivasyonu ve güvenlik etkisini açıklayın.
 - Mevcut kabuk stiline uyun (POSIX `sh` / Android `mksh`, bashism yok).
 - Her dosya kısa bir SPDX başlığı taşır. Onu koruyun.
-- Gerçek, kullanıcıya görünür her değişiklik için [`CHANGELOG.md`](CHANGELOG)'yi `[Unreleased]` altında güncelleyin.
+- Gerçek, kullanıcıya görünür her değişiklik için [`CHANGELOG.md`](https://github.com/VD171/VD-dropbear/blob/main/CHANGELOG.md)'yi `[Unreleased]` altında güncelleyin.
 - Bir PR göndererek, katkınızı projenin [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/main/LICENSE) lisansı altında lisanslamayı kabul edersiniz.
 
 ## Çeviriler

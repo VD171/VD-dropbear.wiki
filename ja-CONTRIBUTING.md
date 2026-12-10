@@ -59,7 +59,7 @@ scripts/build.sh            # fetches the tracked upstream, applies patches, bui
 - 1つのPRにつき論理的な変更は1つ；動機とセキュリティへの影響を説明してください。
 - 既存のシェルスタイルに合わせてください（POSIX `sh` / Android `mksh`；bashism禁止）。
 - どのファイルにも短いSPDXヘッダがあります。それを保ってください。
-- 実際にユーザーから見える変更については、[`CHANGELOG.md`](CHANGELOG) の `[Unreleased]` を更新してください。
+- 実際にユーザーから見える変更については、[`CHANGELOG.md`](https://github.com/VD171/VD-dropbear/blob/main/CHANGELOG.md) の `[Unreleased]` を更新してください。
 - PRを提出することで、あなたの貢献をプロジェクトの [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/main/LICENSE) ライセンスの下で提供することに同意したものとみなされます。
 
 ## 翻訳

@@ -63,7 +63,7 @@ serta konfigurasi runtime. Mohon jaga patch baru tetap kecil, terdokumentasi, da
 - Satu perubahan logis per PR, jelaskan motivasi dan dampak keamanannya.
 - Sesuaikan dengan gaya shell yang ada (POSIX `sh` / `mksh` Android, tanpa bashism).
 - Setiap berkas memuat header SPDX singkat. Pertahankan.
-- Perbarui [`CHANGELOG.md`](CHANGELOG) di bawah `[Unreleased]` untuk setiap perubahan nyata yang terlihat pengguna.
+- Perbarui [`CHANGELOG.md`](https://github.com/VD171/VD-dropbear/blob/main/CHANGELOG.md) di bawah `[Unreleased]` untuk setiap perubahan nyata yang terlihat pengguna.
 - Dengan mengirimkan PR, Anda setuju melisensikan kontribusi Anda di bawah lisensi [Apache-2.0](https://github.com/VD171/VD-dropbear/blob/main/LICENSE) proyek ini.
 
 ## Terjemahan
