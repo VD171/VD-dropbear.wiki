@@ -117,6 +117,12 @@ Nekonfiguruje se zde, určuje se z `START_IN_BFU`:
 Obsahuje hostitelský klíč, `authorized_keys` a soubor otisků `passwd`. Formát otisku hesla viz
 [BUILDING.md](cs-BUILDING).
 
+## Předvolby rozhraní
+
+Jazyk, motiv a měřítko rozhraní WebUI **nejsou** součástí této konfigurace. Jsou to osobní nastavení
+zobrazení, která si WebUI drží na zařízení a volí se na jeho kartě **Rozhraní**, bez vlivu na démona
+nebo konfigurační soubor. Viz [uživatelská příručka](cs-USER-GUIDE).
+
 <!-- doc-footer -->
 
 ---

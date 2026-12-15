@@ -117,6 +117,12 @@ Burada yapılandırılmaz, `START_IN_BFU`'dan çözümlenir:
 Host key'i, `authorized_keys`'i ve `passwd` karma dosyasını barındırır. Parola karma biçimi için bkz.
 [BUILDING.md](tr-BUILDING).
 
+## Arayüz tercihleri
+
+WebUI'nin dili, teması ve arayüz ölçeği bu yapılandırmanın parçası **değildir**. Bunlar kişisel
+görüntüleme ayarlarıdır, WebUI tarafından cihazda tutulur ve **Arayüz** sekmesinde seçilir, daemon veya
+yapılandırma dosyası üzerinde hiçbir etkisi yoktur. Bkz. [kullanıcı kılavuzu](tr-USER-GUIDE).
+
 <!-- doc-footer -->
 
 ---

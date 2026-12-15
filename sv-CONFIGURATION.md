@@ -117,6 +117,13 @@ Konfigureras inte här, löses upp utifrån `START_IN_BFU`:
 Det innehåller värdnyckeln, `authorized_keys` och `passwd`-hashfilen. Se
 [BUILDING.md](sv-BUILDING) för lösenordshashens format.
 
+## Gränssnittsinställningar
+
+WebUI:ns språk, tema och gränssnittsskala är **inte** en del av den här konfigurationen. De är
+personliga visningsinställningar, som WebUI behåller på enheten och som väljs på dess flik
+**Gränssnitt**, utan påverkan på daemonen eller konfigurationsfilen. Se
+[användarguiden](sv-USER-GUIDE).
+
 <!-- doc-footer -->
 
 ---

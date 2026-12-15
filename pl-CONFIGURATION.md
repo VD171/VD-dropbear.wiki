@@ -117,6 +117,12 @@ Nie konfigurowany tutaj, ustalany na podstawie `START_IN_BFU`:
 Przechowuje klucz hosta, `authorized_keys` oraz plik z hashem `passwd`. Format hashu hasła opisuje
 [BUILDING.md](pl-BUILDING).
 
+## Preferencje interfejsu
+
+Język, motyw i skala interfejsu WebUI **nie** są częścią tej konfiguracji. To osobiste ustawienia
+wyświetlania, przechowywane przez WebUI na urządzeniu i wybierane w jego karcie **Interfejs**, bez
+wpływu na demona ani na plik konfiguracyjny. Zobacz [przewodnik użytkownika](pl-USER-GUIDE).
+
 <!-- doc-footer -->
 
 ---
