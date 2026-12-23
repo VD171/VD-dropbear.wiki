@@ -62,7 +62,7 @@ público.
 
 ## Aplicação
 
-Denuncie comportamentos inaceitáveis para **vd.priv8@pm.me**. As denúncias são tratadas com discrição.
+Comportamento inaceitável pode ser reportado em privado ao mantenedor (veja [SECURITY.md](pt-SECURITY) para contato). As denúncias são tratadas com discrição.
 Os mantenedores podem remover, editar ou rejeitar contribuições e comentários que violem este Código de
 Conduta, e podem banir colaboradores por comportamento que considerem inadequado, ameaçador ou nocivo.
 
